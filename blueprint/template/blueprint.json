@@ -1,0 +1,244 @@
+{
+ "format": "edificare-house/v3",
+ "id": "my-house",
+ "name": "My house",
+ "version": "0.1.0",
+ "author": "Your name or pen name",
+ "license": "CC0-1.0",
+ "origin": "Made from the empty template of edificare-house/v3.",
+ "description": {
+  "en": "An empty house, to be drawn.",
+  "hu": "Üres ház, rajzolásra vár.",
+  "ro": "O casă goală, gata de desenat.",
+  "de": "Ein leeres Haus zum Zeichnen."
+ },
+ "objects": {
+  "cloud": [0, 0, 300, 130],
+  "radio": [0, 0, 120, 80],
+  "cloudlet": [0, 0, 150, 70],
+  "knot": [0, 0, 150, 70],
+  "rays": [0, 0, 150, 70],
+  "star": [0, 0, 60, 60]
+ },
+ "views": {
+  "interior": {
+   "file": "interior.svg",
+   "box": [1600, 900],
+   "ground": 720,
+   "clock": [640, 170, 42],
+   "cloud": [1160, 20, 270, 120],
+   "sky": {
+    "light": [112, 135, 40],
+    "clouds": [
+     [190, 34, 140, 66],
+     [820, 40, 140, 66]
+    ],
+    "hole": [1070, 90, 15],
+    "stars": [340, 12, 300, 60]
+   },
+   "radio": [1180, 344, 80, 54],
+   "rooms": {
+    "hall": [680, 572, 280, 138],
+    "library": [250, 572, 420, 138],
+    "apothecary": [970, 572, 380, 138],
+    "garden": [720, 170, 630, 92],
+    "study": [250, 426, 420, 136],
+    "wardrobe": [680, 426, 220, 136],
+    "guests": [1090, 426, 260, 136],
+    "memories": [250, 280, 420, 136],
+    "parlour": [680, 280, 670, 136],
+    "atlas": [400, 170, 200, 92],
+    "cellar": [250, 730, 1100, 110],
+    "bath": [910, 426, 170, 136]
+   },
+   "labels": {
+    "atlas": [470, 246, 160],
+    "garden": [1080, 246, 200]
+   },
+   "places": {
+    "roof": {
+     "at": [420, 188],
+     "scale": 1
+    },
+    "lawn": {
+     "at": [40, 724],
+     "to": [210, 724]
+    }
+   },
+   "residents": [
+    {
+     "who": "owl",
+     "place": "roof"
+    }
+   ]
+  },
+  "exterior": {
+   "file": "exterior.svg",
+   "box": [1600, 900],
+   "ground": 720,
+   "clock": [640, 170, 42],
+   "cloud": [1160, 20, 270, 120],
+   "sky": {
+    "light": [112, 135, 40],
+    "clouds": [
+     [190, 34, 140, 66],
+     [820, 40, 140, 66]
+    ],
+    "hole": [1070, 90, 15],
+    "stars": [340, 12, 300, 60]
+   },
+   "plate": [700, 640, 50, 28],
+   "rooms": {
+    "hall": [770, 600, 100, 118],
+    "library": [260, 580, 400, 138],
+    "apothecary": [970, 580, 380, 138],
+    "garden": [720, 170, 630, 92],
+    "study": [300, 446, 320, 100],
+    "wardrobe": [720, 446, 140, 100],
+    "guests": [1120, 446, 200, 100],
+    "memories": [300, 300, 320, 100],
+    "parlour": [740, 300, 540, 100],
+    "atlas": [400, 170, 200, 92],
+    "cellar": [885, 660, 70, 58],
+    "bath": [930, 446, 130, 100]
+   },
+   "labels": {
+    "atlas": [470, 246, 160],
+    "garden": [1080, 246, 200],
+    "library": [460, 592, 380],
+    "apothecary": [1160, 592, 360],
+    "hall": [820, 584, 160]
+   },
+   "places": {
+    "roof": {
+     "at": [420, 188],
+     "scale": 1
+    },
+    "lawn": {
+     "at": [40, 770],
+     "to": [210, 770]
+    }
+   },
+   "residents": [
+    {
+     "who": "owl",
+     "place": "roof"
+    }
+   ]
+  },
+  "mobile-interior": {
+   "file": "mobile-interior.svg",
+   "box": [800, 1300],
+   "ground": 1040,
+   "clock": [326, 330, 50],
+   "cloud": [450, 40, 300, 140],
+   "sky": {
+    "light": [56, 195, 40],
+    "clouds": [
+     [172, 6, 124, 58],
+     [302, 82, 120, 56]
+    ],
+    "hole": [474, 250, 15],
+    "stars": [688, 222, 96, 60]
+   },
+   "radio": [660, 540, 90, 62],
+   "rooms": {
+    "hall": [282, 832, 236, 198],
+    "library": [32, 832, 240, 198],
+    "apothecary": [528, 832, 240, 198],
+    "garden": [420, 300, 350, 110],
+    "study": [32, 632, 200, 190],
+    "wardrobe": [242, 632, 172, 190],
+    "guests": [584, 632, 184, 190],
+    "memories": [32, 432, 360, 190],
+    "parlour": [402, 432, 366, 190],
+    "atlas": [90, 316, 170, 94],
+    "cellar": [32, 1050, 736, 180],
+    "bath": [424, 632, 150, 190]
+   },
+   "labels": {
+    "parlour": [530, 618, 250],
+    "atlas": [160, 402, 180],
+    "garden": [600, 402, 200]
+   },
+   "places": {
+    "roof": {
+     "at": [150, 336],
+     "scale": 1.3
+    },
+    "lawn": {
+     "at": [60, 1044],
+     "to": [700, 1044]
+    }
+   },
+   "residents": [
+    {
+     "who": "owl",
+     "place": "roof"
+    }
+   ]
+  },
+  "mobile-exterior": {
+   "file": "mobile-exterior.svg",
+   "box": [800, 1300],
+   "ground": 1040,
+   "clock": [326, 330, 50],
+   "cloud": [450, 40, 300, 140],
+   "sky": {
+    "light": [56, 195, 40],
+    "clouds": [
+     [172, 6, 124, 58],
+     [302, 82, 120, 56]
+    ],
+    "hole": [474, 250, 15],
+    "stars": [688, 222, 96, 60]
+   },
+   "plate": [300, 930, 48, 30],
+   "rooms": {
+    "hall": [360, 880, 90, 158],
+    "library": [32, 842, 240, 196],
+    "apothecary": [528, 842, 240, 196],
+    "garden": [420, 300, 350, 110],
+    "study": [60, 660, 140, 140],
+    "wardrobe": [258, 660, 140, 140],
+    "guests": [606, 660, 140, 140],
+    "memories": [70, 460, 280, 140],
+    "parlour": [450, 460, 280, 140],
+    "atlas": [90, 316, 170, 94],
+    "cellar": [455, 976, 66, 62],
+    "bath": [429, 660, 140, 140]
+   },
+   "labels": {
+    "atlas": [160, 402, 180],
+    "garden": [600, 402, 200],
+    "library": [152, 860, 220],
+    "apothecary": [648, 860, 220],
+    "hall": [405, 864, 160]
+   },
+   "places": {
+    "roof": {
+     "at": [150, 336],
+     "scale": 1.3
+    },
+    "lawn": {
+     "at": [60, 1090],
+     "to": [700, 1090]
+    }
+   },
+   "residents": [
+    {
+     "who": "owl",
+     "place": "roof"
+    }
+   ]
+  }
+ },
+ "figures": {
+  "owl": {
+   "en": "Owl",
+   "hu": "Bagoly",
+   "ro": "Bufniță",
+   "de": "Eule"
+  }
+ }
+}

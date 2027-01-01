@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none" stroke="var(--h-line)" stroke-width="3" stroke-linejoin="round">
+  <!-- sky: the colour behind the drawing comes from sky-top and sky-low -->
+  <circle data-time="dawn day dusk" cx="112.00000000000001" cy="135" r="36" fill="var(--h-lamp-on)"/>
+  <circle data-time="night" cx="112.00000000000001" cy="135" r="30" fill="var(--h-plate)"/>
+  <!-- ground, as wide as any screen -->
+  <rect x="-1200" y="720" width="4000" height="180" fill="var(--h-soil)" stroke="none"/>
+  <rect x="-1200" y="720" width="4000" height="10" fill="var(--h-ground)" stroke="none"/>
+  <!-- the house: walls, sloping roof with the attic, garden on the roof -->
+  <path fill="var(--h-wall)" d="M240 270H1360V850H240Z"/>
+  <path fill="var(--h-wall)" d="M240 270L700 80V270Z"/>
+  <path stroke-width="12" stroke="var(--h-roof)" d="M226 276L706 80"/>
+  <path fill="var(--h-leaf)" d="M740 270q20 -40 60 -20t60 20Z"/>
+  <path data-grow="3" fill="var(--h-leaf)" d="M890 270q16 -56 50 -30t50 30Z"/>
+  <path data-season="winter" fill="var(--h-plate)" stroke="none" d="M720 264H1360v6H720Z"/>
+
+  <!-- hall: entrance hall -->
+  <g id="hall">
+    <rect x="680" y="572" width="280" height="138" fill="var(--h-room)"/>
+    <circle data-lamp="hall" cx="820" cy="588" r="8" fill="var(--h-lamp-off)"/>
+    <g data-show="hall.lived"><!-- things that are there when something is in the room --><rect x="700" y="650" width="60" height="60" fill="var(--h-wood)"/></g>
+    <circle data-glow="hall" cx="820" cy="641" r="63" fill="var(--h-glow)" fill-opacity=".35" stroke="none"/>
+    <rect x="680" y="572" width="280" height="138" fill="var(--h-shade)" data-dim="hall" stroke="none"/>
+  </g>
+
+  <!-- library: library -->
+  <g id="library">
+    <rect x="250" y="572" width="420" height="138" fill="var(--h-room)"/>
+    <circle data-lamp="library" cx="460" cy="588" r="8" fill="var(--h-lamp-off)"/>
+    <g data-show="library.lived"><!-- things that are there when something is in the room --><rect x="270" y="650" width="60" height="60" fill="var(--h-wood)"/></g>
+    <circle data-glow="library" cx="460" cy="641" r="63" fill="var(--h-glow)" fill-opacity=".35" stroke="none"/>
+    <rect x="250" y="572" width="420" height="138" fill="var(--h-shade)" data-dim="library" stroke="none"/>
+  </g>
+
+  <!-- apothecary: apothecary -->
+  <g id="apothecary">
+    <rect x="970" y="572" width="380" height="138" fill="var(--h-room)"/>
+    <circle data-lamp="apothecary" cx="1160" cy="588" r="8" fill="var(--h-lamp-off)"/>
+    <g data-show="apothecary.lived"><!-- things that are there when something is in the room --><rect x="990" y="650" width="60" height="60" fill="var(--h-wood)"/></g>
+    <circle data-glow="apothecary" cx="1160" cy="641" r="63" fill="var(--h-glow)" fill-opacity=".35" stroke="none"/>
+    <rect x="970" y="572" width="380" height="138" fill="var(--h-shade)" data-dim="apothecary" stroke="none"/>
+  </g>
+
+  <!-- garden: roof garden -->
+  <g id="garden">
+  </g>
+
+  <!-- study: study -->
+  <g id="study">
+    <rect x="250" y="426" width="420" height="136" fill="var(--h-room)"/>
+    <circle data-lamp="study" cx="460" cy="442" r="8" fill="var(--h-lamp-off)"/>
+    <g data-show="study.lived"><!-- things that are there when something is in the room --><rect x="270" y="502" width="60" height="60" fill="var(--h-wood)"/></g>
+    <circle data-glow="study" cx="460" cy="494" r="62" fill="var(--h-glow)" fill-opacity=".35" stroke="none"/>
+    <rect x="250" y="426" width="420" height="136" fill="var(--h-shade)" data-dim="study" stroke="none"/>
+  </g>
+
+  <!-- wardrobe: wardrobe -->
+  <g id="wardrobe">
+    <rect x="680" y="426" width="220" height="136" fill="var(--h-room)"/>
+    <circle data-lamp="wardrobe" cx="790" cy="442" r="8" fill="var(--h-lamp-off)"/>
+    <g data-show="wardrobe.lived"><!-- things that are there when something is in the room --><rect x="700" y="502" width="60" height="60" fill="var(--h-wood)"/></g>
+    <circle data-glow="wardrobe" cx="790" cy="494" r="62" fill="var(--h-glow)" fill-opacity=".35" stroke="none"/>
+    <rect x="680" y="426" width="220" height="136" fill="var(--h-shade)" data-dim="wardrobe" stroke="none"/>
+  </g>
+
+  <!-- guests: guest room -->
+  <g id="guests">
+    <rect x="1090" y="426" width="260" height="136" fill="var(--h-room)"/>
+    <circle data-lamp="guests" cx="1220" cy="442" r="8" fill="var(--h-lamp-off)"/>
+    <g data-show="guests.lived"><!-- things that are there when something is in the room --><rect x="1110" y="502" width="60" height="60" fill="var(--h-wood)"/></g>
+    <circle data-glow="guests" cx="1220" cy="494" r="62" fill="var(--h-glow)" fill-opacity=".35" stroke="none"/>
+    <rect x="1090" y="426" width="260" height="136" fill="var(--h-shade)" data-dim="guests" stroke="none"/>
+  </g>
+
+  <!-- memories: room of memories -->
+  <g id="memories">
+    <rect x="250" y="280" width="420" height="136" fill="var(--h-room)"/>
+    <circle data-lamp="memories" cx="460" cy="296" r="8" fill="var(--h-lamp-off)"/>
+    <g data-show="memories.lived"><!-- things that are there when something is in the room --><rect x="270" y="356" width="60" height="60" fill="var(--h-wood)"/></g>
+    <circle data-glow="memories" cx="460" cy="348" r="62" fill="var(--h-glow)" fill-opacity=".35" stroke="none"/>
+    <rect x="250" y="280" width="420" height="136" fill="var(--h-shade)" data-dim="memories" stroke="none"/>
+  </g>
+
+  <!-- parlour: parlour -->
+  <g id="parlour">
+    <rect x="680" y="280" width="670" height="136" fill="var(--h-room)"/>
+    <circle data-lamp="parlour" cx="1015" cy="296" r="8" fill="var(--h-lamp-off)"/>
+    <g data-show="parlour.lived"><!-- things that are there when something is in the room --><rect x="700" y="356" width="60" height="60" fill="var(--h-wood)"/></g>
+    <circle data-glow="parlour" cx="1015" cy="348" r="62" fill="var(--h-glow)" fill-opacity=".35" stroke="none"/>
+    <rect x="680" y="280" width="670" height="136" fill="var(--h-shade)" data-dim="parlour" stroke="none"/>
+  </g>
+
+  <!-- atlas: attic -->
+  <g id="atlas">
+  </g>
+
+  <!-- cellar: cellar -->
+  <g id="cellar">
+    <rect x="250" y="730" width="1100" height="110" fill="var(--h-room)"/>
+    <circle data-lamp="cellar" cx="800" cy="746" r="8" fill="var(--h-lamp-off)"/>
+    <g data-show="cellar.lived"><!-- things that are there when something is in the room --><rect x="270" y="780" width="60" height="60" fill="var(--h-wood)"/></g>
+    <circle data-glow="cellar" cx="800" cy="785" r="50" fill="var(--h-glow)" fill-opacity=".35" stroke="none"/>
+    <rect x="250" y="730" width="1100" height="110" fill="var(--h-shade)" data-dim="cellar" stroke="none"/>
+  </g>
+
+  <!-- bath: bathroom -->
+  <g id="bath">
+    <rect x="910" y="426" width="170" height="136" fill="var(--h-room)"/>
+    <circle data-lamp="bath" cx="995" cy="442" r="8" fill="var(--h-lamp-off)"/>
+    <g data-show="bath.lived"><!-- things that are there when something is in the room --><rect x="930" y="502" width="60" height="60" fill="var(--h-wood)"/></g>
+    <circle data-glow="bath" cx="995" cy="494" r="62" fill="var(--h-glow)" fill-opacity=".35" stroke="none"/>
+    <rect x="910" y="426" width="170" height="136" fill="var(--h-shade)" data-dim="bath" stroke="none"/>
+  </g>
+
+  <!-- the animals come here -->
+  <g data-layer="figures"/>
+</svg>

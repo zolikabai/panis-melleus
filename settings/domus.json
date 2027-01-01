@@ -1,0 +1,75 @@
+{
+ "format": "edificare-setting/v1",
+ "house": "domus",
+ "title": "DOMUS",
+ "label": {
+  "hu": "Hétvégi ház",
+  "ro": "Casa de vacanță",
+  "en": "Weekend house"
+ },
+ "places": {
+  "hall": {
+   "do": "card",
+   "text": {
+    "hu": "Itt hétvége van. A cipőt az ajtónál hagyjuk.",
+    "ro": "Aici e sfârșit de săptămână. Pantofii rămân la ușă.",
+    "en": "It is the weekend here. Shoes stay at the door."
+   }
+  },
+  "library": {
+   "do": "drawing",
+   "text": {
+    "hu": "A hétvégi ház tervrajza is elvihető.",
+    "ro": "Și planul casei de vacanță se poate lua.",
+    "en": "The blueprint of the weekend house can be taken along, too."
+   }
+  },
+  "parlour": {
+   "do": "card",
+   "text": {
+    "hu": "Ma nincs teendő. Ez is egy terv.",
+    "ro": "Azi nu e nimic de făcut. Și acesta e un plan.",
+    "en": "Nothing to do today. That is a plan, too."
+   }
+  },
+  "apothecary": {
+   "do": "card",
+   "text": {
+    "hu": "Kamilla, hárs, citromfű. Forró víz van a kannában.",
+    "ro": "Mușețel, tei, roiniță. Apa fierbinte e în ceainic.",
+    "en": "Camomile, lime blossom, lemon balm. There is hot water in the pot."
+   }
+  },
+  "garden": {
+   "do": "none"
+  },
+  "atlas": {
+   "do": "none"
+  },
+  "radio": {
+   "do": "quiet",
+   "name": {
+    "hu": "A rádió ma hallgat",
+    "ro": "Radioul tace azi",
+    "en": "The radio is silent today"
+   }
+  },
+  "sun": {
+   "do": "card",
+   "text": {
+    "hu": "Nyisd ki az ablakot.",
+    "ro": "Deschide fereastra.",
+    "en": "Open the window."
+   }
+  },
+  "moon": {
+   "do": "card",
+   "text": {
+    "hu": "Mit hagyhatsz holnapra?",
+    "ro": "Ce poți lăsa pe mâine?",
+    "en": "What can wait until tomorrow?"
+   }
+  }
+ },
+ "stars": []
+}

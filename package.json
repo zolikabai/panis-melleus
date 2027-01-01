@@ -1,0 +1,12 @@
+{
+  "name": "panis-melleus",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small drawn house for a web page: PANIS MELLEUS and DOMUS, an editor and a blueprint kit. No server, no account, no tracking.",
+  "license": "SEE LICENSE IN ORIGIN.md",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "node tools/build.js",
+    "check": "node tools/draw/build.js --check && node tools/build.js --check && node test/unit.js"
+  }
+}

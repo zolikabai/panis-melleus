@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none" stroke="var(--h-line)" stroke-width="3" stroke-linejoin="round">
+  <!-- sky: the colour behind the drawing comes from sky-top and sky-low -->
+  <circle data-time="dawn day dusk" cx="112.00000000000001" cy="135" r="36" fill="var(--h-lamp-on)"/>
+  <circle data-time="night" cx="112.00000000000001" cy="135" r="30" fill="var(--h-plate)"/>
+  <!-- ground, as wide as any screen -->
+  <rect x="-1200" y="720" width="4000" height="180" fill="var(--h-street)" stroke="none"/>
+  <rect x="-1200" y="720" width="4000" height="10" fill="var(--h-ground)" stroke="none"/>
+  <!-- the house: walls, sloping roof with the attic, garden on the roof -->
+  <path fill="var(--h-wall)" d="M240 270H1360V720H240Z"/>
+  <path fill="var(--h-wall)" d="M240 270L700 80V270Z"/>
+  <path stroke-width="12" stroke="var(--h-roof)" d="M226 276L706 80"/>
+  <path fill="var(--h-leaf)" d="M740 270q20 -40 60 -20t60 20Z"/>
+  <path data-grow="3" fill="var(--h-leaf)" d="M890 270q16 -56 50 -30t50 30Z"/>
+  <path data-season="winter" fill="var(--h-plate)" stroke="none" d="M720 264H1360v6H720Z"/>
+
+  <!-- hall: entrance hall -->
+  <g id="hall">
+    <rect x="770" y="600" width="100" height="118" fill="var(--h-pane)" data-window="hall"/>
+    <g data-show="hall.closed"><rect x="770" y="600" width="100" height="118" fill="var(--h-wood)"/></g>
+    <g data-show="hall.open"><path d="M770 600l-14 8v102l14 8Z" fill="var(--h-shutter)"/></g>
+  </g>
+
+  <!-- library: library -->
+  <g id="library">
+    <rect x="260" y="580" width="400" height="138" fill="var(--h-pane)" data-window="library"/>
+    <g data-show="library.closed"><rect x="260" y="580" width="400" height="138" fill="var(--h-shutter)"/></g>
+    <g data-show="library.open"><path d="M260 580l-14 8v122l14 8Z" fill="var(--h-shutter)"/></g>
+  </g>
+
+  <!-- apothecary: apothecary -->
+  <g id="apothecary">
+    <rect x="970" y="580" width="380" height="138" fill="var(--h-pane)" data-window="apothecary"/>
+    <g data-show="apothecary.closed"><rect x="970" y="580" width="380" height="138" fill="var(--h-shutter)"/></g>
+    <g data-show="apothecary.open"><path d="M970 580l-14 8v122l14 8Z" fill="var(--h-shutter)"/></g>
+  </g>
+
+  <!-- study: study -->
+  <g id="study">
+    <rect x="300" y="446" width="320" height="100" fill="var(--h-pane)" data-window="study"/>
+    <g data-show="study.closed"><rect x="300" y="446" width="320" height="100" fill="var(--h-shutter)"/></g>
+    <g data-show="study.open"><path d="M300 446l-14 8v84l14 8Z" fill="var(--h-shutter)"/></g>
+  </g>
+
+  <!-- wardrobe: wardrobe -->
+  <g id="wardrobe">
+    <rect x="720" y="446" width="140" height="100" fill="var(--h-pane)" data-window="wardrobe"/>
+    <g data-show="wardrobe.closed"><rect x="720" y="446" width="140" height="100" fill="var(--h-shutter)"/></g>
+    <g data-show="wardrobe.open"><path d="M720 446l-14 8v84l14 8Z" fill="var(--h-shutter)"/></g>
+  </g>
+
+  <!-- guests: guest room -->
+  <g id="guests">
+    <rect x="1120" y="446" width="200" height="100" fill="var(--h-pane)" data-window="guests"/>
+    <g data-show="guests.closed"><rect x="1120" y="446" width="200" height="100" fill="var(--h-shutter)"/></g>
+    <g data-show="guests.open"><path d="M1120 446l-14 8v84l14 8Z" fill="var(--h-shutter)"/></g>
+  </g>
+
+  <!-- memories: room of memories -->
+  <g id="memories">
+    <rect x="300" y="300" width="320" height="100" fill="var(--h-pane)" data-window="memories"/>
+    <g data-show="memories.closed"><rect x="300" y="300" width="320" height="100" fill="var(--h-shutter)"/></g>
+    <g data-show="memories.open"><path d="M300 300l-14 8v84l14 8Z" fill="var(--h-shutter)"/></g>
+  </g>
+
+  <!-- parlour: parlour -->
+  <g id="parlour">
+    <rect x="740" y="300" width="540" height="100" fill="var(--h-pane)" data-window="parlour"/>
+    <g data-show="parlour.closed"><rect x="740" y="300" width="540" height="100" fill="var(--h-shutter)"/></g>
+    <g data-show="parlour.open"><path d="M740 300l-14 8v84l14 8Z" fill="var(--h-shutter)"/></g>
+  </g>
+
+  <!-- cellar: cellar -->
+  <g id="cellar">
+    <rect x="885" y="660" width="70" height="58" fill="var(--h-pane)" data-window="cellar"/>
+    <g data-show="cellar.closed"><rect x="885" y="660" width="70" height="58" fill="var(--h-shutter)"/></g>
+    <g data-show="cellar.open"><path d="M885 660l-14 8v42l14 8Z" fill="var(--h-shutter)"/></g>
+  </g>
+
+  <!-- bath: bathroom -->
+  <g id="bath">
+    <rect x="930" y="446" width="130" height="100" fill="var(--h-pane)" data-window="bath"/>
+    <g data-show="bath.closed"><rect x="930" y="446" width="130" height="100" fill="var(--h-shutter)"/></g>
+    <g data-show="bath.open"><path d="M930 446l-14 8v84l14 8Z" fill="var(--h-shutter)"/></g>
+  </g>
+
+  <!-- signs of the two shops; the program writes on them -->
+  <rect x="260" y="578" width="400" height="28" fill="var(--h-plate)"/>
+  <rect x="970" y="578" width="380" height="28" fill="var(--h-plate)"/>
+  <rect x="700" y="640" width="50" height="28" fill="var(--h-plate)"/>
+
+  <!-- the animals come here -->
+  <g data-layer="figures"/>
+</svg>

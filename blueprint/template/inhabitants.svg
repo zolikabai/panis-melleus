@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" fill="none" stroke="var(--h-line)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+  <!-- the cloud: its upper left corner at 0,0 -->
+  <path id="cloud" fill="var(--h-plate)" d="M40 124q-40 -8 -34 -40t44 -26q12 -52 66 -52t74 40q56 -14 72 28t-26 50Z"/>
+
+  <!-- the two small clouds; knot and rays lie over one cloud each, in the same box -->
+  <path id="cloudlet" fill="var(--h-plate)" d="M26 62q-24 0 -18 -22q16 -24 42 -14q12 -24 48 -2q28 -4 31 18q12 20 -3 20Z"/>
+  <path id="knot" d="M62 38q13 -18 26 0q-13 18 -26 0M68 28q20 4 14 20q-20 -4 -14 -20"/>
+  <path id="rays" d="M75 22v32M59 38h32M64 27l22 22M86 27l-22 22"/>
+
+  <!-- a star of one's own -->
+  <path id="star" fill="var(--h-lamp-on)" d="M30 6l7 17 17 7 -17 7 -7 17 -7 -17 -17 -7 17 -7Z"/>
+
+  <!-- the radio fills its box in "objects" -->
+  <g id="radio"><rect x="4" y="12" width="112" height="64" rx="10" fill="var(--h-wood)"/><circle cx="38" cy="44" r="20" fill="var(--h-lamp-off)"/><rect data-lamp="radio" x="68" y="28" width="38" height="14" rx="3" fill="var(--h-lamp-off)"/><path d="M72 58h30"/></g>
+
+  <!-- a figure stands on the point 0,0; the part that moves has an id of its own -->
+  <g id="owl"><path fill="var(--h-wood)" d="M-18 -4q-6 -40 18 -42t18 42Z"/><path d="M-8 0v-4M8 0v-4"/><g id="owl-head"><circle cx="0" cy="-48" r="18" fill="var(--h-wood)"/><circle cx="-6" cy="-50" r="5" fill="var(--h-plate)"/><circle cx="8" cy="-50" r="5" fill="var(--h-plate)"/><path fill="var(--h-lamp-on)" d="M-1 -45h5l-2 6Z"/></g></g>
+</svg>

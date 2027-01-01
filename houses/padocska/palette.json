@@ -1,0 +1,4 @@
+{
+ "base": { "sky-top": "#bfe0ea", "sky-low": "#fdf1dc", "ink": "#3b2a1e", "plate": "#fffaf0", "lamp-on": "#ffc94d", "lamp-off": "#f4ead6", "line": "#4a3424", "grass": "#a9c987", "grass2": "#8db56e", "wood": "#c98f58", "wood2": "#a9713f", "leaf": "#84b46c", "leaf2": "#9cc67f", "roof": "#d2654f", "sun": "#ffcf5c", "moon": "#fff3cf", "bloom": "#e98aa0" },
+ "dark": { "sky-top": "#1f2a4d", "sky-low": "#56557c", "ink": "#fbf0de", "plate": "#2b1f18", "line": "#1d1410", "grass": "#4a6546", "grass2": "#3c553b", "wood": "#8b6038", "wood2": "#6f4a2a", "leaf": "#466b42", "leaf2": "#557c4c", "roof": "#96453a", "bloom": "#b5647b" }
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none" stroke="var(--h-line)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <!-- the sky: the Sun by day, the Moon and stars by night, at the same place -->
+  <g data-time="dawn day dusk"><circle cx="660" cy="105" r="42" fill="var(--h-sun)"/><path d="M660 38v-16M660 188v-16M593 105h-16M743 105h-16M613 58l-11 -11M718 163l-11 -11M613 152l-11 11M718 47l-11 11"/></g>
+  <g data-time="night"><path fill="var(--h-moon)" d="M676 62a46 46 0 1 0 24 74a38 38 0 0 1 -24 -74Z"/><path stroke="var(--h-moon)" d="M90 70v14M83 77h14M420 50v10M415 55h10M545 140v12M539 146h12M60 230v10M55 235h10"/></g>
+  <!-- the ground goes on beyond the picture, because a wide screen shows more of it -->
+  <path fill="var(--h-grass2)" d="M-1200 420Q-500 380 0 420T820 405T2000 420V620H-1200Z"/>
+  <path fill="var(--h-grass)" d="M-1200 480Q-400 460 80 482T800 478T2000 480V620H-1200Z"/>
+  <!-- the tree -->
+  <path fill="var(--h-wood2)" d="M118 500q22 -70 18 -250h40q0 150 26 254q-42 -14 -84 -4Z"/>
+  <path fill="var(--h-wood2)" d="M172 250q60 -40 130 -60l6 14q-70 26 -130 78Z"/>
+  <path fill="var(--h-leaf)" d="M60 300q-58 -30 -28 -90q-20 -66 48 -84q36 -62 100 -36q70 -26 98 34q62 14 44 66q-40 44 -96 22q-10 50 -66 46q-40 62 -100 42Z"/>
+  <path stroke="var(--h-leaf2)" stroke-width="7" d="M84 210q14 -20 34 -10M150 140q18 -18 38 -4M212 170q12 -12 26 -6M110 262q16 -10 30 2"/>
+  <!-- 1: the birdhouse hangs from the branch -->
+  <path d="M270 190v24"/><path fill="var(--h-wood)" d="M238 244h64v56h-64Z"/><path fill="var(--h-roof)" d="M226 248l44 -36 44 36Z"/><circle cx="270" cy="266" r="11" fill="var(--h-line)"/><path d="M270 284v10"/>
+  <!-- 2: the bench -->
+  <path fill="var(--h-wood)" d="M346 396h208v18h-208ZM346 422h208v16h-208ZM336 452h228v16h-228Z"/><path stroke-width="8" d="M362 396v108M538 396v108M350 468l-6 36M550 468l6 36"/>
+  <!-- 3: the lantern burns at night -->
+  <path stroke-width="9" d="M660 338v160M636 502h48"/><path fill="var(--h-lamp-off)" data-lamp="garden" d="M632 284h56l-8 52h-40Z"/><path fill="var(--h-roof)" d="M622 284l38 -26 38 26Z"/><path d="M660 258v-8"/>
+  <!-- a flower that does nothing at all -->
+  <g transform="translate(-190 14)"><path stroke="var(--h-leaf2)" stroke-width="5" d="M470 560q4 -20 0 -40"/><path fill="var(--h-bloom)" stroke-width="3" d="M470 520q-16 2 -14 -10q-10 -10 4 -14q2 -14 12 -6q12 -6 12 6q12 6 2 14q0 14 -16 10Z"/></g>
+  <path stroke="var(--h-leaf)" d="M40 560l6 -14 6 14M250 552l6 -14 6 14M720 566l6 -14 6 14M590 548l6 -12 6 12"/>
+</svg>

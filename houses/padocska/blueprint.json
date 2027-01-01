@@ -1,0 +1,26 @@
+{
+ "format": "edificare-free-house/v1",
+ "id": "padocska",
+ "name": "PADOCSKA",
+ "version": "1.0.0",
+ "author": "PANIS MELLEUS",
+ "license": "CC0-1.0",
+ "origin": "Drawn for PANIS MELLEUS, 2027, as the smallest example of free areas. No picture of anybody else was used.",
+ "description": {
+  "en": "A bench under a tree, a lantern and a birdhouse: three places instead of twelve rooms.",
+  "hu": "Pad a fa alatt, lámpás és madárház: tizenkét szoba helyett három hely.",
+  "ro": "O bancă sub un copac, un felinar și o căsuță pentru păsări: trei locuri în loc de douăsprezece camere."
+ },
+ "areas": {
+  "birdhouse": { "name": { "en": "Birdhouse", "hu": "Madárház", "ro": "Căsuța păsărilor" } },
+  "bench": { "name": { "en": "Bench", "hu": "Pad", "ro": "Bancă" } },
+  "lantern": { "name": { "en": "Lantern", "hu": "Lámpás", "ro": "Felinar" } }
+ },
+ "views": {
+  "interior": {
+   "file": "interior.svg",
+   "box": [800, 600],
+   "areas": { "birdhouse": [215, 180, 110, 130], "bench": [330, 380, 240, 125], "lantern": [610, 250, 100, 255] }
+  }
+ }
+}

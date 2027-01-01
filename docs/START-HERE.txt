@@ -1,0 +1,31 @@
+PANIS MELLEUS 1.0.0
+2027. 01. 01.
+
+MAGYARUL
+  Csomagold ki ezt a mappát, aztán kattints duplán:
+    index.html           a mézeskalácsház; a DOMUS a hétvégi ház
+    editor.html          itt rendezheted be a sajátodat, és letöltheted egyetlen fájlként
+    embed.html           minta: két ház egy közönséges weboldalon
+  blueprint.zip          tervrajzok, sablon, útmutató, ha saját rajzot készítenél
+  source/                a teljes szerkeszthető forrás
+  Hálózat, fiók és telepítés nem kell hozzá.
+
+ÎN ROMÂNĂ
+  Dezarhivează folderul, apoi dublu clic:
+    index.html           casa de turtă dulce; DOMUS este casa de vacanță
+    editor.html          aici îți amenajezi casa și o descarci ca un singur fișier
+    embed.html           exemplu: două case pe o pagină obișnuită
+  blueprint.zip          planuri, șablon și îndrumar pentru desene proprii
+  source/                sursa completă
+  Nu are nevoie de rețea, de cont sau de instalare.
+
+ENGLISH
+  Unpack this folder, then double-click:
+    index.html           the gingerbread house; DOMUS is the weekend house
+    editor.html          furnish a house of your own and download it as one file
+    embed.html           an example: two houses on an ordinary page
+  blueprint.zip          drawings, template and guide for a house you draw yourself
+  source/                the whole editable source
+  No network, no account and nothing to install.
+
+Origin and licences: ORIGIN.md and LICENSES/

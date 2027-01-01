@@ -1,0 +1,110 @@
+{
+ "format": "edificare-setting/v1",
+ "house": "panis-melleus",
+ "title": "PANIS MELLEUS",
+ "places": {
+  "hall": {
+   "do": "card",
+   "text": {
+    "hu": "Szervusz! Az ajtó nyitva, a kabátodnak van fogas.\nNézz körül, sietni nem kell.",
+    "ro": "Bună! Ușa e deschisă, iar pentru haină este un cuier.\nUită-te în jur, nu e nicio grabă.",
+    "en": "Hello! The door is open and there is a hook for your coat.\nLook around, there is no hurry."
+   }
+  },
+  "library": {
+   "do": "drawing",
+   "text": {
+    "hu": "Ez a ház rajz, szín és mozgás. A tervrajza elfér egy kis csomagban: elviheted, átszínezheted, és rajzolhatsz belőle sajátot.",
+    "ro": "Casa aceasta este desen, culoare și mișcare. Planul ei încape într-un pachet mic: îl poți lua, recolora și poți desena din el casa ta.",
+    "en": "This house is drawing, colour and movement. Its blueprint fits into a small package: take it along, colour it anew, draw a house of your own from it."
+   }
+  },
+  "study": {
+   "do": "card",
+   "text": {
+    "hu": "Az asztalon üres papír fekszik. Mit rajzolnál rá elsőnek?",
+    "ro": "Pe masă e o foaie goală. Ce ai desena pe ea mai întâi?",
+    "en": "An empty sheet lies on the desk. What would you draw on it first?"
+   }
+  },
+  "parlour": {
+   "do": "card",
+   "text": {
+    "hu": "Ülj le egy kicsit. A macska már itt van.",
+    "ro": "Stai puțin. Pisica e deja aici.",
+    "en": "Sit down for a while. The cat is here already."
+   }
+  },
+  "bath": {
+   "do": "card",
+   "text": {
+    "hu": "Aki sokáig néz a tükörbe, arra néha visszapillant.",
+    "ro": "Dacă privești mult în oglindă, uneori te privește și ea.",
+    "en": "If you look into the mirror for long, it sometimes looks back."
+   }
+  },
+  "cellar": {
+   "do": "card",
+   "text": {
+    "hu": "Méz, liszt, dió, szegfűszeg. Egy házhoz ennyi elég.",
+    "ro": "Miere, făină, nuci, cuișoare. Pentru o casă e de ajuns.",
+    "en": "Honey, flour, walnuts, cloves. That is enough for a house."
+   }
+  },
+  "garden": {
+   "do": "none"
+  },
+  "atlas": {
+   "do": "none"
+  },
+  "memories": {
+   "do": "none"
+  },
+  "guests": {
+   "do": "none"
+  },
+  "wardrobe": {
+   "do": "none"
+  },
+  "apothecary": {
+   "do": "none"
+  },
+  "radio": {
+   "do": "none"
+  },
+  "cloud": {
+   "do": "none"
+  },
+  "sun": {
+   "do": "card",
+   "text": {
+    "hu": "Mire elég ma a világosság?",
+    "ro": "Pentru ce ajunge lumina de azi?",
+    "en": "What is there light enough for today?"
+   }
+  },
+  "moon": {
+   "do": "card",
+   "text": {
+    "hu": "Mi volt ma jó?",
+    "ro": "Ce a fost bun astăzi?",
+    "en": "What was good today?"
+   }
+  }
+ },
+ "stars": [
+  {
+   "do": "card",
+   "name": {
+    "hu": "Egy csillag",
+    "ro": "O stea",
+    "en": "A star"
+   },
+   "text": {
+    "hu": "Kívánj valamit, és ne mondd el senkinek.",
+    "ro": "Pune-ți o dorință și nu o spune nimănui.",
+    "en": "Make a wish and tell nobody."
+   }
+  }
+ ]
+}

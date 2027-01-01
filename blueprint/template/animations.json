@@ -1,0 +1,60 @@
+{
+ "ambient": [
+  {
+   "id": "drift",
+   "object": "cloud",
+   "seconds": 40,
+   "keys": [
+    {
+     "at": 0
+    },
+    {
+     "at": 0.5,
+     "x": 8,
+     "y": -2
+    },
+    {
+     "at": 1
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "id": "owl-looks",
+   "touch": "owl",
+   "seconds": 6,
+   "tracks": [
+    {
+     "who": "owl",
+     "part": "owl-head",
+     "pivot": [0, -40],
+     "keys": [
+      {
+       "at": 0
+      },
+      {
+       "at": 0.25,
+       "r": -14
+      },
+      {
+       "at": 0.45,
+       "r": -14
+      },
+      {
+       "at": 0.6,
+       "r": 12
+      },
+      {
+       "at": 0.8,
+       "r": 12
+      },
+      {
+       "at": 1
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

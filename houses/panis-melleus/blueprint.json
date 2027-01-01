@@ -1,0 +1,1153 @@
+{
+ "format": "edificare-house/v3",
+ "id": "panis-melleus",
+ "name": "PANIS MELLEUS",
+ "version": "1.3.0",
+ "description": {
+  "en": "A gingerbread house with icing on every edge, sweets on the roof and biscuit people in the garden.",
+  "hu": "Mézeskalácsház: minden szélén cukormáz, a tetején cukorka, a kertjében mézeskalács manó.",
+  "ro": "O casă de turtă dulce, cu glazură pe fiecare margine, bomboane pe acoperiș și un spiriduș de turtă în grădină.",
+  "de": "Ein Lebkuchenhaus mit Zuckerguss an jeder Kante, Süßigkeiten auf dem Dach und einem Lebkuchenwichtel im Garten."
+ },
+ "author": "DIGITAL'S ELF · EDIFICARE",
+ "license": "CC-BY-4.0",
+ "origin": "Drawn for DIGITAL'S ELF, 2026. No picture of anybody else was used.",
+ "objects": {
+  "cloud": [
+   0,
+   0,
+   310,
+   140
+  ],
+  "radio": [
+   0,
+   -24,
+   120,
+   104
+  ],
+  "cloudlet": [
+   0,
+   0,
+   150,
+   70
+  ],
+  "knot": [
+   0,
+   0,
+   150,
+   70
+  ],
+  "rays": [
+   0,
+   0,
+   150,
+   70
+  ],
+  "star": [
+   0,
+   0,
+   60,
+   60
+  ]
+ },
+ "views": {
+  "interior": {
+   "file": "interior.svg",
+   "box": [
+    1600,
+    900
+   ],
+   "ground": 720,
+   "clock": [
+    706,
+    176,
+    45
+   ],
+   "cloud": [
+    1196,
+    14,
+    272,
+    124
+   ],
+   "sky": {
+    "light": [
+     112,
+     116,
+     42
+    ],
+    "clouds": [
+     [
+      205,
+      34,
+      140,
+      66
+     ],
+     [
+      930,
+      40,
+      132,
+      62
+     ]
+    ],
+    "hole": [
+     1120,
+     96,
+     15
+    ],
+    "stars": [
+     356,
+     12,
+     310,
+     62
+    ]
+   },
+   "radio": [
+    637,
+    311,
+    78,
+    52
+   ],
+   "rooms": {
+    "library": [
+     256,
+     576,
+     328,
+     138
+    ],
+    "hall": [
+     596,
+     576,
+     298,
+     138
+    ],
+    "apothecary": [
+     906,
+     576,
+     438,
+     138
+    ],
+    "study": [
+     906,
+     426,
+     438,
+     138
+    ],
+    "wardrobe": [
+     476,
+     426,
+     162,
+     138
+    ],
+    "bath": [
+     650,
+     426,
+     148,
+     138
+    ],
+    "guests": [
+     256,
+     426,
+     208,
+     138
+    ],
+    "memories": [
+     906,
+     276,
+     438,
+     138
+    ],
+    "parlour": [
+     256,
+     276,
+     542,
+     138
+    ],
+    "garden": [
+     890,
+     160,
+     456,
+     106
+    ],
+    "atlas": [
+     360,
+     172,
+     290,
+     94
+    ],
+    "cellar": [
+     256,
+     726,
+     1088,
+     122
+    ]
+   },
+   "labels": {
+    "parlour": [
+     450,
+     412,
+     340
+    ],
+    "atlas": [
+     470,
+     254,
+     150
+    ],
+    "garden": [
+     1120,
+     252,
+     190
+    ]
+   },
+   "places": {
+    "roof": {
+     "at": [
+      470,
+      160
+     ],
+     "scale": 0.92
+    },
+    "sill": {
+     "at": [
+      402,
+      406
+     ],
+     "scale": 0.95
+    },
+    "lawn": {
+     "at": [
+      52,
+      722
+     ],
+     "to": [
+      212,
+      722
+     ],
+     "scale": 0.95
+    },
+    "bath": {
+     "at": [
+      1168,
+      224
+     ],
+     "scale": 0.95
+    },
+    "garden": {
+     "at": [
+      960,
+      260
+     ],
+     "to": [
+      1230,
+      260
+     ],
+     "scale": 0.85
+    },
+    "flowers": {
+     "at": [
+      910,
+      218
+     ],
+     "to": [
+      1300,
+      206
+     ],
+     "scale": 0.9
+    },
+    "railing": {
+     "at": [
+      900,
+      230
+     ],
+     "to": [
+      1330,
+      230
+     ],
+     "scale": 0.75
+    },
+    "sky": {
+     "at": [
+      900,
+      120
+     ],
+     "to": [
+      1200,
+      90
+     ]
+    },
+    "chimney": {
+     "at": [
+      372,
+      138
+     ]
+    },
+    "bench": {
+     "at": [
+      1022,
+      236
+     ],
+     "scale": 0.75
+    },
+    "mirror": {
+     "at": [
+      684,
+      468
+     ],
+     "scale": 1.05
+    }
+   },
+   "residents": [
+    {
+     "who": "owl",
+     "place": "roof"
+    },
+    {
+     "who": "sparrow",
+     "place": "bath"
+    },
+    {
+     "who": "cat",
+     "place": "sill"
+    },
+    {
+     "who": "tortoise",
+     "place": "lawn"
+    }
+   ]
+  },
+  "exterior": {
+   "file": "exterior.svg",
+   "box": [
+    1600,
+    900
+   ],
+   "ground": 720,
+   "clock": [
+    706,
+    176,
+    45
+   ],
+   "cloud": [
+    1196,
+    14,
+    272,
+    124
+   ],
+   "sky": {
+    "light": [
+     112,
+     116,
+     42
+    ],
+    "clouds": [
+     [
+      205,
+      34,
+      140,
+      66
+     ],
+     [
+      930,
+      40,
+      132,
+      62
+     ]
+    ],
+    "hole": [
+     1120,
+     96,
+     15
+    ],
+    "stars": [
+     356,
+     12,
+     310,
+     62
+    ]
+   },
+   "plate": [
+    622,
+    640,
+    52,
+    26
+   ],
+   "rooms": {
+    "library": [
+     270,
+     576,
+     330,
+     144
+    ],
+    "hall": [
+     684,
+     590,
+     116,
+     130
+    ],
+    "apothecary": [
+     914,
+     576,
+     416,
+     144
+    ],
+    "study": [
+     916,
+     446,
+     372,
+     112
+    ],
+    "wardrobe": [
+     446,
+     446,
+     134,
+     112
+    ],
+    "bath": [
+     606,
+     446,
+     134,
+     112
+    ],
+    "guests": [
+     282,
+     446,
+     134,
+     112
+    ],
+    "memories": [
+     916,
+     300,
+     372,
+     112
+    ],
+    "parlour": [
+     282,
+     300,
+     458,
+     112
+    ],
+    "garden": [
+     890,
+     160,
+     456,
+     106
+    ],
+    "atlas": [
+     500,
+     190,
+     84,
+     66
+    ],
+    "cellar": [
+     624,
+     682,
+     60,
+     40
+    ]
+   },
+   "labels": {
+    "library": [
+     435,
+     598,
+     300
+    ],
+    "apothecary": [
+     1122,
+     598,
+     380
+    ],
+    "hall": [
+     742,
+     588,
+     120
+    ],
+    "garden": [
+     1120,
+     252,
+     190
+    ]
+   },
+   "places": {
+    "roof": {
+     "at": [
+      470,
+      160
+     ],
+     "scale": 0.92
+    },
+    "sill": {
+     "at": [
+      349,
+      535
+     ],
+     "scale": 0.8
+    },
+    "lawn": {
+     "at": [
+      90,
+      766
+     ],
+     "to": [
+      1520,
+      766
+     ],
+     "scale": 1.05
+    },
+    "bath": {
+     "at": [
+      1168,
+      224
+     ],
+     "scale": 0.95
+    },
+    "garden": {
+     "at": [
+      960,
+      260
+     ],
+     "to": [
+      1230,
+      260
+     ],
+     "scale": 0.85
+    },
+    "flowers": {
+     "at": [
+      910,
+      218
+     ],
+     "to": [
+      1300,
+      206
+     ],
+     "scale": 0.9
+    },
+    "railing": {
+     "at": [
+      900,
+      230
+     ],
+     "to": [
+      1330,
+      230
+     ],
+     "scale": 0.75
+    },
+    "sky": {
+     "at": [
+      900,
+      120
+     ],
+     "to": [
+      1200,
+      90
+     ]
+    },
+    "chimney": {
+     "at": [
+      372,
+      138
+     ]
+    },
+    "bench": {
+     "at": [
+      1022,
+      236
+     ],
+     "scale": 0.75
+    }
+   },
+   "residents": [
+    {
+     "who": "owl",
+     "place": "roof"
+    },
+    {
+     "who": "sparrow",
+     "place": "bath"
+    },
+    {
+     "who": "cat",
+     "place": "sill"
+    },
+    {
+     "who": "tortoise",
+     "place": "lawn"
+    }
+   ]
+  },
+  "mobile-interior": {
+   "file": "mobile-interior.svg",
+   "box": [
+    800,
+    1300
+   ],
+   "ground": 1040,
+   "clock": [
+    326,
+    334,
+    52
+   ],
+   "cloud": [
+    462,
+    34,
+    300,
+    140
+   ],
+   "sky": {
+    "light": [
+     94,
+     94,
+     42
+    ],
+    "clouds": [
+     [
+      172,
+      6,
+      124,
+      58
+     ],
+     [
+      302,
+      82,
+      120,
+      56
+     ]
+    ],
+    "hole": [
+     474,
+     250,
+     15
+    ],
+    "stars": [
+     688,
+     222,
+     96,
+     60
+    ]
+   },
+   "radio": [
+    302,
+    506,
+    96,
+    64
+   ],
+   "rooms": {
+    "library": [
+     40,
+     836,
+     234,
+     198
+    ],
+    "hall": [
+     286,
+     836,
+     224,
+     198
+    ],
+    "apothecary": [
+     522,
+     836,
+     238,
+     198
+    ],
+    "study": [
+     538,
+     636,
+     222,
+     188
+    ],
+    "wardrobe": [
+     230,
+     636,
+     146,
+     188
+    ],
+    "bath": [
+     388,
+     636,
+     138,
+     188
+    ],
+    "guests": [
+     40,
+     636,
+     178,
+     188
+    ],
+    "memories": [
+     434,
+     436,
+     326,
+     188
+    ],
+    "parlour": [
+     40,
+     436,
+     382,
+     188
+    ],
+    "garden": [
+     440,
+     296,
+     326,
+     130
+    ],
+    "atlas": [
+     80,
+     316,
+     190,
+     112
+    ],
+    "cellar": [
+     40,
+     1046,
+     720,
+     178
+    ]
+   },
+   "labels": {
+    "parlour": [
+     168,
+     622,
+     250
+    ],
+    "atlas": [
+     172,
+     414,
+     170
+    ],
+    "garden": [
+     604,
+     410,
+     190
+    ]
+   },
+   "places": {
+    "roof": {
+     "at": [
+      238,
+      258
+     ],
+     "scale": 1.2
+    },
+    "sill": {
+     "at": [
+      242,
+      612
+     ],
+     "scale": 1.05
+    },
+    "lawn": {
+     "at": [
+      60,
+      1042
+     ],
+     "to": [
+      700,
+      1042
+     ],
+     "scale": 1.3
+    },
+    "bath": {
+     "at": [
+      689,
+      384
+     ],
+     "scale": 1.25
+    },
+    "garden": {
+     "at": [
+      470,
+      420
+     ],
+     "to": [
+      580,
+      420
+     ],
+     "scale": 1.05
+    },
+    "flowers": {
+     "at": [
+      460,
+      364
+     ],
+     "to": [
+      740,
+      350
+     ],
+     "scale": 1.2
+    },
+    "railing": {
+     "at": [
+      450,
+      392
+     ],
+     "to": [
+      750,
+      392
+     ],
+     "scale": 1.05
+    },
+    "sky": {
+     "at": [
+      440,
+      230
+     ],
+     "to": [
+      700,
+      210
+     ]
+    },
+    "chimney": {
+     "at": [
+      142,
+      256
+     ],
+     "scale": 1.2
+    },
+    "bench": {
+     "at": [
+      560,
+      396
+     ],
+     "scale": 1
+    },
+    "mirror": {
+     "at": [
+      426,
+      718
+     ],
+     "scale": 1.35
+    }
+   },
+   "residents": [
+    {
+     "who": "owl",
+     "place": "roof"
+    },
+    {
+     "who": "sparrow",
+     "place": "bath"
+    },
+    {
+     "who": "cat",
+     "place": "sill"
+    }
+   ]
+  },
+  "mobile-exterior": {
+   "file": "mobile-exterior.svg",
+   "box": [
+    800,
+    1300
+   ],
+   "ground": 1040,
+   "clock": [
+    326,
+    334,
+    52
+   ],
+   "cloud": [
+    462,
+    34,
+    300,
+    140
+   ],
+   "sky": {
+    "light": [
+     94,
+     94,
+     42
+    ],
+    "clouds": [
+     [
+      172,
+      6,
+      124,
+      58
+     ],
+     [
+      302,
+      82,
+      120,
+      56
+     ]
+    ],
+    "hole": [
+     474,
+     250,
+     15
+    ],
+    "stars": [
+     688,
+     222,
+     96,
+     60
+    ]
+   },
+   "plate": [
+    300,
+    952,
+    46,
+    30
+   ],
+   "rooms": {
+    "library": [
+     50,
+     840,
+     238,
+     200
+    ],
+    "hall": [
+     348,
+     886,
+     108,
+     154
+    ],
+    "apothecary": [
+     516,
+     840,
+     236,
+     200
+    ],
+    "study": [
+     604,
+     676,
+     142,
+     122
+    ],
+    "wardrobe": [
+     235,
+     676,
+     142,
+     122
+    ],
+    "bath": [
+     420,
+     676,
+     142,
+     122
+    ],
+    "guests": [
+     54,
+     676,
+     142,
+     122
+    ],
+    "memories": [
+     408,
+     482,
+     300,
+     122
+    ],
+    "parlour": [
+     60,
+     482,
+     308,
+     122
+    ],
+    "garden": [
+     440,
+     296,
+     326,
+     130
+    ],
+    "atlas": [
+     160,
+     346,
+     100,
+     80
+    ],
+    "cellar": [
+     276,
+     984,
+     70,
+     62
+    ]
+   },
+   "labels": {
+    "library": [
+     169,
+     864,
+     220
+    ],
+    "apothecary": [
+     634,
+     864,
+     220
+    ],
+    "hall": [
+     402,
+     862,
+     130
+    ],
+    "garden": [
+     604,
+     410,
+     190
+    ]
+   },
+   "places": {
+    "roof": {
+     "at": [
+      238,
+      258
+     ],
+     "scale": 1.2
+    },
+    "sill": {
+     "at": [
+      125,
+      788
+     ],
+     "scale": 1.05
+    },
+    "lawn": {
+     "at": [
+      84,
+      1140
+     ],
+     "to": [
+      700,
+      1140
+     ],
+     "scale": 1.6
+    },
+    "bath": {
+     "at": [
+      689,
+      384
+     ],
+     "scale": 1.25
+    },
+    "garden": {
+     "at": [
+      470,
+      420
+     ],
+     "to": [
+      580,
+      420
+     ],
+     "scale": 1.05
+    },
+    "flowers": {
+     "at": [
+      460,
+      364
+     ],
+     "to": [
+      740,
+      350
+     ],
+     "scale": 1.2
+    },
+    "railing": {
+     "at": [
+      450,
+      392
+     ],
+     "to": [
+      750,
+      392
+     ],
+     "scale": 1.05
+    },
+    "sky": {
+     "at": [
+      440,
+      230
+     ],
+     "to": [
+      700,
+      210
+     ]
+    },
+    "chimney": {
+     "at": [
+      142,
+      256
+     ],
+     "scale": 1.2
+    },
+    "bench": {
+     "at": [
+      560,
+      396
+     ],
+     "scale": 1
+    }
+   },
+   "residents": [
+    {
+     "who": "owl",
+     "place": "roof"
+    },
+    {
+     "who": "sparrow",
+     "place": "bath"
+    },
+    {
+     "who": "cat",
+     "place": "sill"
+    },
+    {
+     "who": "tortoise",
+     "place": "lawn"
+    }
+   ]
+  }
+ },
+ "figures": {
+  "owl": {
+   "en": "Owl",
+   "hu": "Bagoly",
+   "ro": "Bufniță"
+  },
+  "tortoise": {
+   "en": "Tortoise",
+   "hu": "Teknős",
+   "ro": "Broască țestoasă"
+  },
+  "hare": {
+   "en": "Hare",
+   "hu": "Nyúl",
+   "ro": "Iepure"
+  },
+  "cat": {
+   "en": "Cat",
+   "hu": "Macska",
+   "ro": "Pisică"
+  },
+  "sparrow": {
+   "en": "Sparrow",
+   "hu": "Veréb",
+   "ro": "Vrabie"
+  },
+  "butterfly": {
+   "en": "Butterfly",
+   "hu": "Pillangó",
+   "ro": "Fluture"
+  },
+  "bee": {
+   "en": "Bee",
+   "hu": "Méhecske",
+   "ro": "Albină"
+  },
+  "snail": {
+   "en": "Snail",
+   "hu": "Csiga",
+   "ro": "Melc"
+  },
+  "ladybird": {
+   "en": "Ladybird",
+   "hu": "Katica",
+   "ro": "Buburuză"
+  },
+  "elf": {
+   "en": "Elf",
+   "hu": "Manó",
+   "ro": "Spiriduș"
+  }
+ }
+}

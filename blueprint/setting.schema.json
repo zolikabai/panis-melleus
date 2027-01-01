@@ -1,0 +1,31 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "The furnishing of a house: edificare-setting/v1",
+ "$comment": "src/engine/setting.js checks more than this: addresses must be public https addresses without a password or key.",
+ "type": "object",
+ "properties": {
+  "format": { "const": "edificare-setting/v1" },
+  "house": { "type": "string", "pattern": "^[a-z][a-z0-9-]{0,39}$" },
+  "title": { "$ref": "#/$defs/title" },
+  "label": { "$ref": "#/$defs/title" },
+  "lang": { "enum": ["", "hu", "ro", "en"] },
+  "look": { "enum": ["", "light", "dark"] },
+  "view": { "enum": ["interior", "exterior"] },
+  "motion": { "enum": ["calm", "lively", "off"] },
+  "away": { "type": "array", "maxItems": 16, "items": { "type": "string", "pattern": "^[a-z][a-z0-9-]{0,39}$" } },
+  "places": { "type": "object", "maxProperties": 120, "propertyNames": { "pattern": "^[a-z][a-z0-9-]{0,39}$" }, "additionalProperties": { "$ref": "#/$defs/place" } },
+  "stars": { "type": "array", "maxItems": 12, "items": { "$ref": "#/$defs/place" } }
+ },
+ "required": ["format"],
+ "additionalProperties": false,
+ "$defs": {
+  "title": { "anyOf": [{ "type": "string", "maxLength": 80 }, { "type": "object", "properties": { "hu": { "type": "string", "maxLength": 80 }, "ro": { "type": "string", "maxLength": 80 }, "en": { "type": "string", "maxLength": 80 } }, "additionalProperties": false }] },
+  "text": { "anyOf": [{ "type": "string", "maxLength": 600 }, { "type": "object", "properties": { "hu": { "type": "string", "maxLength": 600 }, "ro": { "type": "string", "maxLength": 600 }, "en": { "type": "string", "maxLength": 600 } }, "additionalProperties": false }] },
+  "place": {
+   "type": "object",
+   "properties": { "do": { "enum": ["none", "card", "link", "quiet", "drawing"] }, "name": { "$ref": "#/$defs/title" }, "text": { "$ref": "#/$defs/text" }, "url": { "type": "string", "maxLength": 1000, "pattern": "^https://" } },
+   "required": ["do"],
+   "additionalProperties": false
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "format": "edificare-setting/v1",
+ "house": "padocska",
+ "title": {
+  "hu": "PADOCSKA",
+  "ro": "BĂNCUȚA",
+  "en": "THE LITTLE BENCH"
+ },
+ "places": {
+  "birdhouse": {
+   "do": "card",
+   "text": {
+    "hu": "Fészkelnek. Csak halkan.",
+    "ro": "Cuibăresc. Încet, vă rog.",
+    "en": "Somebody is nesting. Quietly, please."
+   }
+  },
+  "bench": {
+   "do": "link",
+   "url": "https://example.org/",
+   "name": {
+    "hu": "Pad",
+    "ro": "Bancă",
+    "en": "Bench"
+   }
+  },
+  "lantern": {
+   "do": "quiet"
+  }
+ },
+ "stars": []
+}

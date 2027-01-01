@@ -1,0 +1,28 @@
+# Origin and licences
+
+Different parts stand under different licences. No licence of one part is meant to cover another.
+
+| Part | Where | Origin | Licence |
+|---|---|---|---|
+| The drawing PANIS MELLEUS 1.3.0 | `houses/panis-melleus/` | drawn for DIGITAL'S ELF / EDIFICARE, 2026; unchanged | CC BY 4.0 |
+| The drawing DOMUS 1.3.0 | `houses/domus/` | drawn for DIGITAL'S ELF / EDIFICARE, 2026; unchanged | CC BY 4.0 |
+| Empty template, specification, prompt, kit README, rules and schemas | `blueprint/`, `tools/rules.js` | DIGITAL'S ELF / EDIFICARE, 2026; extended here with free areas and furnishing | CC0 1.0 |
+| The small drawing PADOCSKA | `houses/padocska/` | drawn for this project, 2027 | CC0 1.0 |
+| Checker and its page | `tools/checker.js`, `blueprint/check.html` | DIGITAL'S ELF / EDIFICARE, 2026; extended here with free areas | MIT, `LICENSES/MIT-checker.txt` |
+| Viewer and editor, with their page templates, styles and clock | `src/` | the viewer and the clock are derived from DIGITAL'S ELF 0.11.0, by the same author; the editor is new, 2027 | MIT, Copyright (c) 2027 Zoltán Kabai, `LICENSES/MIT-viewer-editor.txt` |
+| Build, packer, tests, embedding example | `tools/build.js`, `tools/zip.js`, `test/`, `examples/` | written for this project, 2027; the packer comes from DIGITAL'S ELF | **not chosen yet** |
+| The programs that draw the two houses | `tools/draw/` | DIGITAL'S ELF / EDIFICARE, 2026 | **not chosen yet** (what they draw is CC BY 4.0) |
+| Sample texts and project documents | `settings/`, `docs/`, `README.md`, `CHANGELOG.md` | written for this project, 2027 | **not chosen yet** |
+
+**Not chosen yet** means: the owner has not given a licence, so the usual rights of an author apply.
+
+A finished house (`.html`) holds the viewer (MIT), the drawing (under its own licence) and your own words, which stay yours. The
+notices are at the top of the file, in its script and in the `LICENSE` of the drawing inside it. Please leave them there when you pass it on.
+
+How to name the origin of the drawings (CC BY 4.0), also for money and also when you change them:
+"PANIS MELLEUS, DIGITAL'S ELF / EDIFICARE" or "DOMUS, DIGITAL'S ELF / EDIFICARE", CC BY 4.0, and say what you changed.
+Every finished house shows this line below the drawing.
+
+No picture, typeface, icon or library of anybody else is in the project. The houses use the typefaces of the device.
+A house you make from the template is yours, under a licence you choose. Write into `origin` where its pictures come
+from; if an AI drew them, say so there.

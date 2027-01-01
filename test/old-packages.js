@@ -1,0 +1,3 @@
+// node test/old-packages.js OLD-CHECKER PACKAGE…: an earlier checker and ours must give the same answer and the same drawing for older packages
+const fs = require('fs'), path = require('path'), A = require(path.resolve(process.argv[2])), B = require('../tools/checker');
+(async () => { let bad = 0; for (const f of process.argv.slice(3)) { const b = new Uint8Array(fs.readFileSync(f)), [x, y] = [await A.inspect(b), await B.inspect(b)], same = JSON.stringify(x) === JSON.stringify(y); if (!same) bad++; console.log(same ? '✓' : '✗', x.ok ? x.house.blueprint.format : x.errors[0].code, path.basename(f)); } process.exit(bad ? 1 : 0); })();

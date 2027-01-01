@@ -1,0 +1,49 @@
+{
+ "base": {
+  "sky-top": "#cfe2ea",
+  "sky-low": "#f6f1e4",
+  "ground": "#a9b98a",
+  "soil": "#c9b596",
+  "street": "#d3ccbd",
+  "ink": "#26332d",
+  "plate": "#fffdf6",
+  "lamp-on": "#f2b63e",
+  "lamp-off": "#efe6cf",
+  "glow": "#ffd98a",
+  "pane": "#cfe3e6",
+  "line": "#48564e",
+  "wall": "#f1e8d6",
+  "room": "#faf5e9",
+  "roof": "#b9705a",
+  "wood": "#d2ae80",
+  "shutter": "#7d9a8a",
+  "leaf": "#8fae7c",
+  "shade": "#1d2a3a"
+ },
+ "dark": {
+  "sky-top": "#22333c",
+  "sky-low": "#3b4a4a",
+  "ground": "#4c5c40",
+  "soil": "#40352a",
+  "street": "#3d3b38",
+  "ink": "#f3efe2",
+  "plate": "#1c2823",
+  "lamp-off": "#6d6657",
+  "pane": "#45606a",
+  "line": "#b9c4b8",
+  "wall": "#4a4238",
+  "room": "#332f28",
+  "roof": "#8a4f3e",
+  "wood": "#7a5f3f",
+  "shutter": "#4c6659",
+  "leaf": "#5b7a50"
+ },
+ "night": {
+  "sky-top": "#1f2c52",
+  "sky-low": "#5a6390"
+ },
+ "dark-night": {
+  "sky-top": "#0c1224",
+  "sky-low": "#1d2947"
+ }
+}
