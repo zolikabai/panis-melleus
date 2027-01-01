@@ -1,16 +1,16 @@
 {
  "format": "edificare-gallery/v1",
  "id": "workshop",
- "kind": "furnishing",
+ "kind": "drawing",
  "name": {
-  "hu": "Műhely",
-  "ro": "Atelier",
-  "en": "Workshop"
+  "hu": "Fakanálműhely",
+  "ro": "Atelierul de linguri de lemn",
+  "en": "Wooden spoon workshop"
  },
  "about": {
-  "hu": "Nyitvatartás, árlista, személyes találkozó. Kitalált példa.",
-  "ro": "Program de lucru, prețuri, întâlnire personală. Exemplu inventat.",
-  "en": "Opening hours, price list, personal meeting. An invented example."
+  "hu": "Mintadarabok, szerszámfal, munkapad, árlista és nyitvatartás. Kitalált példa.",
+  "ro": "Modele, perete cu unelte, banc de lucru, prețuri și program. Exemplu inventat.",
+  "en": "Samples, a wall of tools, a workbench, prices and opening hours. An invented example."
  },
  "creator": "PANIS MELLEUS",
  "origin": {
@@ -19,7 +19,7 @@
   "en": "Made for this project, 2027"
  },
  "licence": {
-  "drawing": "CC-BY-4.0",
+  "drawing": "licence not chosen yet",
   "words": ""
  },
  "may": {
@@ -28,16 +28,10 @@
   "download": true,
   "embed": true
  },
- "house": "panis-melleus",
+ "house": "fakanalmuhely",
  "setting": "settings/workshop.json",
  "scenario": "scenarios/workshop.json",
  "links": [
-  "https://www.google.com/maps/",
-  "https://hu.wikipedia.org/",
-  "https://ro.wikipedia.org/",
-  "https://en.wikipedia.org/",
-  "https://www.khanacademy.org/",
-  "https://www.facebook.com/",
-  "https://github.com/zolikabai/panis-melleus"
+  "https://www.google.com/maps/"
  ]
 }

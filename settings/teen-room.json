@@ -1,0 +1,57 @@
+{
+ "format": "edificare-setting/v1",
+ "house": "tiniszoba",
+ "title": {
+  "hu": "Tiniszoba",
+  "ro": "Camera unui adolescent",
+  "en": "A teenager’s room"
+ },
+ "label": {
+  "hu": "Tiniszoba",
+  "ro": "Camera de adolescent",
+  "en": "Teenager’s room"
+ },
+ "places": {
+  "poster": {
+   "do": "card",
+   "text": {
+    "hu": "A plakát hátán egy rajz van. Egy ház, ahol minden ablak másik városra nyílik.",
+    "ro": "Pe spatele posterului este un desen. O casă în care fiecare fereastră se deschide spre alt oraș.",
+    "en": "There is a drawing on the back of the poster. A house where every window opens onto another city."
+   }
+  },
+  "desk": {
+   "do": "card",
+   "text": {
+    "hu": "Levél az egy évvel idősebb önmagamnak. Mit remélek, mit nem felejtek el?",
+    "ro": "Scrisoare către mine, cu un an mai târziu. Ce sper, ce nu uit?",
+    "en": "A letter to myself, one year older. What do I hope for, what will I not forget?"
+   }
+  },
+  "telescope": {
+   "do": "card",
+   "text": {
+    "hu": "A Holdat nézem. Vajon ki látja ugyanebben a percben?",
+    "ro": "Mă uit la Lună. Oare cine o mai vede chiar în clipa asta?",
+    "en": "I am looking at the Moon. Who else sees it this very minute?"
+   }
+  },
+  "ball": {
+   "do": "card",
+   "text": {
+    "hu": "Találkozunk a pályán? Hozom a labdát.",
+    "ro": "Ne vedem pe teren? Aduc eu mingea.",
+    "en": "Shall we meet at the court? I will bring the ball."
+   }
+  },
+  "hideaway": {
+   "do": "card",
+   "text": {
+    "hu": "A fiók mélyén egy papírsárkány terve lapul. A szélre vár.",
+    "ro": "În fundul sertarului stă ascuns planul unui zmeu de hârtie. Așteaptă vântul.",
+    "en": "Deep in the drawer lies the plan of a paper kite. It is waiting for the wind."
+   }
+  }
+ },
+ "stars": []
+}

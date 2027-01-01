@@ -4,6 +4,7 @@ PANIS MELLEUS 1.1.0
 MAGYARUL
   Csomagold ki ezt a mappát, aztán kattints duplán:
     index.html           a mézeskalácsház: közösségi ház, iskola, műhely; a DOMUS a hétvégi ház
+    reformatus.html      temesvári séta: nyolc rajzolt hely, mindegyik a saját oldalán
     editor.html          Játszótér: itt rendezheted be a sajátodat, és letöltheted egyetlen fájlként
     gallery.html         galéria
     blueprint.html       tervrajz: kérés egy AI-nak, ellenőrzés, beköltözés
@@ -15,6 +16,7 @@ MAGYARUL
 ÎN ROMÂNĂ
   Dezarhivează folderul, apoi dublu clic:
     index.html           casa de turtă dulce: casa comunității, școală, atelier; DOMUS este casa de vacanță
+    reformatus.html      plimbare prin Timișoara: opt locuri desenate, fiecare cu pagina sa
     editor.html          Loc de joacă: aici îți amenajezi casa și o descarci ca un singur fișier
     gallery.html         galerie
     blueprint.html       plan: cerere pentru un AI, verificare, mutare
@@ -26,6 +28,7 @@ MAGYARUL
 ENGLISH
   Unpack this folder, then double-click:
     index.html           the gingerbread house: community house, school, workshop; DOMUS is the weekend house
+    reformatus.html      a walk through Timișoara: eight drawn places, each with its own page
     editor.html          Playground: furnish a house of your own and download it as one file
     gallery.html         gallery
     blueprint.html       blueprint: a request for an AI, a checker, moving in

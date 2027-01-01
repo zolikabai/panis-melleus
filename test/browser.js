@@ -82,7 +82,7 @@ let good = 0, bad = 0; const ok = (yes, what, more = '') => { yes ? good++ : bad
   {
     const p = await open('/w/zip/panis-melleus/index.html'); await p.waitForSelector('.stage[data-ready]'); for (const l of await p.locator('.head a').evaluateAll(a => a.map(x => x.getAttribute('href')))) ok(/^[a-z-]+\.html#/.test(l) && fs.existsSync('/w/zip/panis-melleus/' + l.split('#')[0]), 'link in the header: ' + l); await level(p, 'PANIS day'); await p.click('.scheme'); await level(p, 'PANIS night'); await p.context().close();
     for (const [o, n] of [[{}, 'padocska'], [{ w: 390, h: 844, scheme: 'dark' }, 'padocska-390']]) { const q = await open('/w/kit/free-example.html', o); await q.waitForSelector('.stage[data-ready]'); ok(await q.locator('.frame .spot:not(.plain)').count() === 3, 'the small example has three active places'); await shot(q, n); await q.context().close(); }
-    for (const f of ['padocska', 'domus']) { const q = await open('/w/kit/check.html'); await q.setInputFiles('#file', `/w/kit/houses/${f}.zip`); await q.waitForSelector('#stage svg'); ok(/✓/.test(await q.locator('#said').textContent()), 'checker page reads ' + f); await q.context().close(); }
+    for (const f of ['padocska', 'domus', 'bartok']) { const q = await open('/w/kit/check.html'); await q.setInputFiles('#file', `/w/kit/houses/${f}.zip`); await q.waitForSelector('#stage svg'); ok(/✓/.test(await q.locator('#said').textContent()), 'checker page reads ' + f); await q.context().close(); }
   }
   ok(!errors.length, 'no error on any page', '\n  ' + errors.join('\n  ')); await b.close(); console.log(`${E}: ${good} good, ${bad} bad`); process.exit(bad ? 1 : 0);
 })().catch(e => { console.error(E, 'STOPPED', e); process.exit(1); });

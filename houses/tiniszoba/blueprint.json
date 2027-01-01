@@ -1,0 +1,54 @@
+{
+ "format": "edificare-free-house/v1",
+ "id": "tiniszoba",
+ "name": "TINISZOBA",
+ "version": "1.0.0",
+ "author": "DIGITAL'S ELF / EDIFICARE",
+ "license": "licence not chosen yet",
+ "origin": "Drawn for PANIS MELLEUS, January 2027. A free picture inspired by a place in Timișoara; no photograph is in it, and no institution has a part in it.",
+ "description": { "hu": "Egy szoba éjjel: poszter, lemez, távcső, labda, és valami, ami nem látszik.", "ro": "O cameră noaptea: poster, disc, telescop, minge și ceva ce nu se vede.", "en": "A room at night: a poster, a record, a telescope, a ball, and something you do not see." },
+ "areas": {
+  "poster": {
+   "name": { "hu": "Poszter", "ro": "Posterul", "en": "Poster" }
+  },
+  "desk": {
+   "name": { "hu": "Íróasztal", "ro": "Biroul", "en": "Desk" }
+  },
+  "telescope": {
+   "name": { "hu": "Távcső", "ro": "Telescopul", "en": "Telescope" }
+  },
+  "ball": {
+   "name": { "hu": "Labda", "ro": "Mingea", "en": "Ball" }
+  },
+  "hideaway": {
+   "name": { "hu": "Rejtekhely", "ro": "Ascunzătoarea", "en": "Hiding place" }
+  }
+ },
+ "views": {
+  "interior": {
+   "file": "interior.svg",
+   "box": [900, 510],
+   "areas": {
+    "poster": [119, 130, 146, 166],
+    "desk": [288, 256, 146, 72],
+    "telescope": [572, 166, 182, 246],
+    "ball": [364, 342, 76, 72],
+    "hideaway": [126, 340, 136, 72]
+   },
+   "labels": {
+    "poster": [193, 205, 0],
+    "desk": [357, 294, 0],
+    "telescope": [664, 235, 0],
+    "ball": [400, 378, 0],
+    "hideaway": [192, 374, -1]
+   },
+   "places": {
+    "air-1": { "at": [571, 166] },
+    "air-2": { "at": [616, 185] },
+    "air-3": { "at": [661, 204] },
+    "air-4": { "at": [706, 223] },
+    "air-5": { "at": [554, 138], "to": [685, 183] }
+   }
+  }
+ }
+}

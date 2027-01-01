@@ -1,0 +1,35 @@
+{
+ "format": "edificare-gallery/v1",
+ "id": "opera-house",
+ "kind": "drawing",
+ "name": {
+  "hu": "Operaház",
+  "ro": "Opera Națională Română din Timișoara",
+  "en": "Opera house"
+ },
+ "about": {
+  "hu": "Színpad, páholy, csillár, zsöllye. Szabad rajz.",
+  "ro": "Scenă, lojă, candelabru, fotoliu. Desen liber.",
+  "en": "Stage, box, chandelier, stalls. A free drawing."
+ },
+ "creator": "PANIS MELLEUS",
+ "origin": {
+  "hu": "Ehhez a projekthez készült, 2027",
+  "ro": "Făcut pentru acest proiect, 2027",
+  "en": "Made for this project, 2027"
+ },
+ "licence": {
+  "drawing": "licence not chosen yet",
+  "words": ""
+ },
+ "may": {
+  "view": true,
+  "copy": true,
+  "download": true,
+  "embed": true
+ },
+ "house": "opera",
+ "setting": "settings/opera-house.json",
+ "scenario": "scenarios/opera-house.json",
+ "links": []
+}

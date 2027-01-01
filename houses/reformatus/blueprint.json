@@ -1,0 +1,64 @@
+{
+ "format": "edificare-free-house/v1",
+ "id": "reformatus",
+ "name": "BELVÁROSI REFORMÁTUS TEMPLOM",
+ "version": "1.0.0",
+ "author": "DIGITAL'S ELF / EDIFICARE",
+ "license": "licence not chosen yet",
+ "origin": "Drawn for PANIS MELLEUS, January 2027. A free picture inspired by a place in Timișoara; no photograph is in it, and no institution has a part in it.",
+ "description": { "hu": "Toronyszoba kakassal, hosszú ablakok, orgona, nyitott Biblia.", "ro": "Turn cu cocoș, ferestre înalte, orgă, Biblie deschisă.", "en": "A tower with a weathercock, tall windows, an organ, an open Bible." },
+ "areas": {
+  "organ": {
+   "name": { "hu": "Orgona", "ro": "Orga", "en": "Organ" }
+  },
+  "bible": {
+   "name": { "hu": "Nyitott Biblia", "ro": "Biblia deschisă", "en": "Open Bible" }
+  },
+  "pulpit": {
+   "name": { "hu": "Szószék", "ro": "Amvonul", "en": "Pulpit" }
+  },
+  "door": {
+   "name": { "hu": "Belépek", "ro": "Intru", "en": "Go in" }
+  }
+ },
+ "views": {
+  "exterior": {
+   "file": "exterior.svg",
+   "box": [900, 510],
+   "areas": {
+    "door": [455, 348, 76, 126]
+   },
+   "labels": {
+    "door": [493, 417, 0]
+   },
+   "places": {
+    "air-1": { "at": [450, -1900] },
+    "air-2": { "at": [141, 21] },
+    "air-3": { "at": [391, 213] },
+    "air-4": { "at": [641, 219] },
+    "air-5": { "at": [-50, 79], "to": [994, 91] }
+   }
+  },
+  "interior": {
+   "file": "interior.svg",
+   "box": [900, 510],
+   "areas": {
+    "organ": [112, 182, 170, 145],
+    "bible": [364, 212, 172, 76],
+    "pulpit": [628, 258, 125, 90]
+   },
+   "labels": {
+    "organ": [202, 260, 0],
+    "bible": [450, 252, 0],
+    "pulpit": [688, 314, 0]
+   },
+   "places": {
+    "air-1": { "at": [450, 236], "scale": 0.96 },
+    "air-2": { "at": [197, 199] },
+    "air-3": { "at": [686, 310] },
+    "air-4": { "at": [450, -1900] },
+    "air-5": { "at": [450, -1900] }
+   }
+  }
+ }
+}

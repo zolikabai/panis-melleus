@@ -1,0 +1,35 @@
+{
+ "format": "edificare-gallery/v1",
+ "id": "cinema",
+ "kind": "drawing",
+ "name": {
+  "hu": "Cinema Victoria",
+  "ro": "Cinema Victoria",
+  "en": "Cinema Victoria"
+ },
+ "about": {
+  "hu": "Nézőtér, és a vásznon egy ház. Szabad rajz.",
+  "ro": "Sala de cinema și, pe ecran, o casă. Desen liber.",
+  "en": "An auditorium, and a house on the screen. A free drawing."
+ },
+ "creator": "PANIS MELLEUS",
+ "origin": {
+  "hu": "Ehhez a projekthez készült, 2027",
+  "ro": "Făcut pentru acest proiect, 2027",
+  "en": "Made for this project, 2027"
+ },
+ "licence": {
+  "drawing": "licence not chosen yet",
+  "words": ""
+ },
+ "may": {
+  "view": true,
+  "copy": true,
+  "download": true,
+  "embed": true
+ },
+ "house": "cinema-victoria",
+ "setting": "settings/cinema.json",
+ "scenario": "scenarios/cinema.json",
+ "links": []
+}

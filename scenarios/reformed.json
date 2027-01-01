@@ -1,0 +1,48 @@
+{
+ "format": "edificare-scenario/v1",
+ "walks": [
+  {
+   "id": "turtle",
+   "steps": [
+    {
+     "place": "door",
+     "view": "exterior",
+     "text": {
+      "hu": "Balra a kakasos torony és a bérlakások. A kaputól jobbra, a hosszú ablakok mögött van a templomhajó. Alatta, a parókia falán Szegedi Kis István mellszobra látható.",
+      "ro": "În stânga, turnul cu cocoș și locuințele. În dreapta porții, în spatele ferestrelor înalte, este nava bisericii. Dedesubt, pe zidul parohiei, se vede bustul lui Szegedi Kis István.",
+      "en": "On the left the tower with the weathercock, and the flats. To the right of the gate, behind the tall windows, is the nave. Below it, on the wall of the parsonage, you see the bust of István Szegedi Kis."
+     }
+    },
+    {
+     "place": "organ",
+     "view": "interior"
+    },
+    {
+     "place": "bible",
+     "view": "interior"
+    },
+    {
+     "place": "pulpit",
+     "view": "interior"
+    }
+   ]
+  },
+  {
+   "id": "rabbit",
+   "steps": [
+    {
+     "place": "door",
+     "view": "exterior"
+    },
+    {
+     "place": "organ",
+     "view": "interior"
+    },
+    {
+     "place": "pulpit",
+     "view": "interior"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "format": "edificare-setting/v1",
+ "house": "cinema-victoria",
+ "title": {
+  "hu": "Cinema Victoria",
+  "ro": "Cinema Victoria",
+  "en": "Cinema Victoria"
+ },
+ "label": {
+  "hu": "Cinema Victoria",
+  "ro": "Cinema Victoria",
+  "en": "Cinema Victoria"
+ },
+ "view": "exterior",
+ "places": {
+  "screen": {
+   "do": "card",
+   "text": {
+    "hu": "A Magyar Ház erkélye alatt nyílik egy kapu. Lépj át rajta!",
+    "ro": "Sub balconul Casei Maghiare se deschide o poartă. Hai să intrăm!",
+    "en": "Below the balcony of the Hungarian House a gate opens. Step through!"
+   }
+  },
+  "seats": {
+   "do": "card",
+   "text": {
+    "hu": "Kivel néznél meg egy filmet a városodról?",
+    "ro": "Cu cine ai vedea un film despre orașul tău?",
+    "en": "With whom would you watch a film about your town?"
+   }
+  },
+  "after": {
+   "do": "card",
+   "text": {
+    "hu": "Melyik utcában forgatnád a következő jelenetet?",
+    "ro": "Pe ce stradă ai filma următoarea scenă?",
+    "en": "In which street would you shoot the next scene?"
+   }
+  }
+ },
+ "stars": []
+}

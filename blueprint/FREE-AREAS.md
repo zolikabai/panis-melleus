@@ -6,6 +6,8 @@ goes on working. A drawing that is not such a house (a bench, a street, a ship, 
 
 The whole example is in `free-example/` (PADOCSKA: a birdhouse, a bench, a lantern). Open `free-example.html` to see it live.
 
+A larger one with two sides, a door and things in the air is `houses/bartok.zip`.
+
 ## Files
 
 | File | Needed | |
@@ -44,6 +46,10 @@ Rules for SVG, colours, limits and safety are those of `SPECIFICATION.md`, secti
 - `views.….box`: width and height; the SVG has `viewBox="0 0 width height"`.
 - `views.….areas`: `[x, y, width, height]`, the place to touch. At least 54 units per 800 of width, so that a finger finds it.
 - `labels` (optional): `[x, y, widest]`, the middle of the sign. Without it the sign stands at the lower edge.
+- A label of width `0` is a small dot; the name comes when somebody points at it, reaches it with the keys or keeps a finger on it. Width `-1` hides even the
+  dot, for something that wants to be found; the keys and "the house in words" still reach it. Good for drawings where signs would cover too much.
+- An area called `door` leads to the other side, if the drawing has two sides and the furnishing gives it nothing else to do.
+- A colour named `around` in `palette.json` (optional) is seen beside the inside of the house on a screen of another shape.
 - `clock` (optional, `[x, y, radius]`) is the way between `interior` and `exterior`; a button below the drawing does the same.
 - `places`, `residents`, `figures` (optional) are for figures.
 

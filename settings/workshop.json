@@ -1,179 +1,61 @@
 {
  "format": "edificare-setting/v2",
- "house": "panis-melleus",
+ "house": "fakanalmuhely",
  "title": {
-  "hu": "FAKANÁL MŰHELY",
-  "ro": "ATELIERUL LINGURA DE LEMN",
-  "en": "WOODEN SPOON WORKSHOP"
+  "hu": "Fakanálműhely",
+  "ro": "Atelierul de linguri de lemn",
+  "en": "Wooden spoon workshop"
  },
  "label": {
   "hu": "Műhely",
   "ro": "Atelier",
   "en": "Workshop"
  },
+ "view": "exterior",
  "places": {
-  "garden": {
+  "samples": {
    "do": "card",
-   "name": {
-    "hu": "Kerti pad",
-    "ro": "Banca din grădină",
-    "en": "Garden bench"
-   },
    "text": {
-    "hu": "Hogyan jutok ide? A műhely kitalált, ezért most csak egy általános térkép nyílik. Itt a te címed nyílhat meg. A virágoknak itt semmi dolguk, csak szépek.",
-    "ro": "Cum ajung aici? Atelierul este inventat, de aceea se deschide doar o hartă generală. Aici se poate deschide adresa ta. Florile de aici nu au nicio treabă, doar sunt frumoase.",
-    "en": "How do I get here? The workshop is invented, so only a general map opens. Your own address can open here. The flowers here have nothing to do but be beautiful."
+    "hu": "Leveshez, lekvárhoz vagy ajándékba? Válassz formát.\nKitalált árak, átírhatók:\nFakanál, faragott | 40 lej\nLekvárkeverő, hosszú nyelű | 55 lej\nAjándékkanál felirattal | 70 lej",
+    "ro": "Pentru supă, pentru dulceață sau de dăruit? Alege o formă.\nPrețuri inventate, se pot rescrie:\nLingură de lemn sculptată | 40 lei\nLingură lungă pentru dulceață | 55 lei\nLingură de dăruit, cu inscripție | 70 lei",
+    "en": "For soup, for jam or as a gift? Choose a shape.\nInvented prices, to be rewritten:\nCarved wooden spoon | 40 lei\nJam spoon with a long handle | 55 lei\nGift spoon with words on it | 70 lei"
+   }
+  },
+  "tools": {
+   "do": "week",
+   "text": {
+    "hu": "Műhelybemutató · szombat 9.00. Megmutatjuk, hogyan lesz a fából kanál. Kitalált rend, a tiéddel cserélhető ki.",
+    "ro": "Atelier deschis · sâmbătă, ora 9. Arătăm cum devine lemnul lingură. Program inventat; îl poți înlocui cu al tău.",
+    "en": "Workshop open to guests · Saturday 9:00. We show how wood becomes a spoon. An invented plan; replace it with yours."
+   }
+  },
+  "bench": {
+   "do": "card",
+   "text": {
+    "hu": "Saját feliratot is kérhetsz a kanál nyelére. Kinek készül?",
+    "ro": "Poți cere o inscripție pe coada lingurii. Pentru cine este?",
+    "en": "You can have words of your own on the handle. Who is it for?"
+   }
+  },
+  "path": {
+   "do": "card",
+   "text": {
+    "hu": "Hogyan jutok ide? Ez a rajz kitalált programot mutat, ezért most csak egy általános térkép nyílik. Itt a te címed nyílhat meg.",
+    "ro": "Cum ajung aici? Desenul acesta arată un program inventat, de aceea se deschide doar o hartă generală. Aici se poate deschide adresa ta.",
+    "en": "How do I get here? This drawing shows an invented programme, so only a general map opens. Your own address can open here."
    },
    "url": "https://www.google.com/maps/"
   },
-  "hall": {
+  "master": {
    "do": "card",
    "text": {
-    "hu": "Minta Mihály, kitalált asztalos.\nItt a te névjegyed vagy kapcsolatfelvételi oldalad nyílhat meg. Ehhez a mintához nem tartozik telefonszám.",
-    "ro": "Mihai Exemplu, tâmplar inventat.\nAici se poate deschide cartea ta de vizită sau pagina ta de contact. Exemplul nu are număr de telefon.",
-    "en": "Michael Sample, an invented joiner.\nYour own card or contact page can open here. No telephone number belongs to this sample."
-   }
-  },
-  "memories": {
-   "do": "week",
-   "name": {
-    "hu": "Nyitvatartás",
-    "ro": "Program de lucru",
-    "en": "Opening hours"
-   },
-   "text": {
-    "hu": "Kitalált nyitvatartás, a tiéddel cserélhető ki.",
-    "ro": "Program inventat; îl poți înlocui cu al tău.",
-    "en": "Invented hours; replace them with yours."
-   }
-  },
-  "library": {
-   "do": "card",
-   "name": {
-    "hu": "Szakkönyvek",
-    "ro": "Cărți de meserie",
-    "en": "Books of the trade"
-   },
-   "text": {
-    "hu": "Fafajták, szerszámok, minták. Két példa, mindkettő külső oldal.",
-    "ro": "Specii de lemn, unelte, modele. Două exemple, ambele pagini externe.",
-    "en": "Kinds of wood, tools, patterns. Two examples, both are outside pages."
-   },
-   "url": {
-    "hu": "https://hu.wikipedia.org/",
-    "ro": "https://ro.wikipedia.org/",
-    "en": "https://en.wikipedia.org/"
-   },
-   "links": [
-    {
-     "name": {
-      "hu": "Khan Academy, tananyagok",
-      "ro": "Khan Academy, lecții",
-      "en": "Khan Academy, lessons"
-     },
-     "url": "https://www.khanacademy.org/"
-    }
-   ]
-  },
-  "parlour": {
-   "do": "card",
-   "name": {
-    "hu": "Munkáink",
-    "ro": "Lucrările noastre",
-    "en": "Our work"
-   },
-   "text": {
-    "hu": "Általános példa: a Facebook kezdőlapja, nem a műhely oldala. Cseréld a saját oldaladra vagy portfóliódra.",
-    "ro": "Exemplu general: prima pagină Facebook, nu pagina atelierului. Înlocuiește-o cu pagina sau portofoliul tău.",
-    "en": "A general example: the first page of Facebook, not a page of this workshop. Replace it with your own page or portfolio."
-   },
-   "url": "https://www.facebook.com/"
-  },
-  "study": {
-   "do": "card",
-   "name": {
-    "hu": "Mit vállalunk?",
-    "ro": "Ce lucrări facem?",
-    "en": "What do we do?"
-   },
-   "text": {
-    "hu": "Kitalált árak, átírhatók:\nFakanál, faragott | 40 lej\nSzék javítása | 120 lejtől\nPolc, méretre | megbeszélés szerint\nIdőpontkéréshez a saját linked kerülhet ide.",
-    "ro": "Prețuri inventate, se pot rescrie:\nLingură de lemn sculptată | 40 lei\nReparația unui scaun | de la 120 lei\nRaft la comandă | după înțelegere\nPentru programări poți pune aici linkul tău.",
-    "en": "Invented prices, to be rewritten:\nCarved wooden spoon | 40 lei\nRepair of a chair | from 120 lei\nShelf made to measure | by agreement\nYour own link for appointments can stand here."
-   }
-  },
-  "atlas": {
-   "do": "card",
-   "text": {
-    "hu": "A ház nyilvános forráskódja. Bárki megnézheti, hogyan készült.",
-    "ro": "Codul sursă public al casei. Oricine poate vedea cum este făcută.",
-    "en": "The public source code of the house. Anybody can see how it is made."
-   },
-   "url": "https://github.com/zolikabai/panis-melleus"
-  },
-  "cellar": {
-   "do": "card",
-   "text": {
-    "hu": "Méz, liszt, dió, szegfűszeg. Egy házhoz ennyi elég.",
-    "ro": "Miere, făină, nuci, cuișoare. Pentru o casă e de ajuns.",
-    "en": "Honey, flour, walnuts, cloves. That is enough for a house."
-   }
-  },
-  "bath": {
-   "do": "card",
-   "text": {
-    "hu": "Aki sokáig néz a tükörbe, arra néha visszapillant.",
-    "ro": "Dacă privești mult în oglindă, uneori te privește și ea.",
-    "en": "If you look into the mirror for long, it sometimes looks back."
-   }
-  },
-  "guests": {
-   "do": "none"
-  },
-  "wardrobe": {
-   "do": "none"
-  },
-  "apothecary": {
-   "do": "none"
-  },
-  "radio": {
-   "do": "none"
-  },
-  "cloud": {
-   "do": "none"
-  },
-  "sun": {
-   "do": "card",
-   "text": {
-    "hu": "Mire elég ma a világosság?",
-    "ro": "Pentru ce ajunge lumina de azi?",
-    "en": "What is there light enough for today?"
-   }
-  },
-  "moon": {
-   "do": "card",
-   "text": {
-    "hu": "Mi volt ma jó?",
-    "ro": "Ce a fost bun astăzi?",
-    "en": "What was good today?"
+    "hu": "Minta Mihály, kitalált kanálfaragó.\nItt a te névjegyed vagy kapcsolatfelvételi oldalad nyílhat meg. Ehhez a mintához nem tartozik telefonszám.",
+    "ro": "Mihai Exemplu, meșter de linguri inventat.\nAici se poate deschide cartea ta de vizită sau pagina ta de contact. Exemplul nu are număr de telefon.",
+    "en": "Michael Sample, an invented spoon carver.\nYour own card or contact page can open here. No telephone number belongs to this sample."
    }
   }
  },
- "stars": [
-  {
-   "do": "card",
-   "name": {
-    "hu": "Egy csillag",
-    "ro": "O stea",
-    "en": "A star"
-   },
-   "text": {
-    "hu": "Kívánj valamit, és ne mondd el senkinek.",
-    "ro": "Pune-ți o dorință și nu o spune nimănui.",
-    "en": "Make a wish and tell nobody."
-   }
-  }
- ],
+ "stars": [],
  "week": {
   "zone": "Europe/Bucharest",
   "events": [
@@ -276,22 +158,27 @@
     "day": 6,
     "at": "09:00",
     "title": {
-     "hu": "Nyitva",
-     "ro": "Deschis",
-     "en": "Open"
+     "hu": "Műhelybemutató",
+     "ro": "Atelier deschis",
+     "en": "Workshop open to guests"
     },
     "place": {
      "hu": "Műhely",
      "ro": "Atelier",
      "en": "Workshop"
     },
-    "minutes": 240
+    "text": {
+     "hu": "Megmutatjuk, hogyan lesz a fából kanál.",
+     "ro": "Arătăm cum devine lemnul lingură.",
+     "en": "We show how wood becomes a spoon."
+    },
+    "minutes": 120
    }
   ]
  },
  "asks": {
-  "where": "garden",
-  "when": "memories",
-  "who": "hall"
+  "where": "path",
+  "when": "tools",
+  "who": "master"
  }
 }

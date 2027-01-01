@@ -22,7 +22,8 @@ Download the project, open the folder `site/` and double-click:
 
 | | |
 |---|---|
-| `site/index.html` | the house, with a community house, a school and a workshop as samples |
+| `site/index.html` | the house, and the way to everything else |
+| `site/reformatus.html` | a walk through Timișoara: eight drawn places, each with a page of its own |
 | `site/editor.html` | the Playground: furnish a house of your own, try it, download it as one file |
 | `site/gallery.html` | the gallery: two gifts for the day, and the whole collection |
 | `site/blueprint.html` | draw another house: a request for an AI, a checker, a preview |
@@ -53,6 +54,7 @@ hand. A drawing needs no twelve rooms: `houses/padocska/` has three active place
 ```
 houses/      the drawings (packages)        settings/   what their places say and open
 src/engine/  the viewer                     src/editor/ the editor
+city/        the eight places of the walk and the ways between them
 scenarios/   walks through a house          gallery/    sheets and pictures of the gallery
 src/site/    the pages around the house     blueprint/  the kit for new drawings
 tools/       checker, build, the gallery's desk, the programs that draw the two houses
@@ -60,14 +62,14 @@ site/        the finished pages, made by the build
 ```
 
 `node tools/build.js` makes `site/` and `release/` (Node 18 or newer, no packages); the same sources give the same bytes, and
-`npm run check` proves it. Browser tests: `test/browser.sh` and `test/guests.sh` (Docker). Releasing: [docs/RELEASE.md](docs/RELEASE.md). Accepting a gift:
+`npm run check` proves it. Browser tests: `test/browser.sh`, `test/guests.sh` and `test/walk.sh` (Docker). Releasing: [docs/RELEASE.md](docs/RELEASE.md). Accepting a gift:
 [docs/GALLERY.md](docs/GALLERY.md). Another language: [docs/LANGUAGES.md](docs/LANGUAGES.md). How the parts stay apart and what is refused:
 [docs/FURNISHING.md](docs/FURNISHING.md). The engine and other programs: [docs/SHARED-ENGINE.md](docs/SHARED-ENGINE.md).
 
 ## Licences
 
-Different parts, different licences. The viewer and the editor are MIT, Copyright (c) 2027 Zoltán Kabai. The two drawings are CC BY 4.0, the
-template and schemas CC0 1.0, the checker MIT. A few parts (build, tests, drawing programs, documents) have no licence yet. The whole
+Different parts, different licences. The viewer and the editor are MIT, Copyright (c) 2027 Zoltán Kabai. PANIS MELLEUS and DOMUS are CC BY 4.0, the
+template and schemas CC0 1.0, the checker MIT. A few parts (the eight drawings of the walk, build, tests, drawing programs, documents) have no licence yet. The whole
 list: [ORIGIN.md](ORIGIN.md). A finished house carries its notices with it.
 
 ---

@@ -1,0 +1,42 @@
+{
+ "format": "edificare-setting/v1",
+ "house": "reformatus",
+ "title": {
+  "hu": "Belvárosi református templom",
+  "ro": "Biserica reformată din centru",
+  "en": "Reformed church in the city centre"
+ },
+ "label": {
+  "hu": "Református templom",
+  "ro": "Biserica reformată",
+  "en": "Reformed church"
+ },
+ "view": "exterior",
+ "places": {
+  "organ": {
+   "do": "card",
+   "text": {
+    "hu": "Kóruspróba · csütörtök 18.00. Az első alkalomra elég, ha szeretsz énekelni. (Kitalált program.)",
+    "ro": "Repetiție de cor · joi, ora 18. Prima dată ajunge să-ți placă să cânți. (Program inventat.)",
+    "en": "Choir rehearsal · Thursday 18:00. For the first time it is enough if you like to sing. (An invented programme.)"
+   }
+  },
+  "bible": {
+   "do": "card",
+   "text": {
+    "hu": "A mélységből · 130. zsoltár. Melyik szót vinnéd ma haza?",
+    "ro": "Din adâncuri · Psalmul 130. Ce cuvânt ai lua azi cu tine acasă?",
+    "en": "Out of the depths · Psalm 130. Which word would you take home today?"
+   }
+  },
+  "pulpit": {
+   "do": "card",
+   "text": {
+    "hu": "Vasárnap 10.00 · istentisztelet. Utána beszélgetés a padsorok között. (Kitalált program.)",
+    "ro": "Duminică, ora 10 · slujbă. Apoi stăm de vorbă printre bănci. (Program inventat.)",
+    "en": "Sunday 10:00 · service. Afterwards we talk among the pews. (An invented programme.)"
+   }
+  }
+ },
+ "stars": []
+}

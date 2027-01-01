@@ -1,0 +1,50 @@
+{
+ "format": "edificare-setting/v1",
+ "house": "opera",
+ "title": {
+  "hu": "Operaház",
+  "ro": "Opera Națională Română din Timișoara",
+  "en": "Opera house"
+ },
+ "label": {
+  "hu": "Opera",
+  "ro": "Opera",
+  "en": "Opera"
+ },
+ "view": "exterior",
+ "places": {
+  "stage": {
+   "do": "card",
+   "text": {
+    "hu": "Ma este Temesvár játssza a főszerepet. Felismered a díszletet?",
+    "ro": "În seara asta, Timișoara joacă rolul principal. Recunoști decorul?",
+    "en": "Tonight Timișoara plays the leading part. Do you recognise the set?"
+   }
+  },
+  "box": {
+   "do": "card",
+   "text": {
+    "hu": "Kit hívnál meg ide az első előadására?",
+    "ro": "Pe cine ai invita aici la primul spectacol de operă din viața sa?",
+    "en": "Whom would you invite here to the first opera of their life?"
+   }
+  },
+  "chandelier": {
+   "do": "card",
+   "text": {
+    "hu": "Az utolsó pillanat, mielőtt kialszanak a fények. Mi hallatszik a teremben?",
+    "ro": "Ultima clipă înainte să se stingă luminile. Ce se aude în sală?",
+    "en": "The last moment before the lights go out. What can be heard in the hall?"
+   }
+  },
+  "seat": {
+   "do": "card",
+   "text": {
+    "hu": "A melletted ülő néző ugyanazt látja. Vajon ugyanazt meséli majd el?",
+    "ro": "Omul de lângă tine vede același spectacol. Oare veți povesti la fel ce ați văzut?",
+    "en": "The person beside you sees the same. Will they tell the same story afterwards?"
+   }
+  }
+ },
+ "stars": []
+}

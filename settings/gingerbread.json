@@ -1,0 +1,318 @@
+{
+ "format": "edificare-setting/v2",
+ "house": "panis-melleus",
+ "title": "PANIS MELLEUS",
+ "label": {
+  "hu": "Mézeskalácsház",
+  "ro": "Casa de turtă dulce",
+  "en": "Gingerbread house"
+ },
+ "places": {
+  "garden": {
+   "do": "card",
+   "name": {
+    "hu": "Kerti pad",
+    "ro": "Banca din grădină",
+    "en": "Garden bench"
+   },
+   "text": {
+    "hu": "Hogyan jutok ide? Ez a ház kitalált, ezért most csak egy általános térkép nyílik. Itt a te címed nyílhat meg. A virágoknak itt semmi dolguk, csak szépek.",
+    "ro": "Cum ajung aici? Casa aceasta este inventată, de aceea se deschide doar o hartă generală. Aici se poate deschide adresa ta. Florile de aici nu au nicio treabă, doar sunt frumoase.",
+    "en": "How do I get here? This house is invented, so only a general map opens. Your own address can open here. The flowers here have nothing to do but be beautiful."
+   },
+   "url": "https://www.google.com/maps/"
+  },
+  "hall": {
+   "do": "card",
+   "text": {
+    "hu": "Minta Anna, kitalált házigazda.\nItt a te névjegyed, honlapod vagy kapcsolatfelvételi oldalad nyílhat meg. Ehhez a mintához nem tartozik telefonszám.",
+    "ro": "Ana Exemplu, gazdă inventată.\nAici se poate deschide cartea ta de vizită, pagina ta sau pagina ta de contact. Exemplul nu are număr de telefon.",
+    "en": "Anna Sample, an invented host.\nYour own card, website or contact page can open here. No telephone number belongs to this sample."
+   }
+  },
+  "memories": {
+   "do": "week",
+   "name": {
+    "hu": "Heti program",
+    "ro": "Programul săptămânii",
+    "en": "Week plan"
+   },
+   "text": {
+    "hu": "Kitalált program, a tiéddel cserélhető ki.",
+    "ro": "Program inventat; îl poți înlocui cu al tău.",
+    "en": "An invented programme; replace it with yours."
+   }
+  },
+  "library": {
+   "do": "card",
+   "text": {
+    "hu": "Olvasni, utánanézni, tanulni. Két példa, mindkettő külső oldal.",
+    "ro": "De citit, de căutat, de învățat. Două exemple, ambele pagini externe.",
+    "en": "To read, look up and learn. Two examples, both are outside pages."
+   },
+   "url": {
+    "hu": "https://hu.wikipedia.org/",
+    "ro": "https://ro.wikipedia.org/",
+    "en": "https://en.wikipedia.org/"
+   },
+   "links": [
+    {
+     "name": {
+      "hu": "Khan Academy, tananyagok",
+      "ro": "Khan Academy, lecții",
+      "en": "Khan Academy, lessons"
+     },
+     "url": "https://www.khanacademy.org/"
+    }
+   ]
+  },
+  "parlour": {
+   "do": "card",
+   "name": {
+    "hu": "Hirdetőtábla",
+    "ro": "Avizier",
+    "en": "Notice board"
+   },
+   "text": {
+    "hu": "Általános példa: a Facebook kezdőlapja, nem a ház oldala. Cseréld a saját oldaladra vagy egy közösségi programra.",
+    "ro": "Exemplu general: prima pagină Facebook, nu pagina casei. Înlocuiește-o cu pagina ta sau cu un program al comunității.",
+    "en": "A general example: the first page of Facebook, not a page of this house. Replace it with your own page or an event."
+   },
+   "url": "https://www.facebook.com/"
+  },
+  "study": {
+   "do": "card",
+   "name": {
+    "hu": "Mit vállalunk?",
+    "ro": "Ce oferim?",
+    "en": "What do we offer?"
+   },
+   "text": {
+    "hu": "Kitalált példa, átírható:\nNagyterem, egy délután | 100 lej\nKisterem, egy óra | 20 lej\nKözös asztal szombaton | ingyenes\nIdőpontkéréshez a saját linked kerülhet ide.",
+    "ro": "Exemplu inventat, se poate rescrie:\nSala mare, o după-amiază | 100 lei\nSala mică, o oră | 20 lei\nMasa comună, sâmbăta | gratuit\nPentru programări poți pune aici linkul tău.",
+    "en": "An invented example, to be rewritten:\nGreat hall, one afternoon | 100 lei\nSmall room, one hour | 20 lei\nCommon table on Saturday | free\nYour own link for appointments can stand here."
+   }
+  },
+  "atlas": {
+   "do": "card",
+   "text": {
+    "hu": "A ház nyilvános forráskódja. Bárki megnézheti, hogyan készült.",
+    "ro": "Codul sursă public al casei. Oricine poate vedea cum este făcută.",
+    "en": "The public source code of the house. Anybody can see how it is made."
+   },
+   "url": "https://github.com/zolikabai/panis-melleus"
+  },
+  "cellar": {
+   "do": "card",
+   "text": {
+    "hu": "Méz, liszt, dió, szegfűszeg. Egy házhoz ennyi elég.",
+    "ro": "Miere, făină, nuci, cuișoare. Pentru o casă e de ajuns.",
+    "en": "Honey, flour, walnuts, cloves. That is enough for a house."
+   }
+  },
+  "bath": {
+   "do": "card",
+   "text": {
+    "hu": "Aki sokáig néz a tükörbe, arra néha visszapillant.",
+    "ro": "Dacă privești mult în oglindă, uneori te privește și ea.",
+    "en": "If you look into the mirror for long, it sometimes looks back."
+   }
+  },
+  "guests": {
+   "do": "none"
+  },
+  "wardrobe": {
+   "do": "none"
+  },
+  "apothecary": {
+   "do": "none"
+  },
+  "radio": {
+   "do": "none"
+  },
+  "cloud": {
+   "do": "none"
+  },
+  "sun": {
+   "do": "card",
+   "text": {
+    "hu": "Mire elég ma a világosság?",
+    "ro": "Pentru ce ajunge lumina de azi?",
+    "en": "What is there light enough for today?"
+   }
+  },
+  "moon": {
+   "do": "card",
+   "text": {
+    "hu": "Mi volt ma jó?",
+    "ro": "Ce a fost bun astăzi?",
+    "en": "What was good today?"
+   }
+  }
+ },
+ "stars": [
+  {
+   "do": "card",
+   "name": {
+    "hu": "Egy csillag",
+    "ro": "O stea",
+    "en": "A star"
+   },
+   "text": {
+    "hu": "Kívánj valamit, és ne mondd el senkinek.",
+    "ro": "Pune-ți o dorință și nu o spune nimănui.",
+    "en": "Make a wish and tell nobody."
+   }
+  }
+ ],
+ "week": {
+  "zone": "Europe/Bucharest",
+  "events": [
+   {
+    "day": 1,
+    "at": "18:00",
+    "title": {
+     "hu": "Bibliaóra",
+     "ro": "Studiu biblic",
+     "en": "Bible study"
+    },
+    "place": {
+     "hu": "Kisterem",
+     "ro": "Sala mică",
+     "en": "Small room"
+    },
+    "text": {
+     "hu": "Kezdőket is várunk.",
+     "ro": "Îi așteptăm și pe începători.",
+     "en": "Beginners are welcome."
+    },
+    "minutes": 60
+   },
+   {
+    "day": 2,
+    "at": "16:00",
+    "title": {
+     "hu": "Varrókör",
+     "ro": "Cerc de croitorie",
+     "en": "Sewing circle"
+    },
+    "place": {
+     "hu": "Kisterem",
+     "ro": "Sala mică",
+     "en": "Small room"
+    },
+    "text": {
+     "hu": "Tű és cérna van, anyagot hozz.",
+     "ro": "Avem ac și ață, adu material.",
+     "en": "We have needle and thread, bring some cloth."
+    },
+    "minutes": 120
+   },
+   {
+    "day": 3,
+    "at": "19:00",
+    "title": {
+     "hu": "Kóruspróba",
+     "ro": "Repetiție de cor",
+     "en": "Choir rehearsal"
+    },
+    "place": {
+     "hu": "Nagyterem",
+     "ro": "Sala mare",
+     "en": "Great hall"
+    },
+    "text": {
+     "hu": "Kottát adunk.",
+     "ro": "Dăm noi partiturile.",
+     "en": "Scores are here."
+    },
+    "minutes": 90
+   },
+   {
+    "day": 4,
+    "at": "17:00",
+    "title": {
+     "hu": "Ifjúsági kör",
+     "ro": "Întâlnirea tinerilor",
+     "en": "Youth circle"
+    },
+    "place": {
+     "hu": "Nagyterem",
+     "ro": "Sala mare",
+     "en": "Great hall"
+    },
+    "text": {
+     "hu": "Beszélgetés és társasjáték.",
+     "ro": "Discuții și jocuri de societate.",
+     "en": "Talk and board games."
+    },
+    "minutes": 90
+   },
+   {
+    "day": 5,
+    "at": "16:00",
+    "title": {
+     "hu": "Káté",
+     "ro": "Ora de catehism",
+     "en": "Catechism class"
+    },
+    "place": {
+     "hu": "Kisterem",
+     "ro": "Sala mică",
+     "en": "Small room"
+    },
+    "text": {
+     "hu": "Iskolásoknak.",
+     "ro": "Pentru școlari.",
+     "en": "For schoolchildren."
+    },
+    "minutes": 60
+   },
+   {
+    "day": 6,
+    "at": "10:00",
+    "title": {
+     "hu": "Játszóház",
+     "ro": "Atelier de joacă",
+     "en": "Playhouse"
+    },
+    "place": {
+     "hu": "Nagyterem",
+     "ro": "Sala mare",
+     "en": "Great hall"
+    },
+    "text": {
+     "hu": "Kisgyerekeknek, szülővel.",
+     "ro": "Pentru copii mici, cu părinți.",
+     "en": "For small children with a parent."
+    },
+    "minutes": 120
+   },
+   {
+    "day": 7,
+    "at": "15:00",
+    "title": {
+     "hu": "Nőszövetség",
+     "ro": "Asociația femeilor",
+     "en": "Women’s association"
+    },
+    "place": {
+     "hu": "Kisterem",
+     "ro": "Sala mică",
+     "en": "Small room"
+    },
+    "text": {
+     "hu": "Tea mellett.",
+     "ro": "La un ceai.",
+     "en": "Over a cup of tea."
+    },
+    "minutes": 90
+   }
+  ]
+ },
+ "asks": {
+  "where": "garden",
+  "when": "memories",
+  "who": "hall"
+ }
+}

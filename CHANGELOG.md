@@ -2,6 +2,20 @@
 
 PANIS MELLEUS was born on **1 January 2027**.
 
+## 1.2.0 · not released yet
+
+A walk through Timișoara.
+
+- Eight new drawings beside the two houses: the Reformed church, the Bartók school, the Hungarian House, a wooden spoon workshop, a teenager's room,
+  Cinema Victoria, the opera house and the orthodox cathedral. Free pictures with invented programmes; no institution had a part in them.
+- Every place has a page and an address of its own (`bartok.html`, `opera.html` …) that holds its own drawing only, with ways from the cinema to the
+  Hungarian House and the opera, and from there to the cathedral and back. The menu keeps its five things.
+- The school, the workshop and the community house now live in houses of their own. Old addresses lead there; what they said in the gingerbread house
+  is still there as the sample "Gingerbread house", and older files open as before.
+- The air of a drawing moves with the walk: calm with the turtle, lively with the rabbit, not at all in the quiet, with "less motion", out of sight or in a
+  tab behind another one.
+- For free areas: a place called `door` leads in, a sign can be a small dot or wait to be found, a colour `around`. The formats and the checker's rules are unchanged.
+
 ## 1.1.0 · 1 January 2027
 
 The house receives guests.

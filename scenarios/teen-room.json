@@ -1,0 +1,44 @@
+{
+ "format": "edificare-scenario/v1",
+ "walks": [
+  {
+   "id": "turtle",
+   "steps": [
+    {
+     "place": "poster",
+     "text": {
+      "hu": "Egyetlen szoba. Négy látható jel. Az ötödiket ott keresd, ahol a fogantyú van.",
+      "ro": "O singură cameră. Patru semne care se văd. Pe al cincilea caută-l unde este mânerul.",
+      "en": "One single room. Four signs you can see. Look for the fifth where the handle is."
+     }
+    },
+    {
+     "place": "desk"
+    },
+    {
+     "place": "telescope"
+    },
+    {
+     "place": "ball"
+    },
+    {
+     "place": "hideaway"
+    }
+   ]
+  },
+  {
+   "id": "rabbit",
+   "steps": [
+    {
+     "place": "poster"
+    },
+    {
+     "place": "telescope"
+    },
+    {
+     "place": "ball"
+    }
+   ]
+  }
+ ]
+}

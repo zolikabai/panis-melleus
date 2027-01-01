@@ -1,0 +1,52 @@
+{
+ "format": "edificare-scenario/v1",
+ "walks": [
+  {
+   "id": "turtle",
+   "steps": [
+    {
+     "place": "door",
+     "view": "exterior",
+     "text": {
+      "hu": "A téren állsz. A nagy boltív alatt nyílik a bejárat.",
+      "ro": "Ești în piață. Intrarea se află sub arcada mare.",
+      "en": "You are standing in the square. The entrance is below the great arch."
+     }
+    },
+    {
+     "place": "stage",
+     "view": "interior"
+    },
+    {
+     "place": "box",
+     "view": "interior"
+    },
+    {
+     "place": "chandelier",
+     "view": "interior"
+    },
+    {
+     "place": "seat",
+     "view": "interior"
+    }
+   ]
+  },
+  {
+   "id": "rabbit",
+   "steps": [
+    {
+     "place": "door",
+     "view": "exterior"
+    },
+    {
+     "place": "stage",
+     "view": "interior"
+    },
+    {
+     "place": "chandelier",
+     "view": "interior"
+    }
+   ]
+  }
+ ]
+}

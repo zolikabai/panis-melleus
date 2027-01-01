@@ -1,0 +1,52 @@
+{
+ "format": "edificare-scenario/v1",
+ "walks": [
+  {
+   "id": "turtle",
+   "steps": [
+    {
+     "place": "door",
+     "view": "exterior",
+     "text": {
+      "hu": "Az öt boltív közül a középsőn át léphetsz be.",
+      "ro": "Intră pe sub arcada din mijloc.",
+      "en": "There are five arches. Go in through the middle one."
+     }
+    },
+    {
+     "place": "candles",
+     "view": "interior"
+    },
+    {
+     "place": "iconostasis",
+     "view": "interior"
+    },
+    {
+     "place": "chandelier",
+     "view": "interior"
+    },
+    {
+     "place": "icon",
+     "view": "interior"
+    }
+   ]
+  },
+  {
+   "id": "rabbit",
+   "steps": [
+    {
+     "place": "door",
+     "view": "exterior"
+    },
+    {
+     "place": "candles",
+     "view": "interior"
+    },
+    {
+     "place": "iconostasis",
+     "view": "interior"
+    }
+   ]
+  }
+ ]
+}

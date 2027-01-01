@@ -1,0 +1,50 @@
+{
+ "format": "edificare-setting/v1",
+ "house": "katedralis",
+ "title": {
+  "hu": "Ortodox katedrális",
+  "ro": "Catedrala Mitropolitană din Timișoara",
+  "en": "Orthodox cathedral"
+ },
+ "label": {
+  "hu": "Katedrális",
+  "ro": "Catedrala",
+  "en": "Cathedral"
+ },
+ "view": "exterior",
+ "places": {
+  "candles": {
+   "do": "card",
+   "text": {
+    "hu": "Kinek az emlékére gyújtanál most egy gyertyát? Maradj itt egy percig, ha jólesik.",
+    "ro": "În amintirea cui ai aprinde acum o lumânare? Dacă vrei, mai rămâi aici un minut.",
+    "en": "In whose memory would you light a candle now? Stay here for a minute if you like."
+   }
+  },
+  "iconostasis": {
+   "do": "card",
+   "text": {
+    "hu": "Nézd végig az arcokat. Melyiknél időzöl el?",
+    "ro": "Privește chipurile, unul câte unul. La care te oprești?",
+    "en": "Look at the faces, one after another. At which do you linger?"
+   }
+  },
+  "chandelier": {
+   "do": "card",
+   "text": {
+    "hu": "Az Operaházban kialszanak a fények, mielőtt elkezdődik az előadás. Itt mi kezdődik a csendben?",
+    "ro": "La Operă se sting luminile înainte de spectacol. Aici, ce începe în liniște?",
+    "en": "At the opera the lights go out before the performance. What begins here in the silence?"
+   }
+  },
+  "icon": {
+   "do": "card",
+   "text": {
+    "hu": "Ha most csak egyetlen szót mondhatnál, mi lenne az?",
+    "ro": "Dacă ai putea rosti acum un singur cuvânt, care ar fi acela?",
+    "en": "If you could say only one word now, what would it be?"
+   }
+  }
+ },
+ "stars": []
+}

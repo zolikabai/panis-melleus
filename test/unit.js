@@ -22,7 +22,7 @@ const spoken = (v, f) => { if (!v || typeof v !== 'object') return; if ('hu' in 
 for (const f of fs.readdirSync(dir + '/settings')) assert(S.check(fs.readFileSync(`${dir}/settings/${f}`, 'utf8')).ok, f);
 const load = (id, change = (n, t) => t) => fs.readdirSync(`${dir}/houses/${id}`).map(n => [n, new Uint8Array(Buffer.from(change(n, fs.readFileSync(`${dir}/houses/${id}/${n}`, 'latin1')), 'latin1'))]);
 (async () => {
-  for (const id of ['panis-melleus', 'domus', 'padocska']) assert((await C.inspect(load(id))).ok, id);
+  for (const id of fs.readdirSync(dir + '/houses')) assert((await C.inspect(load(id))).ok, id);
   const say = async (n, f) => { const r = await C.inspect(load('padocska', (m, t) => m === n ? f(t) : t)); return r.ok ? 'ok' : r.errors[0].code; }, B = f => say('blueprint.json', t => { const j = JSON.parse(t); f(j); return JSON.stringify(j); });
   assert.strictEqual(await B(j => { j.views.interior.areas.bench[0] = 790; }), 'place-out'); assert.strictEqual(await B(j => { j.areas.extra = { name: { en: 'x' } }; }), 'room-missing'); assert.strictEqual(await B(j => { delete j.areas.bench; }), 'unknown'); assert.strictEqual(await B(j => { j.views.exterior = { ...j.views.interior, file: 'exterior.svg' }; }), 'file-missing');
   assert.strictEqual(await B(j => { for (let i = 0; i < 50; i++) { j.areas['a' + i] = { name: { en: 'a' } }; j.views.interior.areas['a' + i] = [i, 0, 60, 60]; } }), 'ok'); assert.strictEqual(await say('interior.svg', t => t.replace('</svg>', '<image/></svg>')), 'element'); assert.strictEqual(await say('palette.json', t => t.replace('#fffaf0', '#3b2a1f')), 'contrast');

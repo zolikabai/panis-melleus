@@ -1,0 +1,48 @@
+{
+ "format": "edificare-scenario/v1",
+ "walks": [
+  {
+   "id": "turtle",
+   "steps": [
+    {
+     "place": "door",
+     "view": "exterior",
+     "text": {
+      "hu": "Belépés a nézőtérre.",
+      "ro": "Intră în sală.",
+      "en": "Step into the auditorium."
+     }
+    },
+    {
+     "place": "screen",
+     "view": "interior"
+    },
+    {
+     "place": "seats",
+     "view": "interior"
+    },
+    {
+     "place": "after",
+     "view": "interior"
+    }
+   ]
+  },
+  {
+   "id": "rabbit",
+   "steps": [
+    {
+     "place": "door",
+     "view": "exterior"
+    },
+    {
+     "place": "screen",
+     "view": "interior"
+    },
+    {
+     "place": "after",
+     "view": "interior"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "format": "edificare-gallery/v1",
+ "id": "reformed",
+ "kind": "drawing",
+ "name": {
+  "hu": "Belvárosi református templom",
+  "ro": "Biserica reformată din centru",
+  "en": "Reformed church in the city centre"
+ },
+ "about": {
+  "hu": "Orgona, nyitott Biblia, szószék. Szabad rajz, kitalált programmal.",
+  "ro": "Orgă, Biblie deschisă, amvon. Desen liber, cu program inventat.",
+  "en": "Organ, open Bible, pulpit. A free drawing with an invented programme."
+ },
+ "creator": "PANIS MELLEUS",
+ "origin": {
+  "hu": "Ehhez a projekthez készült, 2027",
+  "ro": "Făcut pentru acest proiect, 2027",
+  "en": "Made for this project, 2027"
+ },
+ "licence": {
+  "drawing": "licence not chosen yet",
+  "words": ""
+ },
+ "may": {
+  "view": true,
+  "copy": true,
+  "download": true,
+  "embed": true
+ },
+ "house": "reformatus",
+ "setting": "settings/reformed.json",
+ "scenario": "scenarios/reformed.json",
+ "links": []
+}

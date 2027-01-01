@@ -1,0 +1,191 @@
+[
+ {
+  "page": "reformatus",
+  "sheet": "reformed",
+  "title": {
+   "hu": "Belvárosi református templom",
+   "ro": "Biserica reformată din centru",
+   "en": "Reformed church in the city centre"
+  },
+  "short": {
+   "hu": "Református templom",
+   "ro": "Biserica reformată",
+   "en": "Reformed church"
+  },
+  "threshold": {
+   "hu": "Balra a kakasos torony és a bérlakások. A kaputól jobbra, a hosszú ablakok mögött van a templomhajó. Alatta, a parókia falán Szegedi Kis István mellszobra látható.",
+   "ro": "În stânga, turnul cu cocoș și locuințele. În dreapta porții, în spatele ferestrelor înalte, este nava bisericii. Dedesubt, pe zidul parohiei, se vede bustul lui Szegedi Kis István.",
+   "en": "On the left the tower with the weathercock, and the flats. To the right of the gate, behind the tall windows, is the nave. Below it, on the wall of the parsonage, you see the bust of István Szegedi Kis."
+  },
+  "ways": []
+ },
+ {
+  "page": "bartok",
+  "sheet": "school",
+  "title": {
+   "hu": "Bartók Béla Líceum",
+   "ro": "Liceul Bartók Béla",
+   "en": "Bartók Béla School"
+  },
+  "short": {
+   "hu": "Bartók",
+   "ro": "Bartók",
+   "en": "Bartók"
+  },
+  "threshold": {
+   "hu": "Mi köti össze a háromszöget, a kottát és a földgömböt?",
+   "ro": "Ce leagă triunghiul, portativul și globul?",
+   "en": "What connects the triangle, the staves and the globe?"
+  },
+  "ways": []
+ },
+ {
+  "page": "magyar-haz",
+  "sheet": "community",
+  "title": {
+   "hu": "Magyar Ház",
+   "ro": "Casa Maghiară",
+   "en": "Hungarian House"
+  },
+  "short": {
+   "hu": "Magyar Ház",
+   "ro": "Casa Maghiară",
+   "en": "Hungarian House"
+  },
+  "threshold": {
+   "hu": "Az erkély alatt nyílik az út a színpadhoz.",
+   "ro": "Sub balcon se deschide drumul spre scenă.",
+   "en": "Below the balcony the way to the stage opens."
+  },
+  "ways": [
+   {
+    "to": "cinema-victoria",
+    "view": "interior"
+   }
+  ]
+ },
+ {
+  "page": "fakanalmuhely",
+  "sheet": "workshop",
+  "title": {
+   "hu": "Fakanálműhely",
+   "ro": "Atelierul de linguri de lemn",
+   "en": "Wooden spoon workshop"
+  },
+  "short": {
+   "hu": "Fakanálműhely",
+   "ro": "Atelierul de linguri",
+   "en": "Spoon workshop"
+  },
+  "threshold": {
+   "hu": "A két keresztbe tett kanál a mester cégére.",
+   "ro": "Cele două linguri încrucișate sunt firma meșterului.",
+   "en": "The two crossed spoons are the sign of the master."
+  },
+  "ways": []
+ },
+ {
+  "page": "tiniszoba",
+  "sheet": "teen-room",
+  "title": {
+   "hu": "Tiniszoba",
+   "ro": "Camera unui adolescent",
+   "en": "A teenager’s room"
+  },
+  "short": {
+   "hu": "Tiniszoba",
+   "ro": "Camera de adolescent",
+   "en": "Teenager’s room"
+  },
+  "threshold": {
+   "hu": "Egyetlen szoba. Négy látható jel. Az ötödiket ott keresd, ahol a fogantyú van.",
+   "ro": "O singură cameră. Patru semne care se văd. Pe al cincilea caută-l unde este mânerul.",
+   "en": "One single room. Four signs you can see. Look for the fifth where the handle is."
+  },
+  "ways": []
+ },
+ {
+  "page": "cinema-victoria",
+  "sheet": "cinema",
+  "title": {
+   "hu": "Cinema Victoria",
+   "ro": "Cinema Victoria",
+   "en": "Cinema Victoria"
+  },
+  "short": {
+   "hu": "Cinema Victoria",
+   "ro": "Cinema Victoria",
+   "en": "Cinema Victoria"
+  },
+  "threshold": {
+   "hu": "Belépés a nézőtérre.",
+   "ro": "Intră în sală.",
+   "en": "Step into the auditorium."
+  },
+  "ways": [
+   {
+    "to": "magyar-haz",
+    "view": "exterior",
+    "place": "screen"
+   },
+   {
+    "to": "opera",
+    "view": "exterior"
+   }
+  ]
+ },
+ {
+  "page": "opera",
+  "sheet": "opera-house",
+  "title": {
+   "hu": "Operaház",
+   "ro": "Opera Națională Română din Timișoara",
+   "en": "Opera house"
+  },
+  "short": {
+   "hu": "Opera",
+   "ro": "Opera",
+   "en": "Opera"
+  },
+  "threshold": {
+   "hu": "A téren állsz. A nagy boltív alatt nyílik a bejárat.",
+   "ro": "Ești în piață. Intrarea se află sub arcada mare.",
+   "en": "You are standing in the square. The entrance is below the great arch."
+  },
+  "ways": [
+   {
+    "to": "cinema-victoria",
+    "view": "interior"
+   },
+   {
+    "to": "katedralis",
+    "view": "exterior"
+   }
+  ]
+ },
+ {
+  "page": "katedralis",
+  "sheet": "cathedral",
+  "title": {
+   "hu": "Ortodox katedrális",
+   "ro": "Catedrala Mitropolitană din Timișoara",
+   "en": "Orthodox cathedral"
+  },
+  "short": {
+   "hu": "Katedrális",
+   "ro": "Catedrala",
+   "en": "Cathedral"
+  },
+  "threshold": {
+   "hu": "Az öt boltív közül a középsőn át léphetsz be.",
+   "ro": "Intră pe sub arcada din mijloc.",
+   "en": "There are five arches. Go in through the middle one."
+  },
+  "ways": [
+   {
+    "to": "opera",
+    "view": "exterior"
+   }
+  ]
+ }
+]

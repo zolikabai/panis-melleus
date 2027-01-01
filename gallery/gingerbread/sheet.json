@@ -1,0 +1,43 @@
+{
+ "format": "edificare-gallery/v1",
+ "id": "gingerbread",
+ "kind": "furnishing",
+ "name": {
+  "hu": "Mézeskalácsház",
+  "ro": "Casa de turtă dulce",
+  "en": "Gingerbread house"
+ },
+ "about": {
+  "hu": "Közösségi ház heti programmal, a mézeskalácsház szobáiban. Kitalált példa.",
+  "ro": "Casă a comunității cu program săptămânal, în camerele casei de turtă dulce. Exemplu inventat.",
+  "en": "A community house with a week plan in the rooms of the gingerbread house. An invented example."
+ },
+ "creator": "DIGITAL'S ELF / EDIFICARE",
+ "origin": {
+  "hu": "A DIGITAL'S ELF / EDIFICARE számára rajzolva, 2026",
+  "ro": "Desenat pentru DIGITAL'S ELF / EDIFICARE, 2026",
+  "en": "Drawn for DIGITAL'S ELF / EDIFICARE, 2026"
+ },
+ "licence": {
+  "drawing": "CC-BY-4.0",
+  "words": ""
+ },
+ "may": {
+  "view": true,
+  "copy": true,
+  "download": true,
+  "embed": true
+ },
+ "house": "panis-melleus",
+ "setting": "settings/gingerbread.json",
+ "links": [
+  "https://www.google.com/maps/",
+  "https://hu.wikipedia.org/",
+  "https://ro.wikipedia.org/",
+  "https://en.wikipedia.org/",
+  "https://www.khanacademy.org/",
+  "https://www.facebook.com/",
+  "https://github.com/zolikabai/panis-melleus"
+ ],
+ "scenario": "scenarios/gingerbread.json"
+}

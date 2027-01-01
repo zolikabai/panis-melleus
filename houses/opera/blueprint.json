@@ -1,0 +1,73 @@
+{
+ "format": "edificare-free-house/v1",
+ "id": "opera",
+ "name": "OPERA",
+ "version": "1.0.0",
+ "author": "DIGITAL'S ELF / EDIFICARE",
+ "license": "licence not chosen yet",
+ "origin": "Drawn for PANIS MELLEUS, January 2027. A free picture inspired by a place in Timișoara; no photograph is in it, and no institution has a part in it.",
+ "description": { "hu": "Tér két lámpával, nagy boltív, bent vörös függöny, páholyok, csillár.", "ro": "Piață cu două felinare, o arcadă mare, înăuntru cortină roșie, loji, candelabru.", "en": "A square with two lamps, a great arch; inside a red curtain, boxes, a chandelier." },
+ "areas": {
+  "stage": {
+   "name": { "hu": "Színpad", "ro": "Scena", "en": "Stage" }
+  },
+  "box": {
+   "name": { "hu": "Páholy", "ro": "Loja", "en": "Box" }
+  },
+  "chandelier": {
+   "name": { "hu": "Csillár", "ro": "Candelabrul", "en": "Chandelier" }
+  },
+  "seat": {
+   "name": { "hu": "Zsöllye", "ro": "Fotoliul", "en": "Stalls" }
+  },
+  "door": {
+   "name": { "hu": "Belépek", "ro": "Intru", "en": "Go in" }
+  }
+ },
+ "views": {
+  "exterior": {
+   "file": "exterior.svg",
+   "box": [900, 510],
+   "areas": {
+    "door": [384, 360, 132, 78]
+   },
+   "labels": {
+    "door": [450, 405, 0]
+   },
+   "places": {
+    "air-1": { "at": [206, 320], "scale": 0.52 },
+    "air-2": { "at": [694, 320], "scale": 0.52 },
+    "air-3": { "at": [450, -1900] },
+    "air-4": { "at": [450, -1900] },
+    "air-5": { "at": [450, -1900] },
+    "air-6": { "at": [-50, 106], "to": [994, 118] }
+   }
+  },
+  "interior": {
+   "file": "interior.svg",
+   "box": [900, 510],
+   "areas": {
+    "stage": [246, 112, 408, 236],
+    "box": [0, 165, 205, 108],
+    "chandelier": [386, 8, 128, 92],
+    "seat": [528, 398, 114, 66]
+   },
+   "labels": {
+    "stage": [450, 277, 0],
+    "box": [117, 222, 0],
+    "chandelier": [450, 62, 0],
+    "seat": [585, 432, 0]
+   },
+   "places": {
+    "air-1": { "at": [450, 64] },
+    "air-2": { "at": [450, -1900] },
+    "air-3": { "at": [88, 121] },
+    "air-4": { "at": [773, 319] },
+    "air-5": { "at": [449, 88] },
+    "air-6": { "at": [450, -1900] },
+    "air-7": { "at": [709, 193] },
+    "air-8": { "at": [142, 280] }
+   }
+  }
+ }
+}

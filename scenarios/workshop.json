@@ -5,52 +5,25 @@
    "id": "turtle",
    "steps": [
     {
-     "place": "hall",
+     "place": "door",
+     "view": "exterior",
      "text": {
-      "hu": "Tedd le a kabátod. Ráérünk.",
-      "ro": "Lasă-ți haina. Avem timp.",
-      "en": "Hang up your coat. There is time."
+      "hu": "A két keresztbe tett kanál a mester cégére.",
+      "ro": "Cele două linguri încrucișate sunt firma meșterului.",
+      "en": "The two crossed spoons are the sign of the master."
      }
     },
     {
-     "place": "memories",
-     "text": {
-      "hu": "A falon ott a naptár. Mi van ma?",
-      "ro": "Pe perete este calendarul. Ce este azi?",
-      "en": "The calendar hangs on the wall. What is on today?"
-     }
+     "place": "samples",
+     "view": "interior"
     },
     {
-     "place": "study",
-     "text": {
-      "hu": "Mit vállalunk? Az asztalon ott az árlista.",
-      "ro": "Ce lucrări facem? Lista de prețuri e pe masă.",
-      "en": "What do we do? The price list is on the desk."
-     }
+     "place": "tools",
+     "view": "interior"
     },
     {
-     "place": "library",
-     "text": {
-      "hu": "Itt lehet utánanézni.",
-      "ro": "Aici poți căuta mai multe.",
-      "en": "Here you can look things up."
-     }
-    },
-    {
-     "place": "parlour",
-     "text": {
-      "hu": "A hirdetőtáblánál mindig van valaki.",
-      "ro": "La avizier e mereu cineva.",
-      "en": "There is always somebody at the board."
-     }
-    },
-    {
-     "place": "garden",
-     "text": {
-      "hu": "Ülj le a padra. A virágokkal nincs teendő.",
-      "ro": "Așază-te pe bancă. Florile nu cer nimic.",
-      "en": "Sit down on the bench. The flowers ask for nothing."
-     }
+     "place": "bench",
+     "view": "interior"
     }
    ]
   },
@@ -58,27 +31,30 @@
    "id": "rabbit",
    "steps": [
     {
-     "place": "garden",
+     "place": "path",
+     "view": "exterior",
      "text": {
-      "hu": "Hol van? A padtól indul az út.",
-      "ro": "Unde este? Drumul începe la bancă.",
-      "en": "Where is it? The way begins at the bench."
+      "hu": "Hol van? Itt indul az út.",
+      "ro": "Unde este? Aici începe drumul.",
+      "en": "Where is it? The way begins here."
      }
     },
     {
-     "place": "memories",
+     "place": "tools",
+     "view": "interior",
      "text": {
-      "hu": "Mikor van? A falon ott a naptár.",
-      "ro": "Când este? Calendarul este pe perete.",
-      "en": "When is it? The calendar hangs on the wall."
+      "hu": "Mikor van? Ott a naptár.",
+      "ro": "Când este? Acolo e calendarul.",
+      "en": "When is it? There is the calendar."
      }
     },
     {
-     "place": "hall",
+     "place": "master",
+     "view": "exterior",
      "text": {
-      "hu": "Kit kereshetek? Az ajtóban megmondják.",
-      "ro": "Pe cine caut? Se află la ușă.",
-      "en": "Whom can I ask? They will tell you at the door."
+      "hu": "Kit kereshetek? Itt megmondják.",
+      "ro": "Pe cine caut? Aici se află.",
+      "en": "Whom can I ask? They will tell you here."
      }
     }
    ]

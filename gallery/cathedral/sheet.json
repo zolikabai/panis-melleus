@@ -1,0 +1,35 @@
+{
+ "format": "edificare-gallery/v1",
+ "id": "cathedral",
+ "kind": "drawing",
+ "name": {
+  "hu": "Ortodox katedrális",
+  "ro": "Catedrala Mitropolitană din Timișoara",
+  "en": "Orthodox cathedral"
+ },
+ "about": {
+  "hu": "Gyertyák, ikonosztáz, csillár, ikon. Szabad rajz, sok csenddel.",
+  "ro": "Lumânări, iconostas, candelabru, icoană. Desen liber, cu multă liniște.",
+  "en": "Candles, iconostasis, chandelier, icon. A free drawing with much silence."
+ },
+ "creator": "PANIS MELLEUS",
+ "origin": {
+  "hu": "Ehhez a projekthez készült, 2027",
+  "ro": "Făcut pentru acest proiect, 2027",
+  "en": "Made for this project, 2027"
+ },
+ "licence": {
+  "drawing": "licence not chosen yet",
+  "words": ""
+ },
+ "may": {
+  "view": true,
+  "copy": true,
+  "download": true,
+  "embed": true
+ },
+ "house": "katedralis",
+ "setting": "settings/cathedral.json",
+ "scenario": "scenarios/cathedral.json",
+ "links": []
+}
