@@ -1,0 +1,30 @@
+{
+ "format": "edificare-gallery/v1",
+ "id": "domus",
+ "kind": "drawing",
+ "name": "DOMUS",
+ "about": {
+  "hu": "A hétvégi ház. Ma nincs teendő.",
+  "ro": "Casa de vacanță. Azi nu e nimic de făcut.",
+  "en": "The weekend house. Nothing to do today."
+ },
+ "creator": "DIGITAL'S ELF / EDIFICARE",
+ "origin": {
+  "hu": "A DIGITAL'S ELF / EDIFICARE számára rajzolva, 2026",
+  "ro": "Desenat pentru DIGITAL'S ELF / EDIFICARE, 2026",
+  "en": "Drawn for DIGITAL'S ELF / EDIFICARE, 2026"
+ },
+ "licence": {
+  "drawing": "CC-BY-4.0",
+  "words": ""
+ },
+ "may": {
+  "view": true,
+  "copy": true,
+  "download": true,
+  "embed": true
+ },
+ "house": "domus",
+ "setting": "settings/domus.json",
+ "links": []
+}

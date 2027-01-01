@@ -1,0 +1,30 @@
+{
+ "format": "edificare-gallery/v1",
+ "id": "panis-melleus",
+ "kind": "drawing",
+ "name": "PANIS MELLEUS",
+ "about": {
+  "hu": "Mézeskalácsház tizenkét helyiséggel, tetőkerttel és padlással.",
+  "ro": "Casă de turtă dulce cu douăsprezece încăperi, grădină pe acoperiș și pod.",
+  "en": "Gingerbread house with twelve rooms, a roof garden and an attic."
+ },
+ "creator": "DIGITAL'S ELF / EDIFICARE",
+ "origin": {
+  "hu": "A DIGITAL'S ELF / EDIFICARE számára rajzolva, 2026",
+  "ro": "Desenat pentru DIGITAL'S ELF / EDIFICARE, 2026",
+  "en": "Drawn for DIGITAL'S ELF / EDIFICARE, 2026"
+ },
+ "licence": {
+  "drawing": "CC-BY-4.0",
+  "words": ""
+ },
+ "may": {
+  "view": true,
+  "copy": true,
+  "download": true,
+  "embed": true
+ },
+ "house": "panis-melleus",
+ "setting": "settings/panis-melleus.json",
+ "links": []
+}
