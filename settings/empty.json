@@ -1,0 +1,16 @@
+{
+ "format": "edificare-setting/v1",
+ "house": "panis-melleus",
+ "title": {
+  "hu": "AZ ÉN HÁZAM",
+  "ro": "CASA MEA",
+  "en": "MY HOUSE"
+ },
+ "label": {
+  "hu": "Üres ház",
+  "ro": "Casă goală",
+  "en": "Empty house"
+ },
+ "places": {},
+ "stars": []
+}

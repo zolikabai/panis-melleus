@@ -1,0 +1,24 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "The order of a walk through a house: edificare-scenario/v1",
+ "$comment": "place is the key of a room, a thing or an area of the drawing. A stop whose place the drawing does not have is left out.",
+ "type": "object",
+ "properties": {
+  "format": { "const": "edificare-scenario/v1" },
+  "walks": { "type": "array", "maxItems": 4, "items": {
+   "type": "object",
+   "properties": {
+    "id": { "type": "string", "pattern": "^[a-z][a-z0-9-]{0,39}$", "$comment": "turtle and rabbit have a picture of their own" },
+    "name": { "$ref": "#/$defs/name" },
+    "steps": { "type": "array", "maxItems": 24, "items": { "type": "object", "properties": { "place": { "type": "string", "pattern": "^[a-z][a-z0-9-]{0,39}$" }, "view": { "enum": ["interior", "exterior"] }, "text": { "$ref": "#/$defs/text" } }, "required": ["place"], "additionalProperties": false } }
+   },
+   "required": ["id", "steps"], "additionalProperties": false
+  } }
+ },
+ "required": ["format", "walks"],
+ "additionalProperties": false,
+ "$defs": {
+  "name": { "anyOf": [{ "type": "string", "maxLength": 80 }, { "type": "object", "properties": { "hu": { "type": "string", "maxLength": 80 }, "ro": { "type": "string", "maxLength": 80 }, "en": { "type": "string", "maxLength": 80 } }, "additionalProperties": false }] },
+  "text": { "anyOf": [{ "type": "string", "maxLength": 300 }, { "type": "object", "properties": { "hu": { "type": "string", "maxLength": 300 }, "ro": { "type": "string", "maxLength": 300 }, "en": { "type": "string", "maxLength": 300 } }, "additionalProperties": false }] }
+ }
+}

@@ -1,11 +1,11 @@
 // The house: puts the drawing of a package on the page and lets it live. Three things stay apart: the drawing (a package: pictures,
 // colours, movements), the furnishing (what a place says or opens, see setting.js) and this engine. Neither of the first two can add
 // a program to it. Derived from the house of DIGITAL'S ELF 0.11.0; no server, no account, no request to anybody.
-//   const house = PanisMelleus.mount(element, { files, setting }, { lang, look, view, pick, high, others });
-//   house.update(setting) · house.destroy() · house.state()
+//   const house = PanisMelleus.mount(element, { files, setting, scenario }, { lang, look, view, size, pick, high, others, bar, top, edit, choices });
+//   house.update(setting, scenario) · house.walk('turtle') · house.destroy() · house.state()
 (() => {
   'use strict';
-  const NS = 'http://www.w3.org/2000/svg', S = self.HouseSetting, ROOMS = ['atlas', 'garden', 'memories', 'parlour', 'study', 'wardrobe', 'bath', 'guests', 'library', 'hall', 'apothecary', 'cellar'], SKY = ['sun', 'moon', 'cloud', 'left', 'right', 'dot'];
+  const NS = 'http://www.w3.org/2000/svg', S = self.HouseSetting, K = self.HouseWeek, WALKER = { turtle: '🐢', rabbit: '🐇' }, SIZES = ['', 'l', 'xl'], ROOMS = ['atlas', 'garden', 'memories', 'parlour', 'study', 'wardrobe', 'bath', 'guests', 'library', 'hall', 'apothecary', 'cellar'], SKY = ['sun', 'moon', 'cloud', 'left', 'right', 'dot'];
   const TIMES = ['dawn', 'day', 'dusk', 'night'], SEASONS = ['spring', 'summer', 'autumn', 'winter'], YEAR = ['winter', 'winter', 'spring', 'spring', 'spring', 'summer', 'summer', 'summer', 'autumn', 'autumn', 'autumn', 'winter'], GAP = { calm: 75, lively: 30, off: 75 };
   const fill = (s, ...a) => s.replace(/\{(\d)\}/g, (_, i) => a[i]), host = url => new URL(url).hostname.replace(/^www\./, '');
   const el = (tag, a = {}, ...kids) => { const e = document.createElement(tag); for (const k in a) if (a[k] !== undefined && a[k] !== false) k in e && typeof a[k] !== 'string' ? e[k] = a[k] : e.setAttribute(k, a[k]); e.append(...kids.filter(k => k || k === 0)); return e; };
@@ -38,32 +38,33 @@
 
   function mount(host0, house, o = {}) {
     const files = house.files, P = plan(files), palette = JSON.parse(files['palette.json']), moves0 = JSON.parse(files['animations.json'] || '{"ambient":[],"stories":[]}'), gone = new AbortController, on = (t, k, f, more) => t.addEventListener(k, f, { signal: gone.signal, ...more });
-    let D = house.setting, lang = o.lang || D.lang || S.LANGS.find(l => (navigator.language || '').toLowerCase().startsWith(l)) || 'en', W = self.HouseWords[lang], look = o.look || D.look || '', motion = D.motion || 'calm';
+    let D = house.setting, walks = [], size = SIZES.includes(o.size) ? o.size : '', walk = null, lang = o.lang || D.lang || S.LANGS.find(l => (navigator.language || '').toLowerCase().startsWith(l)) || 'en', W = self.HouseWords[lang], look = o.look || D.look || '', motion = D.motion || 'calm';
     const still = matchMedia('(prefers-reduced-motion:reduce)'), darkOut = matchMedia('(prefers-color-scheme:dark)'), dark = () => look ? look === 'dark' : darkOut.matches;
     let side = P.views.exterior && (o.view || D.view) === 'exterior' ? 'exterior' : 'interior', people, svg, layer, name = '', hushed = false, aquarium = false, next = 0, busy = false, told = '', cast = {}, ready = false, clock, last = [], from = null, names = false;
     const running = new Set, idle = new Set, view = () => P.views[name] || P.first, moves = () => motion !== 'off' && !still.matches && !hushed && !document.hidden;
 
     // ---- the page of the house
-    const root = el('div', { class: 'pm' }), style = el('style'), bar = el('header', { class: 'pm-bar' }), stage = el('section', { class: 'stage' }), canvas = el('div', { class: 'canvas' }), paint = el('div', { class: 'paint', 'aria-hidden': 'true' }, canvas), frame = el('div', { class: 'frame' }), touches = el('div', { class: 'touches' }), wait = el('p', { class: 'wait' }), back = el('button', { type: 'button' }), leave = el('div', { class: 'leave', hidden: true }, back), under = el('div', { class: 'under' }), toast = el('p', { class: 'toast', role: 'status' }), card = el('dialog', { class: 'card' });
-    stage.append(paint, frame, wait, leave); root.append(style, bar, stage, under, toast, card); host0.replaceChildren(root); if (o.pick) root.dataset.pick = '';
+    const root = el('div', { class: 'pm' }), style = el('style'), bar = el('header', { class: 'pm-bar' }), stage = el('section', { class: 'stage' }), canvas = el('div', { class: 'canvas' }), paint = el('div', { class: 'paint', 'aria-hidden': 'true' }, canvas), frame = el('div', { class: 'frame' }), touches = el('div', { class: 'touches' }), wait = el('p', { class: 'wait' }), back = el('button', { type: 'button' }), leave = el('div', { class: 'leave', hidden: true }, back), strip = el('div', { class: 'strip' }), under = el('div', { class: 'under' }), toast = el('p', { class: 'toast', role: 'status' }), card = el('dialog', { class: 'card' });
+    stage.append(paint, frame, wait, leave); root.append(style, bar, stage, strip, under, toast, card); bar.hidden = o.bar === false; root.dataset.size = size; host0.replaceChildren(root); if (o.pick) root.dataset.pick = '';
     style.textContent = sheet(P, palette);
 
-    const deed = key => D.places[key] || { do: 'none' }, acts = d => d.do !== 'none' && (d.do !== 'link' || !!S.safe(d.url)), called = (key, d = deed(key)) => S.told(d.name, lang) || placeName(P, key.replace(/^star-.*/, 'star'), lang);
+    const setWalks = s => { walks = ((s && s.walks) || []).map(w => ({ ...w, steps: w.steps.filter(x => P.places.includes(x.place)) })).filter(w => w.steps.length); }; setWalks(house.scenario);
+    const deed = key => D.places[key] || { do: 'none' }, acts = d => d.do !== 'none' && (d.do !== 'link' || !!S.safe(d.url, lang)), called = (key, d = deed(key)) => S.told(d.name, lang) || placeName(P, key.replace(/^star-.*/, 'star'), lang);
     // one thing that opens: a link, a button, or only a part of the picture
     function thing(key, d, cls, ...kids) {
       const live = acts(d), t = called(key, d), a = { class: `${cls}${live ? '' : ' plain'}`, 'data-key': key };
       if (o.pick) { const b = el('button', { ...a, type: 'button', 'aria-label': t }, ...kids); b.addEventListener('click', () => o.pick(key)); return b; }
       if (!live) return el('div', a, ...kids);
-      if (d.do === 'link') return el('a', { ...a, href: S.safe(d.url), target: '_blank', rel: 'noopener noreferrer', 'aria-label': `${t}, ${fill(W.newTab, host(S.safe(d.url)))}` }, ...kids);
+      if (d.do === 'link') return el('a', { ...a, href: S.safe(d.url, lang), target: '_blank', rel: 'noopener noreferrer', 'aria-label': `${t}, ${fill(W.newTab, host(S.safe(d.url, lang)))}` }, ...kids);
       const b = el('button', { ...a, type: 'button', 'aria-label': t, 'aria-haspopup': d.do === 'quiet' ? undefined : 'dialog' }, ...kids); b.addEventListener('click', () => open(key, d)); return b;
     }
     const tag = (key, d) => el('span', { class: 'tag' }, el('b', { dir: 'auto' }, called(key, d))), skyname = (key, d) => el('span', { class: 'skyname', dir: 'auto' }, called(key, d));
-    const tell = (key, d) => { const to = d.do === 'link' && S.safe(d.url); return el('span', { class: 'tell' }, el('b', { class: 'out' }, called(key, d)), to ? `↗ ${host(to)}` : ''); };
+    const tell = (key, d) => { const to = d.do === 'link' && S.safe(d.url, lang); return el('span', { class: 'tell' }, el('b', { class: 'out' }, called(key, d)), to ? `↗ ${host(to)}` : ''); };
     function furnish() {
       const keep = frame.contains(document.activeElement) && document.activeElement.dataset.key; frame.replaceChildren(); W = self.HouseWords[lang]; root.lang = lang; stage.setAttribute('aria-label', W.house); wait.textContent = W.wait;
       for (const k of P.places) {
         const d = deed(k), live = acts(d) || o.pick;
-        if (ROOMS.includes(k) && !P.free || P.free) { frame.append(thing(k, d, `spot r-${k}${P.free ? ' area' : ''}`, P.free && !acts(d) && !o.pick ? '' : tag(k, d), live ? tell(k, d) : '')); continue; }
+        if (ROOMS.includes(k) && !P.free || P.free) { frame.append(thing(k, d, `spot r-${k}${P.free ? ' area' : ''}`, P.free && !acts(d) && !o.pick ? '' : tag(k, d), live ? tell(k, d) : '', d.do === 'week' ? leaf() : '')); continue; }
         if (k === 'radio') { const e = thing(k, d, 'radio p-radio'); e.dataset.object = 'radio'; if (live) e.append(skyname(k, d)); frame.append(e); continue; }
         if (k === 'cloud') { const e = thing(k, d, 'cloud p-cloud', acts(d) || o.pick ? tag(k, d) : ''); e.dataset.object = 'cloud'; frame.append(e); continue; }
         if (!live && !/left|right/.test(k)) continue;
@@ -77,25 +78,49 @@
       if (P.views.exterior && Object.values(P.views).some(v => v.at.plate) && D.title) frame.append(el('span', { class: 'nameplate p-plate', 'aria-hidden': 'true' }, el('b', { dir: 'auto' }, S.told(D.title, lang))));
       frame.append(touches); if (people) objects(); words(); if (svg) { place(); dress(); } if (keep) { const e = frame.querySelector(`[data-key="${keep}"]`); if (e) e.focus({ preventScroll: true }); }
     }
+    // a calendar on the wall of the room that holds the week: the day of today, in the time of the place
+    const W1 = (date, form) => new Date(date).toLocaleDateString(lang, { timeZone: 'UTC', ...form }), hour = at => lang === 'hu' ? at.replace(':', '.') : at, week = () => D.week || { zone: S.ZONE, events: [] };
+    function leaf() { const d = K.today(week()); return el('span', { class: 'leaf', 'aria-hidden': 'true' }, el('i', {}, W1(d.date, { weekday: 'short' })), el('b', {}, String(new Date(d.date).getUTCDate()))); }
+    // where, when and whom: the three things a guest wants to know first. During a walk the same strip leads on
+    function strips() {
+      const was = strip.contains(document.activeElement) && document.activeElement.dataset.bar, b = (t, f, a) => { const e = el('button', { type: 'button', ...a }, ...[t].flat()); e.addEventListener('click', f); return e; }; strip.replaceChildren(); strip.className = 'strip' + (walk ? ' walking' : ''); strip.hidden = false;
+      if (walk) {
+        const n = walk.w.steps.length, s = walk.w.steps[walk.i], d = deed(s.place), icon = WALKER[walk.w.id] || '•', says = S.told(s.text, lang), last = walk.i === n - 1; strip.setAttribute('role', 'region'); strip.setAttribute('aria-label', walkName(walk.w));
+        strip.append(el('p', { class: 'where', 'aria-live': 'polite' }, el('span', { class: 'who', 'aria-hidden': 'true' }, icon), el('span', {}, el('b', { dir: 'auto' }, called(s.place, d)), el('small', {}, ' ' + fill(W.step, walk.i + 1, n)), says ? el('span', { class: 'says', dir: 'auto' }, says) : '', last ? el('span', { class: 'says soft' }, W.walkEnd) : '')),
+          el('div', { class: 'steps' }, b('◂ ' + W.stepBack, () => step(-1), { 'data-bar': 'back', disabled: !walk.i }), acts(d) ? b(W.seen, () => d.do === 'link' ? frame.querySelector(`[data-key="${s.place}"]`).click() : open(s.place, d), { 'data-bar': 'see' }) : '', last ? '' : b(W.stepOn + ' ▸', () => step(1), { 'data-bar': 'on', class: 'main' }), b(W.stepOut, () => walkOn(null), { 'data-bar': 'out', class: last ? 'main' : '' })));
+      } else {
+        const asks = o.pick || !D.asks ? [] : S.ASKS.filter(k => D.asks[k] && P.places.includes(D.asks[k]) && acts(deed(D.asks[k]))); strip.hidden = !asks.length; strip.setAttribute('role', 'group'); strip.setAttribute('aria-label', W.asks);
+        for (const k of asks) { const key = D.asks[k], d = deed(key); let more = called(key, d); if (d.do === 'week') { const e = K.next(week()); more = e ? `${K.today(week()).date === e.date ? W.isToday : W1(e.date, { weekday: 'long' })} ${hour(e.event.at)} · ${S.told(e.event.title, lang)}` : W.noDay; } strip.append(b([el('b', {}, W[k]), el('span', { dir: 'auto' }, more)], () => d.do === 'link' ? frame.querySelector(`[data-key="${key}"]`).click() : open(key, d), { 'data-bar': 'ask-' + k, 'data-ask': k })); }
+      }
+      if (was) { const e = strip.querySelector(`[data-bar="${was}"]:not([disabled])`) || strip.querySelector('.main,button:not([disabled])'); if (e) e.focus({ preventScroll: true }); }
+    }
+    const walkName = w => S.told(w.name, lang) || fill(W.walk, W[w.id] || w.id);
+    function here() { for (const e of frame.querySelectorAll('.walked')) e.classList.remove('walked'); if (!walk) return; const s = walk.w.steps[walk.i], e = frame.querySelector(`[data-key="${s.place}"]`); if (e) { e.classList.add('walked'); const r = e.getBoundingClientRect(), high = strip.getBoundingClientRect().top; if (r.top < 60 || r.bottom > high) scrollBy({ top: r.top - Math.max(70, (high - r.height) / 2), behavior: still.matches ? 'auto' : 'smooth' }); } }
+    function goStep() { const s = walk.w.steps[walk.i], want = s.view || (view().at[s.place] ? side : 'interior'); if (want !== side && P.views[want]) { side = want; sides(); paintNow(true); if (o.turned) o.turned({ view: side }); } strips(); here(); }
+    function step(n) { walk.i = Math.max(0, Math.min(walk.w.steps.length - 1, walk.i + n)); goStep(); }
+    function walkOn(id) { const w = id && walks.find(x => x.id === id), from = strip.contains(document.activeElement); if (aquarium) swim(false); walk = w ? { w, i: 0 } : null; if (w) { goStep(); const b = strip.querySelector('.main'); if (b) b.focus({ preventScroll: true }); } else { strips(); here(); const b = from && under.querySelector('[data-walk]'); if (b) b.focus({ preventScroll: true }); } if (o.turned) o.turned({ walk: w ? id : '' }); return !!w; }
+
     // header, buttons below and the house in words
     function words() {
       const title = S.told(D.title, lang) || P.print.name, button = (t, f, a = {}) => { const b = el('button', { type: 'button', ...a }, t); b.addEventListener('click', f); return b; };
       const half = new DOMParser().parseFromString(`<svg xmlns="${NS}" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17Z"/></svg>`, 'image/svg+xml').documentElement;
-      const was = bar.contains(document.activeElement) && document.activeElement.dataset.bar;
-      bar.replaceChildren(el('h1', { dir: 'auto' }, title), el('div', { class: 'tools' }, el('div', { class: 'langs', role: 'group', 'aria-label': W.langs }, ...S.LANGS.map(l => button(l.toUpperCase(), () => { lang = l; furnish(); if (o.turned) o.turned({ lang }); }, { lang: l, title: self.HouseWords[l].name, 'aria-label': `${l.toUpperCase()}, ${self.HouseWords[l].name}`, 'aria-pressed': String(l === lang), 'data-bar': l }))), button(half, () => { look = dark() ? 'light' : 'dark'; dress(); if (o.turned) o.turned({ look }); }, { class: 'scheme', title: W.look, 'aria-label': W.look, 'data-bar': 'look' })));
+      strips(); here(); const was = bar.contains(document.activeElement) && document.activeElement.dataset.bar;
+      bar.replaceChildren(el('h1', { dir: 'auto' }, title), el('div', { class: 'tools' }, el('div', { class: 'langs', role: 'group', 'aria-label': W.langs }, ...S.LANGS.map(l => button(l.toUpperCase(), () => { lang = l; furnish(); if (o.turned) o.turned({ lang }); }, { lang: l, title: self.HouseWords[l].name, 'aria-label': `${l.toUpperCase()}, ${self.HouseWords[l].name}`, 'aria-pressed': String(l === lang), 'data-bar': l }))), button(half, () => { look = dark() ? 'light' : 'dark'; dress(); if (o.turned) o.turned({ look }); }, { class: 'scheme', title: W.look, 'aria-label': W.look, 'data-bar': 'look' }), button('Aᴀ', () => { grow(SIZES[(SIZES.indexOf(size) + 1) % 3]); }, { class: 'size', title: W.size, 'aria-label': W.size, 'data-bar': 'size' })));
       if (was) { const b = bar.querySelector(`[data-bar=${was}]`); if (b) b.focus(); }
       const wasUnder = under.contains(document.activeElement) && document.activeElement.dataset.bar, opened = under.querySelector('details[open]'); under.replaceChildren();
       if (o.pick) return;
-      const acting = el('div', { class: 'acts' }); if (P.views.exterior) acting.append(button('', turnSides, { 'data-sides': '', 'data-bar': 'sides' })); if (!P.free && P.views.exterior) acting.append(button(W.names, () => { names = !names; sides(); }, { 'data-names-button': '', 'data-bar': 'names' }));
+      const acting = el('div', { class: 'acts' }); for (const w of walks) acting.append(button([WALKER[w.id] || '', ' ', walkName(w)].join('').trim(), () => walkOn(w.id), { 'data-walk': w.id, 'data-bar': 'walk-' + w.id })); if (P.views.exterior) acting.append(button('', turnSides, { 'data-sides': '', 'data-bar': 'sides' })); if (!P.free && P.views.exterior) acting.append(button(W.names, () => { names = !names; sides(); }, { 'data-names-button': '', 'data-bar': 'names' }));
       acting.append(button(W.aquarium, () => swim(true), { 'data-aquarium': '', 'data-bar': 'aquarium' }), button(W.hush, () => hush(!hushed, true), { 'data-hush': '', 'data-bar': 'hush' }));
       if (moves0.stories.length + moves0.ambient.length) acting.append(button(W.motion, () => { motion = motion === 'off' ? D.motion === 'lively' ? 'lively' : 'calm' : 'off'; sides(); wake(); }, { 'data-motion': '', 'data-bar': 'motion' }));
-      for (const x of o.others || []) acting.append(button(fill(W.other, S.told(x.label, lang) || x.name), () => x.go({ lang, look }), { 'data-other': x.name }));
+      for (const x of o.others || []) acting.append(button(fill(W.other, S.told(x.label, lang) || x.name), () => x.go({ lang, look, size }), { 'data-other': x.name }));
       const all = [...P.places.filter(k => acts(deed(k))).map(k => [k, deed(k)]), ...D.stars.filter(acts).map((s, i) => ['star-' + i, s])];
       const details = el('details', { class: 'inwords' }, el('summary', {}, W.list), el('p', {}, W.listSay), rows(all)); if (opened) details.open = true;
       const b = P.print, by = el('p', { class: 'credit' }, fill(W.credit, b.name, b.author, b.license));
+      if (o.bar === false) under.append(el('h1', { class: 'housename', dir: 'auto' }, title));
+      if (o.choices) under.append(el('div', { class: 'acts choices', role: 'group', 'aria-label': W.furnishing }, el('b', {}, W.furnishing), ...o.choices.map(x => button(S.told(x.label, lang) || x.name, () => x.go({ lang, look, size }), { 'data-other': x.name, 'aria-pressed': String(x.on), 'data-bar': 'choice-' + x.name }))));
       under.append(acting, all.length ? details : '', by); if (o.links) under.append(el('p', { class: 'credit ways' }, ...o.links.filter(l => /^[a-z0-9][a-z0-9/-]*(\.html|\.zip|\/)$/.test(l.to)).map(l => el('a', { href: l.to }, S.told(l.name, lang))))); sides(); if (wasUnder) { const e = under.querySelector(`[data-bar=${wasUnder}]`); if (e) e.focus(); }
     }
-    const rows = all => el('ul', {}, ...all.map(([k, d]) => { const e = thing(k, d, 'row'); e.append(called(k, d)); if (d.do === 'link') e.append(el('small', {}, ` ↗ ${host(S.safe(d.url))}`)); return el('li', {}, e); }));
+    const rows = all => el('ul', {}, ...all.map(([k, d]) => { const e = thing(k, d, 'row'); e.append(called(k, d)); if (d.do === 'link') e.append(el('small', {}, ` ↗ ${host(S.safe(d.url, lang))}`)); return el('li', {}, e); }));
     function sides() {
       stage.dataset.view = side; stage.toggleAttribute('data-names', names); const q = s => under.querySelector(s), b = q('[data-sides]'), n = q('[data-names-button]'), m = q('[data-motion]'), h = q('[data-hush]');
       if (b) b.textContent = side === 'interior' ? W.toStreet : W.toInside; if (n) { n.hidden = side === 'interior'; n.setAttribute('aria-pressed', names); } if (m) { m.hidden = still.matches; m.setAttribute('aria-pressed', motion !== 'off'); } if (h) h.setAttribute('aria-pressed', hushed);
@@ -103,12 +128,27 @@
     }
 
     // ---- cards
-    function panel(...kids) { const t = el('h2', { dir: 'auto', id: 'pm-card' }, kids.shift()), close = el('button', { type: 'button', class: 'line' }, W.close); close.addEventListener('click', () => card.close()); card.replaceChildren(t, ...kids.filter(Boolean), el('p', { class: 'row-end' }, close)); card.setAttribute('aria-labelledby', 'pm-card'); card.lang = lang; card.showModal(); close.focus({ preventScroll: true }); }
+    function panel(...kids) { const t = el('h2', { dir: 'auto', id: 'pm-card' }, kids.shift()), close = el('button', { type: 'button', class: 'line' }, W.close); close.addEventListener('click', () => card.close()); card.replaceChildren(t, ...kids.filter(Boolean), el('p', { class: 'row-end' }, close)); card.setAttribute('aria-labelledby', 'pm-card'); card.lang = lang; if (!card.open) card.showModal(); card.scrollTop = 0; close.focus({ preventScroll: true }); }
+    // words on a card; a line with " | " in it is a row of a price list
+    function said(t) { const out = []; let text = [], rows = []; const flush = () => { if (text.join('').trim()) out.push(el('p', { class: 'said', dir: 'auto' }, text.join('\n').trim())); if (rows.length) out.push(el('table', { class: 'prices' }, el('tbody', {}, ...rows.map(r => el('tr', {}, el('th', { scope: 'row', dir: 'auto' }, r[0]), el('td', { dir: 'auto' }, r.slice(1).join(' · '))))))); text = []; rows = []; }; for (const l of t.split('\n')) { const r = l.split(/\s+\|\s+/); if (r.length > 1) { if (text.length) flush(); rows.push(r); } else { if (rows.length) flush(); text.push(l); } } flush(); return out; }
+    const button = (url, name) => el('a', { class: 'button', href: url, target: '_blank', rel: 'noopener noreferrer' }, (name || fill(W.open, host(url))) + ' ↗'), rewrite = key => o.edit ? el('a', { class: 'rewrite', href: o.edit(key) }, '✎ ' + W.rewrite) : '';
     function open(key, d) {
       if (d.do === 'quiet') { if (card.open) card.close(); hush(true, true); return; }
-      const t = S.told(d.text, lang), url = d.do === 'card' && d.url && S.safe(d.url); let more = url && el('p', {}, el('a', { class: 'button', href: url, target: '_blank', rel: 'noopener noreferrer' }, fill(W.open, host(url)) + ' ↗'));
+      if (d.do === 'week') { weekCard(key, d); return; }
+      const t = S.told(d.text, lang), to = d.do === 'card' ? [...d.url ? [{ url: d.url }] : [], ...d.links || []].map(l => [S.safe(l.url, lang), S.told(l.name, lang)]).filter(([u]) => u) : []; let more = to.length ? el('p', { class: 'goes' }, ...to.map(l => button(...l))) : '';
       if (d.do === 'drawing') { const b = el('button', { type: 'button', 'data-drawing': '' }, W.drawing); b.addEventListener('click', () => save(zip(files), P.print.id + '.zip')); more = el('p', {}, b); }
-      panel(called(key, d), t && el('p', { class: 'said', dir: 'auto' }, t), more);
+      panel(called(key, d), ...said(t), more, rewrite(key));
+    }
+    // the week: today or all of it, this week or another one
+    function weekCard(key, d, whole = false, offset = 0) {
+      const at = Date.now(), w = week(), days = K.days(w, at, offset), day = days.find(x => x.today), b = (t, f, a = {}) => { const e = el('button', { type: 'button', ...a }, t); e.addEventListener('click', f); return e; }, again = (x, y, focus) => { weekCard(key, d, x, y); const e = card.querySelector(`[data-week=${focus}]`); if (e) e.focus({ preventScroll: true }); };
+      const one = e => { const x = e.event, title = S.told(x.title, lang), place = S.told(x.place, lang), text = S.told(x.text, lang), url = S.safe(x.url, lang), contact = S.told(x.contact, lang), end = new Date(K.wall(e.end, w.zone)).toISOString().slice(11, 16);
+        const keep = b('⤓ ' + W.ics, () => save(new Blob([K.ics(e, { title, place, text: [text, contact].filter(Boolean).join('\n'), url })], { type: 'text/calendar' }), `${new Date(e.date).toISOString().slice(0, 10)}-${x.at.replace(':', '')}.ics`), { class: 'small', 'aria-label': fill(W.icsOne, title), 'data-ics': '' });
+        return el('li', { class: e.past ? 'past' : e.now ? 'now' : '' }, el('time', { datetime: new Date(e.start).toISOString() }, hour(x.at) + (x.minutes ? '–' + hour(end) : '')), el('div', {}, el('span', { class: 'what' }, el('b', { dir: 'auto' }, title), e.past || e.now ? el('small', { class: 'mark' }, e.now ? W.nowOn : W.over) : ''), place ? el('span', { dir: 'auto' }, place) : '', text ? el('span', { class: 'soft', dir: 'auto' }, text) : '', contact ? el('span', { class: 'soft', dir: 'auto' }, fill(W.contact, contact)) : '', url || !e.past ? el('span', { class: 'does' }, url ? button(url) : '', e.past ? '' : keep) : '')); };
+      const date = x => W1(x.date, { weekday: 'long', month: 'long', day: 'numeric' }), section = x => el('section', { class: x.today ? 'day today' : 'day' }, el('h3', {}, date(x), x.today ? el('small', { class: 'mark' }, W.isToday) : ''), x.events.length ? el('ul', { class: 'on' }, ...x.events.map(one)) : el('p', { class: 'soft' }, W.noDay)), next = K.next(w, at);
+      const body = whole ? [el('div', { class: 'turns' }, b('◂', () => again(true, offset - 1, offset > -3 ? 'before' : 'this'), { 'data-week': 'before', 'aria-label': W.before, title: W.before, disabled: offset <= -4 }), b(offset ? `${W1(days[0].date, { month: 'short', day: 'numeric' })} – ${W1(days[6].date, { month: 'short', day: 'numeric' })}` : W.thisWeek, () => again(true, 0, 'this'), { 'data-week': 'this', 'aria-pressed': String(!offset) }), b('▸', () => again(true, offset + 1, 'after'), { 'data-week': 'after', 'aria-label': W.after, title: W.after, disabled: offset >= 52 })), ...w.events.length ? days.map(section) : [el('p', {}, W.noWeek)]]
+        : [section(day), !day.events.some(e => !e.past) && next ? el('section', { class: 'day next' }, el('h3', {}, W.nextIs, ' ', W1(next.date, { weekday: 'long', month: 'long', day: 'numeric' })), el('ul', { class: 'on' }, one(next))) : ''];
+      const t = S.told(d.text, lang); panel(called(key, d), t && !whole ? el('p', { class: 'said', dir: 'auto' }, t) : '', el('div', { class: 'tabs', role: 'group' }, b(W.today, () => again(false, 0, 'today'), { 'data-week': 'today', 'aria-pressed': String(!whole) }), b(W.week, () => again(true, 0, 'whole'), { 'data-week': 'whole', 'aria-pressed': String(whole) })), ...body, el('p', { class: 'soft zone' }, fill(W.hours, w.zone.replace(/_/g, ' '))), rewrite(key));
     }
     const list = (t, all) => panel(t, rows(all));
     on(card, 'click', e => { if (e.target !== card) return; const r = card.getBoundingClientRect(); if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) card.close(); });
@@ -129,7 +169,7 @@
     const kept = {}, parse = f => { if (kept[f]) return kept[f]; const d = new DOMParser().parseFromString(files[f].replace(/ id="/g, ' id="h-').replace(/url\(#/g, 'url(#h-').replace(/ href="#/g, ' href="#h-'), 'image/svg+xml').documentElement; if (d.nodeName !== 'svg') throw new Error(f); return kept[f] = d; };
     const group = (...kids) => { const g = document.createElementNS(NS, 'g'); g.append(...kids); return g; }, wrap = (...kids) => { const g = group(...kids); if (people) for (const a of people.attributes) if (!/^(xmlns|viewBox|width|height|id)/.test(a.name)) g.setAttribute(a.name, a.value); return g; }, figure = id => { const f = people && [...people.children].find(k => k.id === 'h-' + id); return f ? document.importNode(f, true) : null; };
     function objects() { for (const at of frame.querySelectorAll('[data-object]')) { const k = at.dataset.object, f = figure(k), box = P.print.objects && P.print.objects[k]; if (!f || !box) continue; const s = document.createElementNS(NS, 'svg'), g = wrap(f); for (const e of g.querySelectorAll('[id]')) e.removeAttribute('id'); s.setAttribute('viewBox', box.join(' ')); s.setAttribute('aria-hidden', 'true'); s.append(g); at.prepend(s); at.moving = g; } }
-    function measure() { const wide = host0.clientWidth, room = aquarium ? innerHeight : o.high ? o.high() : Math.max(260, innerHeight - bar.offsetHeight), [w, h] = P.views[side].box, high = aquarium || P.views['mobile-' + side] ? room : Math.min(room, wide * h / w * 1.3); /* a drawing without a narrow view of its own gets less sky */ stage.style.setProperty('--wide', wide + 'px'); stage.style.setProperty('--high', high + 'px'); return wide / high; }
+    function measure() { const wide = host0.clientWidth, room = aquarium ? innerHeight : o.high ? o.high() : Math.max(260, innerHeight - (o.top ? o.top() : bar.offsetHeight) - (walk ? measure.strip || 0 : measure.strip = strip.offsetHeight)), [w, h] = P.views[side].box, high = aquarium || P.views['mobile-' + side] ? room : Math.min(room, wide * h / w * 1.3); /* a drawing without a narrow view of its own gets less sky */ stage.style.setProperty('--wide', wide + 'px'); stage.style.setProperty('--high', high + 'px'); return wide / high; }
     function draw(soft) {
       const tall = measure() < 1.02, want = tall && P.views['mobile-' + side] ? 'mobile-' + side : side; if (want === name) { place(); return; }
       if (!people && files['inhabitants.svg']) { people = parse('inhabitants.svg'); objects(); }
@@ -138,7 +178,7 @@
       canvas.append(svg); layer = wrap(); const at = svg.querySelector('[data-layer=figures]'); (at || svg).append(layer); settle(); ready = true; dress(); place(); stage.dataset.ready = ''; go();
     }
     function place() { // what this view does not draw is not there to be touched; stars stand one by one where there is room for a finger at each
-      for (const e of frame.querySelectorAll('[data-key]:not(.star)')) e.hidden = !view().at[e.dataset.key];
+      for (const e of frame.querySelectorAll('[data-key]:not(.star)')) e.hidden = !view().at[e.dataset.key]; here();
       const row = frame.querySelector('.stars'), at = view().at.stars; if (!row || !at) return; const all = [...row.children], [w, h] = at.slice(2).map(n => n * canvas.clientWidth / view().box[0]); stage.dataset.stars = all.length * 45 <= w && h >= 40 ? 'each' : 'group'; all.forEach((s, i) => { s.style.setProperty('--x', (i + .5) / all.length * 100 + '%'); s.style.setProperty('--y', (i % 2 ? 62 : 38) + '%'); });
     }
 
@@ -195,15 +235,17 @@
       paintNow(); later(true);
     }
     function hush(yes, move) { hushed = yes; stage.toggleAttribute('data-hushed', yes); door(); wake(); if (yes) { say(W.quiet); if (move) { stage.scrollIntoView({ block: 'end' }); back.focus({ preventScroll: true }); } } else { const h = under.querySelector('[data-hush]'); if (move && h) h.focus({ preventScroll: true }); } }
-    on(back, 'click', () => aquarium ? swim(false) : hush(false, true)); on(document, 'fullscreenchange', () => { if (!document.fullscreenElement && aquarium) swim(false); }); on(document, 'keydown', e => { if (e.key === 'Escape' && !card.open) { if (aquarium) swim(false); else if (hushed) hush(false, true); } });
+    on(back, 'click', () => aquarium ? swim(false) : hush(false, true)); on(document, 'fullscreenchange', () => { if (!document.fullscreenElement && aquarium) swim(false); }); on(document, 'keydown', e => { if (e.key === 'Escape' && !card.open) { if (aquarium) swim(false); else if (hushed) hush(false, true); else if (walk) walkOn(null); } });
 
     const watch = new ResizeObserver(() => { cancelAnimationFrame(watch.t); watch.t = requestAnimationFrame(() => paintNow()); }); on(self, 'resize', () => { clearTimeout(measure.t); measure.t = setTimeout(() => paintNow(), 120); });
-    const hours = setInterval(() => { if (!document.hidden) dress(); }, 60000);
+    function grow(s) { size = s; root.dataset.size = s; paintNow(); if (o.turned) o.turned({ size }); }
+    function tick() { if (document.hidden) return; dress(); if (D.week && !walk) { strips(); const l = frame.querySelector('.leaf'); if (l) l.replaceWith(leaf()); } } on(document, 'visibilitychange', tick); const hours = setInterval(tick, 60000);
     furnish(); dress(); paintNow(); watch.observe(host0);
     return {
-      update(s) { const fewer = JSON.stringify(s.away) !== JSON.stringify(D.away); D = s; motion = D.motion || 'calm'; furnish(); if (fewer && layer) { rest(); settle(); dress(); go(); } }, speak(l) { lang = l; furnish(); }, turn: turnSides, mark(key) { for (const e of frame.querySelectorAll('.picked')) e.classList.remove('picked'); const e = key && frame.querySelector(`[data-key="${key}"]`); if (e) e.classList.add('picked'); },
+      walk: walkOn, step, walks: () => walks.map(w => w.id), shine(l) { look = l; dress(); }, grow, open: key => open(key, deed(key)),
+      update(s, w) { if (w) { setWalks(w); walk = null; } const fewer = JSON.stringify(s.away) !== JSON.stringify(D.away); D = s; motion = D.motion || 'calm'; furnish(); if (fewer && layer) { rest(); settle(); dress(); go(); } }, speak(l) { lang = l; furnish(); }, turn: turnSides, mark(key) { for (const e of frame.querySelectorAll('.picked')) e.classList.remove('picked'); const e = key && frame.querySelector(`[data-key="${key}"]`); if (e) e.classList.add('picked'); },
       destroy() { gone.abort(); rest(); clearInterval(hours); watch.disconnect(); if (clock) clock.destroy(); document.documentElement.classList.remove('pm-still'); root.remove(); },
-      play: id => play(moves0.stories.find(s => s.id === id)), state: () => ({ lang, look: dark() ? 'dark' : 'light', view: side, draw: name, motion, hushed, aquarium, busy, idle: idle.size, running: running.size, stories: moves0.stories.filter(fits).map(s => s.id) }),
+      play: id => play(moves0.stories.find(s => s.id === id)), state: () => ({ size, walk: walk ? `${walk.w.id}:${walk.i}` : '', lang, look: dark() ? 'dark' : 'light', view: side, draw: name, motion, hushed, aquarium, busy, idle: idle.size, running: running.size, stories: moves0.stories.filter(fits).map(s => s.id) }),
     };
   }
 
@@ -219,11 +261,17 @@
   }
 
   // ---- a page that holds one house or several: reads #house-data and the small wishes behind # in the address (lang, look, view, house)
+  // a house may use the drawing of another one in the list: { use: 0, setting, scenario, key }
   function start(at, data, more = {}) {
-    const wish = new URLSearchParams(location.hash.slice(1)), one = (k, l) => l.includes(wish.get(k)) ? wish.get(k) : undefined, houses = data.houses.map(h => { const s = S.check(h.setting); return { files: h.files, setting: s.ok ? s.setting : { format: S.FORMAT, places: {}, stars: [] }, print: JSON.parse(h.files['blueprint.json']) }; }); let now, is = Math.max(0, houses.findIndex(h => h.print.id === wish.get('house'))), kept = { lang: one('lang', S.LANGS), look: one('look', ['light', 'dark']), view: one('view', ['interior', 'exterior']) };
-    const go = (i, k = {}) => { if (now) now.destroy(); is = i; kept = { ...kept, ...k }; now = mount(at, houses[i], { ...kept, links: data.links, ...more, others: houses.map((h, j) => ({ name: h.print.name, label: h.setting.label, go: w => { go(j, w); at.querySelector('.pm-bar button').focus({ preventScroll: true }); scrollTo(0, 0); } })).filter((_, j) => j !== i) }); document.title = S.told(houses[i].setting.title, kept.lang || 'en') || houses[i].print.name; }; go(is);
-    return { get house() { return now; }, go };
+    const wish = new URLSearchParams(location.hash.slice(1)), one = (k, l) => l.includes(wish.get(k)) ? wish.get(k) : undefined; let now, is, kept = { lang: one('lang', S.LANGS), look: one('look', ['light', 'dark']), view: one('view', ['interior', 'exterior']), size: one('size', SIZES) };
+    const houses = data.houses.map(h => { const s = S.check(h.setting), w = S.checkWalks(h.scenario || { format: S.SCENARIO, walks: [] }), files = h.files || data.houses[h.use].files, print = JSON.parse(files['blueprint.json']); return { files, setting: s.ok ? s.setting : { format: S.FORMAT, places: {}, stars: [] }, scenario: w.ok ? w.scenario : null, print, key: h.key || print.name, id: h.key || print.id }; });
+    const go = (i, k = {}) => {
+      if (now) now.destroy(); is = i; kept = { ...kept, ...k }; const all = houses.map((h, j) => ({ name: h.key, label: h.setting.label, on: j === i, go: w => { go(j, w); const b = at.querySelector(more.choices ? '.choices [aria-pressed=true]' : '.pm-bar button'); if (b) b.focus({ preventScroll: true }); scrollTo(0, 0); if (more.moved) more.moved(); } }));
+      now = mount(at, houses[i], { ...kept, links: data.links, ...more, turned: t => { const { walk, ...k } = t; kept = { ...kept, ...k }; if (more.turned) more.turned(t); }, choices: more.choices && all, others: more.choices ? [] : all.filter(x => !x.on) }); document.title = S.told(houses[i].setting.title, kept.lang || 'en') || houses[i].print.name;
+    };
+    go(Math.max(0, houses.findIndex(h => h.id === wish.get('house') || h.print.id === wish.get('house')))); if (wish.get('walk')) now.walk(wish.get('walk'));
+    return { get house() { return now; }, get at() { return houses[is]; }, go };
   }
-  self.PanisMelleus = { version: '1.0.0', mount, start, plan, placeName, zip, save };
-  const box = document.getElementById('house'), data = document.getElementById('house-data'); if (box && data) self.house = start(box, JSON.parse(data.textContent));
+  self.PanisMelleus = { version: '1.1.0', mount, start, plan, placeName, zip, save, WALKER, SIZES };
+  const box = document.getElementById('house'), data = document.getElementById('house-data'); if (box && data) { const d = JSON.parse(data.textContent); if (!d.site) self.house = start(box, d); }
 })();

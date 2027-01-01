@@ -1,31 +1,307 @@
 {
  "$schema": "https://json-schema.org/draft/2020-12/schema",
- "title": "The furnishing of a house: edificare-setting/v1",
- "$comment": "src/engine/setting.js checks more than this: addresses must be public https addresses without a password or key.",
+ "title": "The furnishing of a house: edificare-setting/v1 and v2",
+ "$comment": "src/engine/setting.js checks more than this: addresses must be public https addresses without a password or key. week, asks, links, the deed \"week\" and an address for each language need v2.",
  "type": "object",
  "properties": {
-  "format": { "const": "edificare-setting/v1" },
-  "house": { "type": "string", "pattern": "^[a-z][a-z0-9-]{0,39}$" },
-  "title": { "$ref": "#/$defs/title" },
-  "label": { "$ref": "#/$defs/title" },
-  "lang": { "enum": ["", "hu", "ro", "en"] },
-  "look": { "enum": ["", "light", "dark"] },
-  "view": { "enum": ["interior", "exterior"] },
-  "motion": { "enum": ["calm", "lively", "off"] },
-  "away": { "type": "array", "maxItems": 16, "items": { "type": "string", "pattern": "^[a-z][a-z0-9-]{0,39}$" } },
-  "places": { "type": "object", "maxProperties": 120, "propertyNames": { "pattern": "^[a-z][a-z0-9-]{0,39}$" }, "additionalProperties": { "$ref": "#/$defs/place" } },
-  "stars": { "type": "array", "maxItems": 12, "items": { "$ref": "#/$defs/place" } }
+  "format": {
+   "enum": [
+    "edificare-setting/v1",
+    "edificare-setting/v2"
+   ]
+  },
+  "house": {
+   "type": "string",
+   "pattern": "^[a-z][a-z0-9-]{0,39}$"
+  },
+  "title": {
+   "$ref": "#/$defs/title"
+  },
+  "label": {
+   "$ref": "#/$defs/title"
+  },
+  "lang": {
+   "enum": [
+    "",
+    "hu",
+    "ro",
+    "en"
+   ]
+  },
+  "look": {
+   "enum": [
+    "",
+    "light",
+    "dark"
+   ]
+  },
+  "view": {
+   "enum": [
+    "interior",
+    "exterior"
+   ]
+  },
+  "motion": {
+   "enum": [
+    "calm",
+    "lively",
+    "off"
+   ]
+  },
+  "away": {
+   "type": "array",
+   "maxItems": 16,
+   "items": {
+    "type": "string",
+    "pattern": "^[a-z][a-z0-9-]{0,39}$"
+   }
+  },
+  "places": {
+   "type": "object",
+   "maxProperties": 120,
+   "propertyNames": {
+    "pattern": "^[a-z][a-z0-9-]{0,39}$"
+   },
+   "additionalProperties": {
+    "$ref": "#/$defs/place"
+   }
+  },
+  "stars": {
+   "type": "array",
+   "maxItems": 12,
+   "items": {
+    "$ref": "#/$defs/place"
+   }
+  },
+  "week": {
+   "type": "object",
+   "properties": {
+    "zone": {
+     "type": "string",
+     "maxLength": 60,
+     "$comment": "IANA name, by default Europe/Bucharest"
+    },
+    "events": {
+     "type": "array",
+     "maxItems": 60,
+     "items": {
+      "type": "object",
+      "properties": {
+       "day": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 7,
+        "$comment": "1 is Monday"
+       },
+       "at": {
+        "type": "string",
+        "pattern": "^([01]?[0-9]|2[0-3])[:.][0-5][0-9]$"
+       },
+       "minutes": {
+        "type": "integer",
+        "minimum": 5,
+        "maximum": 1440
+       },
+       "title": {
+        "$ref": "#/$defs/title"
+       },
+       "place": {
+        "$ref": "#/$defs/title"
+       },
+       "text": {
+        "$ref": "#/$defs/text"
+       },
+       "contact": {
+        "anyOf": [
+         {
+          "type": "string",
+          "maxLength": 120
+         },
+         {
+          "type": "object",
+          "properties": {
+           "hu": {
+            "type": "string",
+            "maxLength": 120
+           },
+           "ro": {
+            "type": "string",
+            "maxLength": 120
+           },
+           "en": {
+            "type": "string",
+            "maxLength": 120
+           }
+          },
+          "additionalProperties": false
+         }
+        ]
+       },
+       "url": {
+        "$ref": "#/$defs/url"
+       }
+      },
+      "required": [
+       "day",
+       "at",
+       "title"
+      ],
+      "additionalProperties": false
+     }
+    }
+   },
+   "additionalProperties": false
+  },
+  "asks": {
+   "type": "object",
+   "properties": {
+    "where": {
+     "type": "string"
+    },
+    "when": {
+     "type": "string"
+    },
+    "who": {
+     "type": "string"
+    }
+   },
+   "additionalProperties": false,
+   "$comment": "keys of places; three buttons below the house"
+  }
  },
- "required": ["format"],
+ "required": [
+  "format"
+ ],
  "additionalProperties": false,
  "$defs": {
-  "title": { "anyOf": [{ "type": "string", "maxLength": 80 }, { "type": "object", "properties": { "hu": { "type": "string", "maxLength": 80 }, "ro": { "type": "string", "maxLength": 80 }, "en": { "type": "string", "maxLength": 80 } }, "additionalProperties": false }] },
-  "text": { "anyOf": [{ "type": "string", "maxLength": 600 }, { "type": "object", "properties": { "hu": { "type": "string", "maxLength": 600 }, "ro": { "type": "string", "maxLength": 600 }, "en": { "type": "string", "maxLength": 600 } }, "additionalProperties": false }] },
+  "title": {
+   "anyOf": [
+    {
+     "type": "string",
+     "maxLength": 80
+    },
+    {
+     "type": "object",
+     "properties": {
+      "hu": {
+       "type": "string",
+       "maxLength": 80
+      },
+      "ro": {
+       "type": "string",
+       "maxLength": 80
+      },
+      "en": {
+       "type": "string",
+       "maxLength": 80
+      }
+     },
+     "additionalProperties": false
+    }
+   ]
+  },
+  "text": {
+   "anyOf": [
+    {
+     "type": "string",
+     "maxLength": 600
+    },
+    {
+     "type": "object",
+     "properties": {
+      "hu": {
+       "type": "string",
+       "maxLength": 600
+      },
+      "ro": {
+       "type": "string",
+       "maxLength": 600
+      },
+      "en": {
+       "type": "string",
+       "maxLength": 600
+      }
+     },
+     "additionalProperties": false
+    }
+   ]
+  },
   "place": {
    "type": "object",
-   "properties": { "do": { "enum": ["none", "card", "link", "quiet", "drawing"] }, "name": { "$ref": "#/$defs/title" }, "text": { "$ref": "#/$defs/text" }, "url": { "type": "string", "maxLength": 1000, "pattern": "^https://" } },
-   "required": ["do"],
+   "properties": {
+    "do": {
+     "enum": [
+      "none",
+      "card",
+      "link",
+      "quiet",
+      "drawing",
+      "week"
+     ]
+    },
+    "name": {
+     "$ref": "#/$defs/title"
+    },
+    "text": {
+     "$ref": "#/$defs/text"
+    },
+    "url": {
+     "$ref": "#/$defs/url"
+    },
+    "links": {
+     "type": "array",
+     "maxItems": 4,
+     "items": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "$ref": "#/$defs/title"
+       },
+       "url": {
+        "$ref": "#/$defs/url"
+       }
+      },
+      "required": [
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    }
+   },
+   "required": [
+    "do"
+   ],
    "additionalProperties": false
+  },
+  "url": {
+   "anyOf": [
+    {
+     "type": "string",
+     "maxLength": 1000,
+     "pattern": "^https://"
+    },
+    {
+     "type": "object",
+     "properties": {
+      "hu": {
+       "type": "string",
+       "maxLength": 1000,
+       "pattern": "^https://"
+      },
+      "ro": {
+       "type": "string",
+       "maxLength": 1000,
+       "pattern": "^https://"
+      },
+      "en": {
+       "type": "string",
+       "maxLength": 1000,
+       "pattern": "^https://"
+      }
+     },
+     "additionalProperties": false
+    }
+   ]
   }
  }
 }

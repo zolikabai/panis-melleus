@@ -1,0 +1,262 @@
+{
+ "format": "edificare-setting/v2",
+ "house": "panis-melleus",
+ "title": {
+  "hu": "MÉZESKALÁCS ISKOLA",
+  "ro": "ȘCOALA TURTĂ DULCE",
+  "en": "GINGERBREAD SCHOOL"
+ },
+ "label": {
+  "hu": "Iskola",
+  "ro": "Școală",
+  "en": "School"
+ },
+ "places": {
+  "garden": {
+   "do": "card",
+   "name": {
+    "hu": "Iskolakert",
+    "ro": "Grădina școlii",
+    "en": "School garden"
+   },
+   "text": {
+    "hu": "Hogyan jutok ide? Az iskola kitalált, ezért most csak egy általános térkép nyílik. Itt a te címed nyílhat meg. A virágoknak itt semmi dolguk, csak szépek.",
+    "ro": "Cum ajung aici? Școala este inventată, de aceea se deschide doar o hartă generală. Aici se poate deschide adresa ta. Florile de aici nu au nicio treabă, doar sunt frumoase.",
+    "en": "How do I get here? The school is invented, so only a general map opens. Your own address can open here. The flowers here have nothing to do but be beautiful."
+   },
+   "url": "https://www.google.com/maps/"
+  },
+  "hall": {
+   "do": "card",
+   "name": {
+    "hu": "Titkárság",
+    "ro": "Secretariat",
+    "en": "School office"
+   },
+   "text": {
+    "hu": "Minta Péter, kitalált iskolatitkár.\nItt a te kapcsolatfelvételi oldalad nyílhat meg. Ehhez a mintához nem tartozik telefonszám.",
+    "ro": "Petru Exemplu, secretar inventat.\nAici se poate deschide pagina ta de contact. Exemplul nu are număr de telefon.",
+    "en": "Peter Sample, an invented school secretary.\nYour own contact page can open here. No telephone number belongs to this sample."
+   }
+  },
+  "memories": {
+   "do": "week",
+   "name": {
+    "hu": "Az iskola hete",
+    "ro": "Săptămâna școlii",
+    "en": "The school week"
+   },
+   "text": {
+    "hu": "Kitalált rend, a tiéddel cserélhető ki.",
+    "ro": "Program inventat; îl poți înlocui cu al tău.",
+    "en": "An invented plan; replace it with yours."
+   }
+  },
+  "library": {
+   "do": "card",
+   "name": {
+    "hu": "Iskolai könyvtár",
+    "ro": "Biblioteca școlii",
+    "en": "School library"
+   },
+   "text": {
+    "hu": "Házi feladathoz és kíváncsiságból. Két példa, mindkettő külső oldal.",
+    "ro": "Pentru teme și din curiozitate. Două exemple, ambele pagini externe.",
+    "en": "For homework and out of curiosity. Two examples, both are outside pages."
+   },
+   "url": {
+    "hu": "https://hu.wikipedia.org/",
+    "ro": "https://ro.wikipedia.org/",
+    "en": "https://en.wikipedia.org/"
+   },
+   "links": [
+    {
+     "name": {
+      "hu": "Khan Academy, tananyagok",
+      "ro": "Khan Academy, lecții",
+      "en": "Khan Academy, lessons"
+     },
+     "url": "https://www.khanacademy.org/"
+    }
+   ]
+  },
+  "parlour": {
+   "do": "card",
+   "name": {
+    "hu": "Szülői hirdetőtábla",
+    "ro": "Avizierul părinților",
+    "en": "Parents’ board"
+   },
+   "text": {
+    "hu": "Általános példa: a Facebook kezdőlapja, nem az iskola oldala. Cseréld a saját oldaladra.",
+    "ro": "Exemplu general: prima pagină Facebook, nu pagina școlii. Înlocuiește-o cu pagina ta.",
+    "en": "A general example: the first page of Facebook, not a page of this school. Replace it with your own."
+   },
+   "url": "https://www.facebook.com/"
+  },
+  "study": {
+   "do": "card",
+   "name": {
+    "hu": "Mit tanítunk?",
+    "ro": "Ce predăm?",
+    "en": "What do we teach?"
+   },
+   "text": {
+    "hu": "Kitalált példa, átírható:\nFurulya | kedd\nKórus | csütörtök\nRajz és agyag | mindennap, óra után",
+    "ro": "Exemplu inventat, se poate rescrie:\nFluier | marți\nCor | joi\nDesen și lut | zilnic, după ore",
+    "en": "An invented example, to be rewritten:\nRecorder | Tuesday\nChoir | Thursday\nDrawing and clay | every day after class"
+   }
+  },
+  "atlas": {
+   "do": "card",
+   "text": {
+    "hu": "A ház nyilvános forráskódja. Bárki megnézheti, hogyan készült.",
+    "ro": "Codul sursă public al casei. Oricine poate vedea cum este făcută.",
+    "en": "The public source code of the house. Anybody can see how it is made."
+   },
+   "url": "https://github.com/zolikabai/panis-melleus"
+  },
+  "cellar": {
+   "do": "card",
+   "text": {
+    "hu": "Méz, liszt, dió, szegfűszeg. Egy házhoz ennyi elég.",
+    "ro": "Miere, făină, nuci, cuișoare. Pentru o casă e de ajuns.",
+    "en": "Honey, flour, walnuts, cloves. That is enough for a house."
+   }
+  },
+  "bath": {
+   "do": "card",
+   "text": {
+    "hu": "Aki sokáig néz a tükörbe, arra néha visszapillant.",
+    "ro": "Dacă privești mult în oglindă, uneori te privește și ea.",
+    "en": "If you look into the mirror for long, it sometimes looks back."
+   }
+  },
+  "guests": {
+   "do": "none"
+  },
+  "wardrobe": {
+   "do": "none"
+  },
+  "apothecary": {
+   "do": "none"
+  },
+  "radio": {
+   "do": "none"
+  },
+  "cloud": {
+   "do": "none"
+  },
+  "sun": {
+   "do": "card",
+   "text": {
+    "hu": "Mire elég ma a világosság?",
+    "ro": "Pentru ce ajunge lumina de azi?",
+    "en": "What is there light enough for today?"
+   }
+  },
+  "moon": {
+   "do": "card",
+   "text": {
+    "hu": "Mi volt ma jó?",
+    "ro": "Ce a fost bun astăzi?",
+    "en": "What was good today?"
+   }
+  }
+ },
+ "stars": [
+  {
+   "do": "card",
+   "name": {
+    "hu": "Egy csillag",
+    "ro": "O stea",
+    "en": "A star"
+   },
+   "text": {
+    "hu": "Kívánj valamit, és ne mondd el senkinek.",
+    "ro": "Pune-ți o dorință și nu o spune nimănui.",
+    "en": "Make a wish and tell nobody."
+   }
+  }
+ ],
+ "week": {
+  "zone": "Europe/Bucharest",
+  "events": [
+   {
+    "day": 2,
+    "at": "15:00",
+    "title": {
+     "hu": "Zene: furulya",
+     "ro": "Muzică: fluier",
+     "en": "Music: recorder"
+    },
+    "place": {
+     "hu": "Zeneterem",
+     "ro": "Sala de muzică",
+     "en": "Music room"
+    },
+    "minutes": 60
+   },
+   {
+    "day": 3,
+    "at": "17:00",
+    "title": {
+     "hu": "Fogadóóra",
+     "ro": "Ora de consultații",
+     "en": "Consulting hour"
+    },
+    "place": {
+     "hu": "Tanári szoba",
+     "ro": "Cancelaria",
+     "en": "Staff room"
+    },
+    "text": {
+     "hu": "Szülőknek, egyenként.",
+     "ro": "Pentru părinți, pe rând.",
+     "en": "For parents, one by one."
+    },
+    "minutes": 120
+   },
+   {
+    "day": 4,
+    "at": "15:00",
+    "title": {
+     "hu": "Zene: kórus",
+     "ro": "Muzică: cor",
+     "en": "Music: choir"
+    },
+    "place": {
+     "hu": "Zeneterem",
+     "ro": "Sala de muzică",
+     "en": "Music room"
+    },
+    "minutes": 60
+   },
+   {
+    "day": 6,
+    "at": "10:00",
+    "title": {
+     "hu": "Nyílt nap",
+     "ro": "Ziua porților deschise",
+     "en": "Open day"
+    },
+    "place": {
+     "hu": "Az egész ház",
+     "ro": "Toată casa",
+     "en": "The whole house"
+    },
+    "text": {
+     "hu": "Leendő elsősöknek és szüleiknek.",
+     "ro": "Pentru viitorii elevi și părinții lor.",
+     "en": "For future pupils and their parents."
+    },
+    "minutes": 180
+   }
+  ]
+ },
+ "asks": {
+  "where": "garden",
+  "when": "memories",
+  "who": "hall"
+ }
+}

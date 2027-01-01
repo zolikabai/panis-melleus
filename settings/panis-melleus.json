@@ -106,5 +106,10 @@
     "en": "Make a wish and tell nobody."
    }
   }
- ]
+ ],
+ "label": {
+  "hu": "Csendes ház",
+  "ro": "Casa liniștită",
+  "en": "Quiet house"
+ }
 }
