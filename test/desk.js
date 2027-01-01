@@ -1,0 +1,11 @@
+// node test/desk.js: the gallery's desk refuses what it has to refuse. No browser, nothing is written into the project.
+const { gift, links } = require('../tools/gallery'), fs = require('fs'), os = require('os'), path = require('path'), assert = require('assert'), dir = path.join(__dirname, '..');
+const text = f => fs.readFileSync(path.join(dir, f), 'utf8'), files = Object.fromEntries(fs.readdirSync(path.join(dir, 'houses/padocska')).map(n => [n, text('houses/padocska/' + n)]));
+const good = () => ({ format: 'edificare-gift/v1', creator: '', origin: 'x', licence: { drawing: 'CC0-1.0', words: 'CC0-1.0' }, may: { view: true, copy: true, download: true, embed: true }, rights: true, house: 'padocska', setting: JSON.parse(text('settings/padocska.json')), files: { ...files }, shows: { texts: 1, links: [] } });
+(async () => {
+  const t = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'desk-')), 'gift.json'), give = async f => { const g = good(); f(g); fs.writeFileSync(t, JSON.stringify(g)); return gift(t); };
+  const g = await give(() => {}); assert.deepStrictEqual(links(g.setting), ['https://example.org/']);
+  const own = (n, a, b) => g => { g.files[n] = g.files[n].replace(a, b); };
+  for (const [what, f] of Object.entries({ script: own('interior.svg', '</svg>', '<script>1</script></svg>'), handler: own('interior.svg', '<path ', '<path onclick="x()" '), picture: own('interior.svg', '</svg>', '<image href="https://example.org/a.png"/></svg>'), outside: own('interior.svg', '</svg>', '<use href="https://example.org/a.svg#b"/></svg>'), address: g => { g.setting.places.bench = { do: 'link', url: 'javascript:alert(1)' }; }, key: g => { g.setting.places.bench = { do: 'link', url: 'https://example.org/?token=1' }; }, field: g => { g.html = '<b>'; }, page: g => { g.files['index.html'] = '<h1>'; }, way: g => { g.files['../../x'] = 'y'; }, rights: g => { g.rights = false; }, other: g => { g.house = 'domus'; }, licence: g => { g.licence.words = 'mine'; }, house: g => { delete g.files; g.house = 'nowhere'; }, turned: g => { g.creator = 'a\u202eb'; }, large: g => { g.files['README.md'] = 'x'.repeat(7 << 20); } })) await assert.rejects(give(f), Error, what);
+  fs.rmSync(path.dirname(t), { recursive: true }); console.log('desk: all good');
+})();
