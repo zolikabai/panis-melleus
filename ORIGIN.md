@@ -9,10 +9,11 @@ Different parts stand under different licences. No licence of one part is meant 
 | Empty template, specification, prompt, kit README, rules and schemas | `blueprint/`, `tools/rules.js` | DIGITAL'S ELF / EDIFICARE, 2026; extended here with free areas and furnishing | CC0 1.0 |
 | The small drawing PADOCSKA | `houses/padocska/` | drawn for this project, 2027 | CC0 1.0 |
 | Checker and its page | `tools/checker.js`, `blueprint/check.html` | DIGITAL'S ELF / EDIFICARE, 2026; extended here with free areas | MIT, `LICENSES/MIT-checker.txt` |
-| Viewer and editor, with their page templates, styles and clock | `src/` | the viewer and the clock are derived from DIGITAL'S ELF 0.11.0, by the same author; the editor is new, 2027 | MIT, Copyright (c) 2027 Zoltán Kabai, `LICENSES/MIT-viewer-editor.txt` |
-| Build, packer, tests, embedding example | `tools/build.js`, `tools/zip.js`, `test/`, `examples/` | written for this project, 2027; the packer comes from DIGITAL'S ELF | **not chosen yet** |
+| Viewer, editor and the pages around them, with their templates, styles, words and clock | `src/` | the viewer and the clock are derived from DIGITAL'S ELF 0.11.0, by the same author; the rest is new, 2027 | MIT, Copyright (c) 2027 Zoltán Kabai, `LICENSES/MIT-viewer-editor.txt` |
+| Small pictures of the gallery | `gallery/*/preview.webp` | taken from the finished pages, 2027 | that of the drawing they show |
+| Build, packer, gallery desk, tests, embedding example | `tools/build.js`, `tools/zip.js`, `tools/gallery.js`, `tools/*.sh`, `tools/previews.js`, `test/`, `examples/` | written for this project, 2027; the packer comes from DIGITAL'S ELF | **not chosen yet** |
 | The programs that draw the two houses | `tools/draw/` | DIGITAL'S ELF / EDIFICARE, 2026 | **not chosen yet** (what they draw is CC BY 4.0) |
-| Sample texts and project documents | `settings/`, `docs/`, `README.md`, `CHANGELOG.md` | written for this project, 2027 | **not chosen yet** |
+| Sample texts, walks, gallery sheets and project documents | `settings/`, `scenarios/`, `gallery/`, `docs/`, `README.md`, `CHANGELOG.md` | written for this project, 2027 | **not chosen yet** |
 
 **Not chosen yet** means: the owner has not given a licence, so the usual rights of an author apply.
 

@@ -1,6 +1,7 @@
 # Putting it on a website
 
-`site/` is the whole website: static files, no server program. Copy it into the folder of any web server.
+`site/` is the whole website: static files, no server program. Copy it into the folder of any web server; every address in it is relative, so a folder
+such as `/panis-melleus/` is as good as a name of its own.
 
 For a page of your own, one file is enough: put the finished house beside your page and add
 

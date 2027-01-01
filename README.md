@@ -4,6 +4,8 @@ A small drawn house for a web page. Touch a room, a thing or something in the sk
 at all. It is one HTML file: no server, no account, no tracking, no foreign typeface, no network. **PANIS MELLEUS** is a gingerbread
 house; **DOMUS** is the weekend house.
 
+Live: <https://panis-melleus.kabai.name/> · the same pages, independent of it: <https://zolikabai.github.io/panis-melleus/>
+
 Born on 1 January 2027. [Release history](CHANGELOG.md)
 
 *[Magyarul](#magyarul) · [În română](#în-română)*
@@ -20,8 +22,10 @@ Download the project, open the folder `site/` and double-click:
 
 | | |
 |---|---|
-| `site/index.html` | the house |
-| `site/editor.html` | furnish a house of your own, try it, download it as one file |
+| `site/index.html` | the house, with a community house, a school and a workshop as samples |
+| `site/editor.html` | the Playground: furnish a house of your own, try it, download it as one file |
+| `site/gallery.html` | the gallery: two gifts for the day, and the whole collection |
+| `site/blueprint.html` | draw another house: a request for an AI, a checker, a preview |
 | `site/embed.html` | two independent houses on an ordinary page |
 | `site/blueprint.zip` | samples, template, checker and guide for a house you draw yourself |
 
@@ -49,12 +53,15 @@ hand. A drawing needs no twelve rooms: `houses/padocska/` has three active place
 ```
 houses/      the drawings (packages)        settings/   what their places say and open
 src/engine/  the viewer                     src/editor/ the editor
-blueprint/   the kit for new drawings       tools/      checker, build, the programs that draw the two houses
+scenarios/   walks through a house          gallery/    sheets and pictures of the gallery
+src/site/    the pages around the house     blueprint/  the kit for new drawings
+tools/       checker, build, the gallery's desk, the programs that draw the two houses
 site/        the finished pages, made by the build
 ```
 
 `node tools/build.js` makes `site/` and `release/` (Node 18 or newer, no packages); the same sources give the same bytes, and
-`npm run check` proves it. Browser tests: `test/browser.sh` (Docker). How the parts stay apart and what is refused:
+`npm run check` proves it. Browser tests: `test/browser.sh` and `test/guests.sh` (Docker). Releasing: [docs/RELEASE.md](docs/RELEASE.md). Accepting a gift:
+[docs/GALLERY.md](docs/GALLERY.md). Another language: [docs/LANGUAGES.md](docs/LANGUAGES.md). How the parts stay apart and what is refused:
 [docs/FURNISHING.md](docs/FURNISHING.md). The engine and other programs: [docs/SHARED-ENGINE.md](docs/SHARED-ENGINE.md).
 
 ## Licences
@@ -71,8 +78,9 @@ Kis rajzolt ház weboldalra. Egy szobára, tárgyra vagy az égbolt egyik elemé
 történik semmi. Egyetlen HTML-fájl: szerver, fiók, követés és hálózat nélkül. Született 2027. január 1-jén.
 
 1. Töltsd le a projektet, és nyisd meg a `site` mappát.
-2. Kattints duplán az `index.html` fájlra: ez a ház. A lenti gombbal átmehetsz a hétvégi házba, a DOMUS-ba.
-3. Az `editor.html` oldalon rendezheted be a sajátodat: kattints egy helyre, írd be, mit mondjon vagy mit nyisson meg, próbáld ki, majd
+2. Kattints duplán az `index.html` fájlra: ez a ház. Lent másik berendezést is választhatsz, vagy átmehetsz a
+   hétvégi házba, a DOMUS-ba.
+3. A Játszótéren (`editor.html`) rendezheted be a sajátodat: kattints egy helyre, írd be, mit mondjon vagy mit nyisson meg, próbáld ki, majd
    **Letöltöm a kész házat**. A letöltött fájl dupla kattintással megnyílik.
 4. A saját weboldaladra a fenti `iframe` sorral kerül. Ami a házban van, az nyilvános.
 
@@ -84,7 +92,7 @@ O căsuță desenată pentru o pagină web. Atingi o cameră, un obiect sau ceva
 întâmplă nimic. Un singur fișier HTML, fără server, fără cont, fără urmărire și fără rețea. S-a născut la 1 ianuarie 2027.
 
 1. Descarcă proiectul și deschide folderul `site`.
-2. Dublu clic pe `index.html`: aceasta este casa. Cu butonul de jos mergi la casa de vacanță, DOMUS.
+2. Dublu clic pe `index.html`: aceasta este casa. Jos poți alege altă amenajare sau casa de vacanță, DOMUS.
 3. În `editor.html` îți amenajezi casa: alege un loc, scrie ce spune sau ce deschide, încearcă, apoi **Descarc casa gata**. Fișierul se
    deschide cu dublu clic.
 4. Pe pagina ta ajunge cu rândul `iframe` de mai sus. Tot ce se află în casă este public.

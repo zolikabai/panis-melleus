@@ -16,7 +16,8 @@ Do not ask for private stories, passwords, keys or addresses that are not public
 | | What it is | Format | File |
 |---|---|---|---|
 | Drawing | pictures, colours, movements, where the places are | `edificare-house/v3` or `edificare-free-house/v1` | a .zip of SVG and JSON |
-| Furnishing | what a place is called, says and opens | `edificare-setting/v1` | one .json |
+| Content | what a place is called, says and opens, and the week | `edificare-setting/v1` or `v2` | one .json |
+| Scenario | the order of a walk through the places, with a few words; not needed | `edificare-scenario/v1` | one .json |
 | Engine | everything that runs | part of the editor | you do not write or change it |
 
 Never put a word, a link or a person into the drawing. Never put a program into either.
@@ -65,13 +66,23 @@ or `{ "hu", "ro", "en" }`. Addresses begin with `https://`, have a public name, 
 house: `atlas garden memories parlour study wardrobe bath guests library hall apothecary cellar`, and `radio sun moon cloud left right
 dot`; `stars` is a list of up to 12 places.
 
+If the person needs a week plan, several links on a card or the three first questions, write `"format": "edificare-setting/v2"` and add:
+
+```json
+ "week": { "zone": "Europe/Bucharest", "events": [ { "day": 3, "at": "19:00", "minutes": 90, "title": "Kóruspróba", "place": "Nagyterem" } ] },
+ "asks": { "where": "bench", "when": "board", "who": "door" }
+```
+
+`day` 1 is Monday. The place with `"do": "week"` opens the plan. A card may have `"links": [ { "name": "…", "url": "https://…" } ]`, and a line of its text with
+` | ` in it is a row of a price list. A walk looks like `scenarios/community.json`. Invent no real person, telephone number or institution.
+
 8. Look at the picture yourself if you can: light and dark, 390 and 1400 wide. A package that only passes the check is not finished.
 
 ## Give back
 
 One .zip with the files of the drawing (not of the folder around it), one `.json` furnishing, and these words for the person:
 
-> Open `editor.html`. Choose "Saját rajz (.zip)… / A drawing of my own", then "Megnyitás fájlból… / Open from a file" for the
+> Open `blueprint.html`, check the .zip there and move in; or open `editor.html`, choose "Saját rajz (.zip)… / A drawing of my own", then "Megnyitás fájlból… / Open from a file" for the
 > furnishing. Try it. "Letöltöm a kész házat / Download the finished house" gives you one file that opens with a double click.
 
 `editor.html` is in the whole release, beside this kit. Nobody needs a development environment for it.
