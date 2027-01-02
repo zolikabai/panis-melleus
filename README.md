@@ -6,6 +6,9 @@ house; **DOMUS** is the weekend house.
 
 Live: <https://panis-melleus.kabai.name/> · the same pages, independent of it: <https://zolikabai.github.io/panis-melleus/>
 
+Now: **1.2.0 · ANIMA · HIDAK**: *Gingerbread Timișoara* · *Mézeskalács-Temesvár* · *Timișoara din turtă dulce*. Eight drawn places to walk through, and from six
+of them a bridge to the real one.
+
 Born on 1 January 2027. [Release history](CHANGELOG.md)
 
 *[Magyarul](#magyarul) · [În română](#în-română)*
@@ -68,8 +71,9 @@ site/        the finished pages, made by the build
 
 ## Licences
 
-Different parts, different licences. The viewer and the editor are MIT, Copyright (c) 2027 Zoltán Kabai. PANIS MELLEUS and DOMUS are CC BY 4.0, the
-template and schemas CC0 1.0, the checker MIT. A few parts (the eight drawings of the walk, build, tests, drawing programs, documents) have no licence yet. The whole
+Different parts, different licences. The viewer and the editor are MIT, Copyright (c) 2027 Zoltán Kabai. PANIS MELLEUS and DOMUS are CC BY 4.0, and
+so are the eight drawings of the walk (Zoltán Kabai · Panis Melleus · 2027, made with the help of AI). The template and schemas are CC0 1.0, the checker MIT. A few parts
+(build, tests, drawing programs, documents, sample texts) have no licence yet. The whole
 list: [ORIGIN.md](ORIGIN.md). A finished house carries its notices with it.
 
 ---

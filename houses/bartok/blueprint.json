@@ -3,9 +3,9 @@
  "id": "bartok",
  "name": "BARTÓK",
  "version": "1.0.0",
- "author": "DIGITAL'S ELF / EDIFICARE",
- "license": "licence not chosen yet",
- "origin": "Drawn for PANIS MELLEUS, January 2027. A free picture inspired by a place in Timișoara; no photograph is in it, and no institution has a part in it.",
+ "author": "Zoltán Kabai · Panis Melleus · 2027",
+ "license": "CC-BY-4.0",
+ "origin": "Drawn for PANIS MELLEUS, January 2027, with the help of AI. A free picture inspired by a place in Timișoara; no photograph is in it, and no institution has a part in it.",
  "description": { "hu": "Sárga iskola toronnyal, tábla, kotta, földgömb. Hulló iskolai holmik.", "ro": "Școală galbenă cu turn, tablă, portativ, glob. Lucruri de școală care cad lin.", "en": "A yellow school with a tower, blackboard, staves, a globe. School things drifting down." },
  "areas": {
   "board": {

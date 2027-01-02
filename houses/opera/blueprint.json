@@ -3,9 +3,9 @@
  "id": "opera",
  "name": "OPERA",
  "version": "1.0.0",
- "author": "DIGITAL'S ELF / EDIFICARE",
- "license": "licence not chosen yet",
- "origin": "Drawn for PANIS MELLEUS, January 2027. A free picture inspired by a place in Timișoara; no photograph is in it, and no institution has a part in it.",
+ "author": "Zoltán Kabai · Panis Melleus · 2027",
+ "license": "CC-BY-4.0",
+ "origin": "Drawn for PANIS MELLEUS, January 2027, with the help of AI. A free picture inspired by a place in Timișoara; no photograph is in it, and no institution has a part in it.",
  "description": { "hu": "Tér két lámpával, nagy boltív, bent vörös függöny, páholyok, csillár.", "ro": "Piață cu două felinare, o arcadă mare, înăuntru cortină roșie, loji, candelabru.", "en": "A square with two lamps, a great arch; inside a red curtain, boxes, a chandelier." },
  "areas": {
   "stage": {

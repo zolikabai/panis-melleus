@@ -2,9 +2,9 @@
 
 PANIS MELLEUS was born on **1 January 2027**.
 
-## 1.2.0 · not released yet
+## 1.2.0 · ANIMA · HIDAK · 2 January 2027
 
-A walk through Timișoara.
+Gingerbread Timișoara · Mézeskalács-Temesvár · Timișoara din turtă dulce
 
 - Eight new drawings beside the two houses: the Reformed church, the Bartók school, the Hungarian House, a wooden spoon workshop, a teenager's room,
   Cinema Victoria, the opera house and the orthodox cathedral. Free pictures, independent of the institutions; none of them had a part in it.
@@ -18,6 +18,9 @@ A walk through Timișoara.
 - The air of a drawing moves with the walk: calm with the turtle, lively with the rabbit, not at all in the quiet, with "less motion", out of sight or in a
   tab behind another one.
 - For free areas: a place called `door` leads in, a sign can be a small dot or wait to be found, a colour `around`. The formats and the checker's rules are unchanged.
+- The eight drawings: CC BY 4.0, "Zoltán Kabai · Panis Melleus · 2027", made with the help of AI. Every earlier licence stays as it was. See [ORIGIN.md](ORIGIN.md).
+- Known: the server of the opera (`ort.ro`) leaves out a part of its certificate chain, so some browsers may refuse its pages. This is for the opera to mend; nothing here
+  goes round a browser's check. [docs/RELEASE.md](docs/RELEASE.md)
 
 ## 1.1.0 · 1 January 2027
 

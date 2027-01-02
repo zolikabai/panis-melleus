@@ -30,8 +30,8 @@ const falling = (story, what, x, end, from, of, time = 10) => ({ story, of, what
 const S = (hu, ro, en) => ({ hu, ro, en });
 
 module.exports = {
-  air, licence: 'licence not chosen yet',
-  notice: name => `${name}\n\nDrawn for PANIS MELLEUS (DIGITAL'S ELF / EDIFICARE), January 2027.\nThe owner has not chosen a licence for this drawing yet, so the usual rights of an author apply.\nA free picture inspired by a place in Timișoara. It is not a picture by, or on behalf of, any institution.\n`,
+  air, licence: 'CC-BY-4.0', author: 'Zoltán Kabai · Panis Melleus · 2027',
+  notice: name => `${name}\n\nDrawn for PANIS MELLEUS (DIGITAL'S ELF / EDIFICARE), January 2027.\nLicence: Creative Commons Attribution 4.0 International (CC BY 4.0)\nhttps://creativecommons.org/licenses/by/4.0/\n\nYou may use, change and pass on this drawing, also for money, if you name its origin:\n"Zoltán Kabai · Panis Melleus · 2027", CC BY 4.0, and say what you changed.\n\nMade with the help of AI, under the direction of Zoltán Kabai. The licence covers the rights he holds in the drawing, and no more:\nnot the building, its design, or the name and signs of any institution.${name === 'CINEMA VICTORIA' ? ' The two inscriptions are outlines from DejaVu Sans Bold,\nunder the licence of that typeface.' : ''}\nA free picture inspired by a place in Timișoara. It is not a picture by, or on behalf of, any institution.\n`,
   base: { 'sky-top': '#cfe7ea', 'sky-low': '#f6ead2', ink: '#3b2420', plate: '#fffaf0', 'lamp-on': '#ffc94d' }, dark: { 'sky-top': '#141b3c', 'sky-low': '#2f3157', ink: '#fbf0de', plate: '#2b1f1b' },
   // what is seen beside the picture on a screen of another shape: by day, at night, and inside
   around: { reformatus: ['#b8dfe6', '#131a3d'], bartok: ['#d9ede8', '#1b2450'], 'magyar-haz': ['#d9ede8', '#1b2450'], fakanalmuhely: ['#d9ede8', '#1b2450'], tiniszoba: ['#d9ede8', '#1b2450'], 'cinema-victoria': ['#edd0a3', '#2b2833', '#161c29'], opera: ['#87c9de', '#121a40', '#3a1024'], katedralis: ['#a7d6e7', '#131b42', '#4a1a1c'] },
