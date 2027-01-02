@@ -22,6 +22,9 @@
   },
   "door": {
    "name": { "hu": "Belépek", "ro": "Intru", "en": "Go in" }
+  },
+  "path": {
+   "name": { "hu": "Az út", "ro": "Drumul", "en": "The way" }
   }
  },
  "views": {
@@ -29,10 +32,12 @@
    "file": "exterior.svg",
    "box": [900, 510],
    "areas": {
-    "door": [419, 340, 62, 100]
+    "door": [419, 340, 62, 100],
+    "path": [540, 450, 140, 54]
    },
    "labels": {
-    "door": [450, 411, 0]
+    "door": [450, 411, 0],
+    "path": [610, 486, 0]
    },
    "places": {
     "air-1": { "at": [450, -1900] },

@@ -1,5 +1,5 @@
 {
- "format": "edificare-setting/v1",
+ "format": "edificare-setting/v2",
  "house": "cinema-victoria",
  "title": {
   "hu": "Cinema Victoria",
@@ -19,15 +19,93 @@
     "hu": "A Magyar Ház erkélye alatt nyílik egy kapu. Lépj át rajta!",
     "ro": "Sub balconul Casei Maghiare se deschide o poartă. Hai să intrăm!",
     "en": "Below the balcony of the Hungarian House a gate opens. Step through!"
-   }
+   },
+   "links": [
+    {
+     "name": {
+      "hu": "A moziról",
+      "ro": "Despre cinematograf",
+      "en": "About the cinema"
+     },
+     "url": {
+      "ro": "https://cinema-timisoara.ro/cinematografe/victoria/"
+     }
+    },
+    {
+     "name": {
+      "hu": "Moziműsor · válaszd a Victoriát",
+      "ro": "Program · alege Victoria",
+      "en": "Cinema listings · choose Victoria"
+     },
+     "url": {
+      "ro": "https://cinema-timisoara.ro/program/"
+     }
+    },
+    {
+     "name": {
+      "hu": "Facebook-oldal",
+      "ro": "Pagina de Facebook",
+      "en": "Facebook page"
+     },
+     "url": "https://www.facebook.com/cinemavictoriatimisoara"
+    },
+    {
+     "name": {
+      "hu": "Térkép",
+      "ro": "Hartă",
+      "en": "Map"
+     },
+     "url": "https://maps.app.goo.gl/Sjas4ExS734Nyi5BA"
+    }
+   ],
+   "lead": true
   },
   "seats": {
    "do": "card",
    "text": {
-    "hu": "Kivel néznél meg egy filmet a városodról?",
-    "ro": "Cu cine ai vedea un film despre orașul tău?",
-    "en": "With whom would you watch a film about your town?"
-   }
+    "hu": "Kivel néznél meg egy filmet a városodról?\nA városi mozik közös műsorában válaszd a Victoriát.",
+    "ro": "Cu cine ai vedea un film despre orașul tău?\nÎn programul comun al cinematografelor orașului, alege Victoria.",
+    "en": "With whom would you watch a film about your town?\nIn the shared listings of the city’s cinemas, choose Victoria."
+   },
+   "links": [
+    {
+     "name": {
+      "hu": "Moziműsor · válaszd a Victoriát",
+      "ro": "Program · alege Victoria",
+      "en": "Cinema listings · choose Victoria"
+     },
+     "url": {
+      "ro": "https://cinema-timisoara.ro/program/"
+     }
+    },
+    {
+     "name": {
+      "hu": "A moziról",
+      "ro": "Despre cinematograf",
+      "en": "About the cinema"
+     },
+     "url": {
+      "ro": "https://cinema-timisoara.ro/cinematografe/victoria/"
+     }
+    },
+    {
+     "name": {
+      "hu": "Facebook-oldal",
+      "ro": "Pagina de Facebook",
+      "en": "Facebook page"
+     },
+     "url": "https://www.facebook.com/cinemavictoriatimisoara"
+    },
+    {
+     "name": {
+      "hu": "Térkép",
+      "ro": "Hartă",
+      "en": "Map"
+     },
+     "url": "https://maps.app.goo.gl/Sjas4ExS734Nyi5BA"
+    }
+   ],
+   "lead": true
   },
   "after": {
    "do": "card",
@@ -35,8 +113,98 @@
     "hu": "Melyik utcában forgatnád a következő jelenetet?",
     "ro": "Pe ce stradă ai filma următoarea scenă?",
     "en": "In which street would you shoot the next scene?"
-   }
+   },
+   "links": [
+    {
+     "name": {
+      "hu": "Facebook-oldal",
+      "ro": "Pagina de Facebook",
+      "en": "Facebook page"
+     },
+     "url": "https://www.facebook.com/cinemavictoriatimisoara"
+    },
+    {
+     "name": {
+      "hu": "Instagram",
+      "ro": "Instagram",
+      "en": "Instagram"
+     },
+     "url": "https://www.instagram.com/cinemavictoriatimisoara/"
+    },
+    {
+     "name": {
+      "hu": "A moziról",
+      "ro": "Despre cinematograf",
+      "en": "About the cinema"
+     },
+     "url": {
+      "ro": "https://cinema-timisoara.ro/cinematografe/victoria/"
+     }
+    },
+    {
+     "name": {
+      "hu": "Moziműsor · válaszd a Victoriát",
+      "ro": "Program · alege Victoria",
+      "en": "Cinema listings · choose Victoria"
+     },
+     "url": {
+      "ro": "https://cinema-timisoara.ro/program/"
+     }
+    }
+   ],
+   "lead": true
+  },
+  "path": {
+   "do": "card",
+   "text": {
+    "hu": "A valódi épületet a térkép mutatja meg.\nEz a rajz szabad és független, nem az intézmény oldala.",
+    "ro": "Clădirea adevărată o arată harta.\nDesenul este liber și independent, nu este pagina instituției.",
+    "en": "The map shows the real building.\nThis drawing is free and independent; it is not a page of the institution."
+   },
+   "links": [
+    {
+     "name": {
+      "hu": "Térkép",
+      "ro": "Hartă",
+      "en": "Map"
+     },
+     "url": "https://maps.app.goo.gl/Sjas4ExS734Nyi5BA"
+    },
+    {
+     "name": {
+      "hu": "A moziról",
+      "ro": "Despre cinematograf",
+      "en": "About the cinema"
+     },
+     "url": {
+      "ro": "https://cinema-timisoara.ro/cinematografe/victoria/"
+     }
+    },
+    {
+     "name": {
+      "hu": "Moziműsor · válaszd a Victoriát",
+      "ro": "Program · alege Victoria",
+      "en": "Cinema listings · choose Victoria"
+     },
+     "url": {
+      "ro": "https://cinema-timisoara.ro/program/"
+     }
+    },
+    {
+     "name": {
+      "hu": "Facebook-oldal",
+      "ro": "Pagina de Facebook",
+      "en": "Facebook page"
+     },
+     "url": "https://www.facebook.com/cinemavictoriatimisoara"
+    }
+   ],
+   "lead": true
   }
  },
- "stars": []
+ "stars": [],
+ "asks": {
+  "where": "path",
+  "when": "seats"
+ }
 }

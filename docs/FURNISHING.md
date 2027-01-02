@@ -25,6 +25,13 @@ A drawing from outside is read in a frame of its own (`src/site/cell.js`): no or
 What is being made stays in the same tab (`sessionStorage`) while one looks at other pages. A furnishing saved for longer waits until its button is
 pressed. The editor sends nothing anywhere.
 
+## Ways to the real places
+
+A card may hold up to four `links`; an address is one for everybody, or one for each language in which the page exists (`{ "hu": …, "ro": … }`). With `"lead": true` the card
+shows one button: the first address, in the reader's language if there is one. Its other languages and the other addresses wait in a list that opens. Each says its
+language; an address for everybody (a map, a page of a network) says none. The addresses of the six institutions of the walk stand once, in `city/links.json`;
+`node tools/links.js` puts them on the cards. Times and programmes of real institutions are never written into the walk: the page of the institution says them.
+
 ## The week
 
 `week.zone` is the time zone of the place (by default `Europe/Bucharest`); every hour is an hour there, wherever the visitor is. An event repeats every week:

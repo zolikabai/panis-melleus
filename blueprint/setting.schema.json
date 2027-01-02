@@ -1,7 +1,7 @@
 {
  "$schema": "https://json-schema.org/draft/2020-12/schema",
  "title": "The furnishing of a house: edificare-setting/v1 and v2",
- "$comment": "src/engine/setting.js checks more than this: addresses must be public https addresses without a password or key. week, asks, links, the deed \"week\" and an address for each language need v2.",
+ "$comment": "src/engine/setting.js checks more than this: addresses must be public https addresses without a password or key. week, asks, links, lead, the deed \"week\" and an address for each language need v2.",
  "type": "object",
  "properties": {
   "format": {
@@ -266,6 +266,10 @@
       ],
       "additionalProperties": false
      }
+    },
+    "lead": {
+     "type": "boolean",
+     "$comment": "a card with several addresses shows one button, the first address in the language of the reader; the others, and the other languages, wait in a list that opens"
     }
    },
    "required": [

@@ -54,7 +54,7 @@ hand. A drawing needs no twelve rooms: `houses/padocska/` has three active place
 ```
 houses/      the drawings (packages)        settings/   what their places say and open
 src/engine/  the viewer                     src/editor/ the editor
-city/        the eight places of the walk and the ways between them
+city/        the eight places of the walk, the ways between them and to the real institutions
 scenarios/   walks through a house          gallery/    sheets and pictures of the gallery
 src/site/    the pages around the house     blueprint/  the kit for new drawings
 tools/       checker, build, the gallery's desk, the programs that draw the two houses

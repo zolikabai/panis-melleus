@@ -16,18 +16,76 @@
   "piano": {
    "do": "card",
    "text": {
-    "hu": "Közös éneklés · péntek 17.30. Hozz egy dalt, amit otthon tanultál. (Kitalált program.)",
-    "ro": "Cântăm împreună · vineri, ora 17.30. Adu un cântec învățat acasă. (Program inventat.)",
-    "en": "Singing together · Friday 17:30. Bring a song you learned at home. (An invented programme.)"
-   }
+    "hu": "Kik játszhattak itt az évek során? Lapozz bele a ház történetébe.",
+    "ro": "Cine o fi cântat aici de-a lungul anilor? Răsfoiește istoria casei.",
+    "en": "Who may have played here over the years? Leaf through the history of the house."
+   },
+   "links": [
+    {
+     "name": {
+      "hu": "A ház története · Wikipédia",
+      "ro": "Istoria clădirii · Wikipedia",
+      "en": "Building history · Wikipedia"
+     },
+     "url": {
+      "en": "https://en.wikipedia.org/wiki/Hungarian_House,_Timi%C8%99oara"
+     }
+    },
+    {
+     "name": {
+      "hu": "Facebook-oldal",
+      "ro": "Pagina de Facebook",
+      "en": "Facebook page"
+     },
+     "url": "https://www.facebook.com/temesvarimagyarhaz/"
+    },
+    {
+     "name": {
+      "hu": "Térkép",
+      "ro": "Hartă",
+      "en": "Map"
+     },
+     "url": "https://maps.app.goo.gl/ZRFZRuWp6z6zqUDh8"
+    }
+   ],
+   "lead": true
   },
   "microphone": {
-   "do": "week",
+   "do": "card",
    "text": {
-    "hu": "Nyitott színpad · szombat 19.00. Öt perc egy saját szövegre. Kitalált program, a tiéddel cserélhető ki.",
-    "ro": "Scenă deschisă · sâmbătă, ora 19. Cinci minute pentru un text al tău. Program inventat; îl poți înlocui cu al tău.",
-    "en": "Open stage · Saturday 19:00. Five minutes for words of your own. An invented programme; replace it with yours."
-   }
+    "hu": "Kié most a mikrofon? Nézd meg a Magyar Ház legutóbbi bejegyzéseit.",
+    "ro": "Cine are acum microfonul? Vezi ultimele postări ale Casei Maghiare.",
+    "en": "Who has the microphone now? See the latest posts of the Hungarian House."
+   },
+   "links": [
+    {
+     "name": {
+      "hu": "Facebook-oldal",
+      "ro": "Pagina de Facebook",
+      "en": "Facebook page"
+     },
+     "url": "https://www.facebook.com/temesvarimagyarhaz/"
+    },
+    {
+     "name": {
+      "hu": "A ház története · Wikipédia",
+      "ro": "Istoria clădirii · Wikipedia",
+      "en": "Building history · Wikipedia"
+     },
+     "url": {
+      "en": "https://en.wikipedia.org/wiki/Hungarian_House,_Timi%C8%99oara"
+     }
+    },
+    {
+     "name": {
+      "hu": "Térkép",
+      "ro": "Hartă",
+      "en": "Map"
+     },
+     "url": "https://maps.app.goo.gl/ZRFZRuWp6z6zqUDh8"
+    }
+   ],
+   "lead": true
   },
   "chair": {
    "do": "card",
@@ -35,212 +93,113 @@
     "hu": "Kinek tartanál fenn egy helyet a következő előadáson?",
     "ro": "Cui i-ai păstra un loc la spectacolul următor?",
     "en": "For whom would you keep a seat at the next performance?"
-   }
+   },
+   "links": [
+    {
+     "name": {
+      "hu": "Térkép",
+      "ro": "Hartă",
+      "en": "Map"
+     },
+     "url": "https://maps.app.goo.gl/ZRFZRuWp6z6zqUDh8"
+    },
+    {
+     "name": {
+      "hu": "Facebook-oldal",
+      "ro": "Pagina de Facebook",
+      "en": "Facebook page"
+     },
+     "url": "https://www.facebook.com/temesvarimagyarhaz/"
+    },
+    {
+     "name": {
+      "hu": "A ház története · Wikipédia",
+      "ro": "Istoria clădirii · Wikipedia",
+      "en": "Building history · Wikipedia"
+     },
+     "url": {
+      "en": "https://en.wikipedia.org/wiki/Hungarian_House,_Timi%C8%99oara"
+     }
+    }
+   ],
+   "lead": true
   },
   "path": {
    "do": "card",
    "text": {
-    "hu": "Hogyan jutok ide? Ez a rajz kitalált programot mutat, ezért most csak egy általános térkép nyílik. Itt a te címed nyílhat meg.",
-    "ro": "Cum ajung aici? Desenul acesta arată un program inventat, de aceea se deschide doar o hartă generală. Aici se poate deschide adresa ta.",
-    "en": "How do I get here? This drawing shows an invented programme, so only a general map opens. Your own address can open here."
+    "hu": "A valódi épületet a térkép mutatja meg.\nEz a rajz szabad és független, nem az intézmény oldala.",
+    "ro": "Clădirea adevărată o arată harta.\nDesenul este liber și independent, nu este pagina instituției.",
+    "en": "The map shows the real building.\nThis drawing is free and independent; it is not a page of the institution."
    },
-   "url": "https://www.google.com/maps/"
+   "links": [
+    {
+     "name": {
+      "hu": "Térkép",
+      "ro": "Hartă",
+      "en": "Map"
+     },
+     "url": "https://maps.app.goo.gl/ZRFZRuWp6z6zqUDh8"
+    },
+    {
+     "name": {
+      "hu": "Facebook-oldal",
+      "ro": "Pagina de Facebook",
+      "en": "Facebook page"
+     },
+     "url": "https://www.facebook.com/temesvarimagyarhaz/"
+    },
+    {
+     "name": {
+      "hu": "A ház története · Wikipédia",
+      "ro": "Istoria clădirii · Wikipedia",
+      "en": "Building history · Wikipedia"
+     },
+     "url": {
+      "en": "https://en.wikipedia.org/wiki/Hungarian_House,_Timi%C8%99oara"
+     }
+    }
+   ],
+   "lead": true
   },
   "host": {
    "do": "card",
    "text": {
-    "hu": "Minta Anna, kitalált házigazda.\nItt a te névjegyed, honlapod vagy kapcsolatfelvételi oldalad nyílhat meg. Ehhez a mintához nem tartozik telefonszám.",
-    "ro": "Ana Exemplu, gazdă inventată.\nAici se poate deschide cartea ta de vizită, pagina ta sau pagina ta de contact. Exemplul nu are număr de telefon.",
-    "en": "Anna Sample, an invented host.\nYour own card, website or contact page can open here. No telephone number belongs to this sample."
-   }
+    "hu": "Kérdésed van a házról? A Magyar Ház saját oldalán érdeklődhetsz.",
+    "ro": "Ai o întrebare despre casă? Poți întreba pe pagina Casei Maghiare.",
+    "en": "Do you have a question about the house? You can ask on its own page."
+   },
+   "links": [
+    {
+     "name": {
+      "hu": "Facebook-oldal",
+      "ro": "Pagina de Facebook",
+      "en": "Facebook page"
+     },
+     "url": "https://www.facebook.com/temesvarimagyarhaz/"
+    },
+    {
+     "name": {
+      "hu": "A ház története · Wikipédia",
+      "ro": "Istoria clădirii · Wikipedia",
+      "en": "Building history · Wikipedia"
+     },
+     "url": {
+      "en": "https://en.wikipedia.org/wiki/Hungarian_House,_Timi%C8%99oara"
+     }
+    },
+    {
+     "name": {
+      "hu": "Térkép",
+      "ro": "Hartă",
+      "en": "Map"
+     },
+     "url": "https://maps.app.goo.gl/ZRFZRuWp6z6zqUDh8"
+    }
+   ],
+   "lead": true
   }
  },
  "stars": [],
- "week": {
-  "zone": "Europe/Bucharest",
-  "events": [
-   {
-    "day": 1,
-    "at": "18:00",
-    "title": {
-     "hu": "Bibliaóra",
-     "ro": "Studiu biblic",
-     "en": "Bible study"
-    },
-    "place": {
-     "hu": "Kisterem",
-     "ro": "Sala mică",
-     "en": "Small room"
-    },
-    "text": {
-     "hu": "Kezdőket is várunk.",
-     "ro": "Îi așteptăm și pe începători.",
-     "en": "Beginners are welcome."
-    },
-    "minutes": 60
-   },
-   {
-    "day": 2,
-    "at": "16:00",
-    "title": {
-     "hu": "Varrókör",
-     "ro": "Cerc de croitorie",
-     "en": "Sewing circle"
-    },
-    "place": {
-     "hu": "Kisterem",
-     "ro": "Sala mică",
-     "en": "Small room"
-    },
-    "text": {
-     "hu": "Tű és cérna van, anyagot hozz.",
-     "ro": "Avem ac și ață, adu material.",
-     "en": "We have needle and thread, bring some cloth."
-    },
-    "minutes": 120
-   },
-   {
-    "day": 3,
-    "at": "19:00",
-    "title": {
-     "hu": "Kóruspróba",
-     "ro": "Repetiție de cor",
-     "en": "Choir rehearsal"
-    },
-    "place": {
-     "hu": "Nagyterem",
-     "ro": "Sala mare",
-     "en": "Great hall"
-    },
-    "text": {
-     "hu": "Kottát adunk.",
-     "ro": "Dăm noi partiturile.",
-     "en": "Scores are here."
-    },
-    "minutes": 90
-   },
-   {
-    "day": 4,
-    "at": "17:00",
-    "title": {
-     "hu": "Ifjúsági kör",
-     "ro": "Întâlnirea tinerilor",
-     "en": "Youth circle"
-    },
-    "place": {
-     "hu": "Nagyterem",
-     "ro": "Sala mare",
-     "en": "Great hall"
-    },
-    "text": {
-     "hu": "Beszélgetés és társasjáték.",
-     "ro": "Discuții și jocuri de societate.",
-     "en": "Talk and board games."
-    },
-    "minutes": 90
-   },
-   {
-    "day": 5,
-    "at": "16:00",
-    "title": {
-     "hu": "Káté",
-     "ro": "Ora de catehism",
-     "en": "Catechism class"
-    },
-    "place": {
-     "hu": "Kisterem",
-     "ro": "Sala mică",
-     "en": "Small room"
-    },
-    "text": {
-     "hu": "Iskolásoknak.",
-     "ro": "Pentru școlari.",
-     "en": "For schoolchildren."
-    },
-    "minutes": 60
-   },
-   {
-    "day": 5,
-    "at": "17:30",
-    "title": {
-     "hu": "Közös éneklés",
-     "ro": "Cântăm împreună",
-     "en": "Singing together"
-    },
-    "place": {
-     "hu": "Nagyterem",
-     "ro": "Sala mare",
-     "en": "Great hall"
-    },
-    "text": {
-     "hu": "Hozz egy dalt, amit otthon tanultál.",
-     "ro": "Adu un cântec învățat acasă.",
-     "en": "Bring a song you learned at home."
-    },
-    "minutes": 60
-   },
-   {
-    "day": 6,
-    "at": "10:00",
-    "title": {
-     "hu": "Játszóház",
-     "ro": "Atelier de joacă",
-     "en": "Playhouse"
-    },
-    "place": {
-     "hu": "Nagyterem",
-     "ro": "Sala mare",
-     "en": "Great hall"
-    },
-    "text": {
-     "hu": "Kisgyerekeknek, szülővel.",
-     "ro": "Pentru copii mici, cu părinți.",
-     "en": "For small children with a parent."
-    },
-    "minutes": 120
-   },
-   {
-    "day": 6,
-    "at": "19:00",
-    "title": {
-     "hu": "Nyitott színpad",
-     "ro": "Scenă deschisă",
-     "en": "Open stage"
-    },
-    "place": {
-     "hu": "Nagyterem",
-     "ro": "Sala mare",
-     "en": "Great hall"
-    },
-    "text": {
-     "hu": "Öt perc egy saját szövegre.",
-     "ro": "Cinci minute pentru un text al tău.",
-     "en": "Five minutes for words of your own."
-    },
-    "minutes": 90
-   },
-   {
-    "day": 7,
-    "at": "15:00",
-    "title": {
-     "hu": "Nőszövetség",
-     "ro": "Asociația femeilor",
-     "en": "Women’s association"
-    },
-    "place": {
-     "hu": "Kisterem",
-     "ro": "Sala mică",
-     "en": "Small room"
-    },
-    "text": {
-     "hu": "Tea mellett.",
-     "ro": "La un ceai.",
-     "en": "Over a cup of tea."
-    },
-    "minutes": 90
-   }
-  ]
- },
  "asks": {
   "where": "path",
   "when": "microphone",

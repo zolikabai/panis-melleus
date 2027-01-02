@@ -8,9 +8,9 @@
   "en": "Hungarian House"
  },
  "about": {
-  "hu": "Zongora, mikrofon, szabad szék, és egy közösség hete. Kitalált példa.",
-  "ro": "Pian, microfon, un scaun liber și săptămâna unei comunități. Exemplu inventat.",
-  "en": "Piano, microphone, a free chair, and the week of a community. An invented example."
+  "hu": "Zongora, mikrofon, szabad szék. Szabad, független rajz, út a ház saját oldalához.",
+  "ro": "Pian, microfon, un scaun liber. Desen liber, independent, cu drum spre pagina casei.",
+  "en": "Piano, microphone, a free chair. A free, independent drawing with a way to the page of the house."
  },
  "creator": "PANIS MELLEUS",
  "origin": {
@@ -32,6 +32,8 @@
  "setting": "settings/community.json",
  "scenario": "scenarios/community.json",
  "links": [
-  "https://www.google.com/maps/"
+  "https://en.wikipedia.org/wiki/Hungarian_House,_Timi%C8%99oara",
+  "https://www.facebook.com/temesvarimagyarhaz/",
+  "https://maps.app.goo.gl/ZRFZRuWp6z6zqUDh8"
  ]
 }

@@ -31,5 +31,11 @@
  "house": "cinema-victoria",
  "setting": "settings/cinema.json",
  "scenario": "scenarios/cinema.json",
- "links": []
+ "links": [
+  "https://cinema-timisoara.ro/cinematografe/victoria/",
+  "https://cinema-timisoara.ro/program/",
+  "https://www.facebook.com/cinemavictoriatimisoara",
+  "https://maps.app.goo.gl/Sjas4ExS734Nyi5BA",
+  "https://www.instagram.com/cinemavictoriatimisoara/"
+ ]
 }

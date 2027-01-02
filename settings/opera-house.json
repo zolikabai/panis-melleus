@@ -1,5 +1,5 @@
 {
- "format": "edificare-setting/v1",
+ "format": "edificare-setting/v2",
  "house": "opera",
  "title": {
   "hu": "Operaház",
@@ -16,10 +16,54 @@
   "stage": {
    "do": "card",
    "text": {
-    "hu": "Ma este Temesvár játssza a főszerepet. Felismered a díszletet?",
-    "ro": "În seara asta, Timișoara joacă rolul principal. Recunoști decorul?",
-    "en": "Tonight Timișoara plays the leading part. Do you recognise the set?"
-   }
+    "hu": "Ma este Temesvár játssza a főszerepet. Felismered a díszletet?\nA valódi műsor az Opera saját oldalán olvasható.",
+    "ro": "În seara asta, Timișoara joacă rolul principal. Recunoști decorul?\nProgramul adevărat este pe pagina Operei.",
+    "en": "Tonight Timișoara plays the leading part. Do you recognise the set?\nThe real programme is on the opera’s own page."
+   },
+   "links": [
+    {
+     "name": {
+      "hu": "Előadások",
+      "ro": "Spectacole",
+      "en": "Performances"
+     },
+     "url": {
+      "ro": "https://www.ort.ro/ro/Spectacole.html",
+      "en": "https://www.ort.ro/en/Spectacole.html"
+     }
+    },
+    {
+     "name": {
+      "hu": "Képgaléria",
+      "ro": "Galerie foto",
+      "en": "Photo gallery"
+     },
+     "url": {
+      "ro": "https://www.ort.ro/ro/Galerie.html",
+      "en": "https://www.ort.ro/en/Galerie.html"
+     }
+    },
+    {
+     "name": {
+      "hu": "Az Opera",
+      "ro": "Opera",
+      "en": "Opera website"
+     },
+     "url": {
+      "ro": "https://www.ort.ro/ro/home",
+      "en": "https://www.ort.ro/en/home"
+     }
+    },
+    {
+     "name": {
+      "hu": "Térkép",
+      "ro": "Hartă",
+      "en": "Map"
+     },
+     "url": "https://maps.app.goo.gl/8dVwdgxyqCSzqQya9"
+    }
+   ],
+   "lead": true
   },
   "box": {
    "do": "card",
@@ -27,7 +71,51 @@
     "hu": "Kit hívnál meg ide az első előadására?",
     "ro": "Pe cine ai invita aici la primul spectacol de operă din viața sa?",
     "en": "Whom would you invite here to the first opera of their life?"
-   }
+   },
+   "links": [
+    {
+     "name": {
+      "hu": "Képgaléria",
+      "ro": "Galerie foto",
+      "en": "Photo gallery"
+     },
+     "url": {
+      "ro": "https://www.ort.ro/ro/Galerie.html",
+      "en": "https://www.ort.ro/en/Galerie.html"
+     }
+    },
+    {
+     "name": {
+      "hu": "Előadások",
+      "ro": "Spectacole",
+      "en": "Performances"
+     },
+     "url": {
+      "ro": "https://www.ort.ro/ro/Spectacole.html",
+      "en": "https://www.ort.ro/en/Spectacole.html"
+     }
+    },
+    {
+     "name": {
+      "hu": "Az Opera",
+      "ro": "Opera",
+      "en": "Opera website"
+     },
+     "url": {
+      "ro": "https://www.ort.ro/ro/home",
+      "en": "https://www.ort.ro/en/home"
+     }
+    },
+    {
+     "name": {
+      "hu": "Térkép",
+      "ro": "Hartă",
+      "en": "Map"
+     },
+     "url": "https://maps.app.goo.gl/8dVwdgxyqCSzqQya9"
+    }
+   ],
+   "lead": true
   },
   "chandelier": {
    "do": "card",
@@ -35,7 +123,51 @@
     "hu": "Az utolsó pillanat, mielőtt kialszanak a fények. Mi hallatszik a teremben?",
     "ro": "Ultima clipă înainte să se stingă luminile. Ce se aude în sală?",
     "en": "The last moment before the lights go out. What can be heard in the hall?"
-   }
+   },
+   "links": [
+    {
+     "name": {
+      "hu": "Az Opera",
+      "ro": "Opera",
+      "en": "Opera website"
+     },
+     "url": {
+      "ro": "https://www.ort.ro/ro/home",
+      "en": "https://www.ort.ro/en/home"
+     }
+    },
+    {
+     "name": {
+      "hu": "Előadások",
+      "ro": "Spectacole",
+      "en": "Performances"
+     },
+     "url": {
+      "ro": "https://www.ort.ro/ro/Spectacole.html",
+      "en": "https://www.ort.ro/en/Spectacole.html"
+     }
+    },
+    {
+     "name": {
+      "hu": "Képgaléria",
+      "ro": "Galerie foto",
+      "en": "Photo gallery"
+     },
+     "url": {
+      "ro": "https://www.ort.ro/ro/Galerie.html",
+      "en": "https://www.ort.ro/en/Galerie.html"
+     }
+    },
+    {
+     "name": {
+      "hu": "Térkép",
+      "ro": "Hartă",
+      "en": "Map"
+     },
+     "url": "https://maps.app.goo.gl/8dVwdgxyqCSzqQya9"
+    }
+   ],
+   "lead": true
   },
   "seat": {
    "do": "card",
@@ -43,8 +175,108 @@
     "hu": "A melletted ülő néző ugyanazt látja. Vajon ugyanazt meséli majd el?",
     "ro": "Omul de lângă tine vede același spectacol. Oare veți povesti la fel ce ați văzut?",
     "en": "The person beside you sees the same. Will they tell the same story afterwards?"
-   }
+   },
+   "links": [
+    {
+     "name": {
+      "hu": "Előadások",
+      "ro": "Spectacole",
+      "en": "Performances"
+     },
+     "url": {
+      "ro": "https://www.ort.ro/ro/Spectacole.html",
+      "en": "https://www.ort.ro/en/Spectacole.html"
+     }
+    },
+    {
+     "name": {
+      "hu": "Képgaléria",
+      "ro": "Galerie foto",
+      "en": "Photo gallery"
+     },
+     "url": {
+      "ro": "https://www.ort.ro/ro/Galerie.html",
+      "en": "https://www.ort.ro/en/Galerie.html"
+     }
+    },
+    {
+     "name": {
+      "hu": "Az Opera",
+      "ro": "Opera",
+      "en": "Opera website"
+     },
+     "url": {
+      "ro": "https://www.ort.ro/ro/home",
+      "en": "https://www.ort.ro/en/home"
+     }
+    },
+    {
+     "name": {
+      "hu": "Térkép",
+      "ro": "Hartă",
+      "en": "Map"
+     },
+     "url": "https://maps.app.goo.gl/8dVwdgxyqCSzqQya9"
+    }
+   ],
+   "lead": true
+  },
+  "path": {
+   "do": "card",
+   "text": {
+    "hu": "A valódi épületet a térkép mutatja meg.\nEz a rajz szabad és független, nem az intézmény oldala.",
+    "ro": "Clădirea adevărată o arată harta.\nDesenul este liber și independent, nu este pagina instituției.",
+    "en": "The map shows the real building.\nThis drawing is free and independent; it is not a page of the institution."
+   },
+   "links": [
+    {
+     "name": {
+      "hu": "Térkép",
+      "ro": "Hartă",
+      "en": "Map"
+     },
+     "url": "https://maps.app.goo.gl/8dVwdgxyqCSzqQya9"
+    },
+    {
+     "name": {
+      "hu": "Az Opera",
+      "ro": "Opera",
+      "en": "Opera website"
+     },
+     "url": {
+      "ro": "https://www.ort.ro/ro/home",
+      "en": "https://www.ort.ro/en/home"
+     }
+    },
+    {
+     "name": {
+      "hu": "Előadások",
+      "ro": "Spectacole",
+      "en": "Performances"
+     },
+     "url": {
+      "ro": "https://www.ort.ro/ro/Spectacole.html",
+      "en": "https://www.ort.ro/en/Spectacole.html"
+     }
+    },
+    {
+     "name": {
+      "hu": "Képgaléria",
+      "ro": "Galerie foto",
+      "en": "Photo gallery"
+     },
+     "url": {
+      "ro": "https://www.ort.ro/ro/Galerie.html",
+      "en": "https://www.ort.ro/en/Galerie.html"
+     }
+    }
+   ],
+   "lead": true
   }
  },
- "stars": []
+ "stars": [],
+ "asks": {
+  "where": "path",
+  "when": "stage"
+ }
 }

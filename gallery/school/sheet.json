@@ -8,9 +8,9 @@
   "en": "Bartók Béla School"
  },
  "about": {
-  "hu": "Tábla, ötvonalas füzet, földgömb, és egy iskola hete. Kitalált példa.",
-  "ro": "Tablă, caiet de note, glob și săptămâna unei școli. Exemplu inventat.",
-  "en": "Blackboard, music book, globe, and the week of a school. An invented example."
+  "hu": "Tábla, ötvonalas füzet, földgömb. Szabad, független rajz, út az iskola saját oldalaihoz.",
+  "ro": "Tablă, caiet de note, glob. Desen liber, independent, cu drum spre paginile școlii.",
+  "en": "Blackboard, music book, globe. A free, independent drawing with ways to the school’s own pages."
  },
  "creator": "PANIS MELLEUS",
  "origin": {
@@ -32,6 +32,12 @@
  "setting": "settings/school.json",
  "scenario": "scenarios/school.json",
  "links": [
-  "https://www.google.com/maps/"
+  "https://www.bartok.ro/category/hirek/",
+  "https://www.bartok.ro/ro/category/stiri/",
+  "https://www.bartok.ro/",
+  "https://www.bartok.ro/ro/despre-noi/prezentare/",
+  "https://www.bartok.ro/kapcsolat/",
+  "https://www.bartok.ro/ro/adresa-noastra/",
+  "https://maps.app.goo.gl/bdzKQQ5CJynp9xJf6"
  ]
 }

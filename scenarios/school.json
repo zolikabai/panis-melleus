@@ -43,9 +43,9 @@
      "place": "board",
      "view": "interior",
      "text": {
-      "hu": "Mikor van? Ott a naptár.",
-      "ro": "Când este? Acolo e calendarul.",
-      "en": "When is it? There is the calendar."
+      "hu": "Mikor van? A hírek között megtudod.",
+      "ro": "Când este? Afli din știri.",
+      "en": "When is it? The news will tell you."
      }
     },
     {

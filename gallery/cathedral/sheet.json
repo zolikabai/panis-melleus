@@ -31,5 +31,10 @@
  "house": "katedralis",
  "setting": "settings/cathedral.json",
  "scenario": "scenarios/cathedral.json",
- "links": []
+ "links": [
+  "https://mitropolia-banatului.ro/programul-slujbelor/",
+  "https://mitropolia-banatului.ro/prezentare-2/",
+  "https://mitropolia-banatului.ro/colectia-de-arta-bisericeasca-veche/",
+  "https://maps.app.goo.gl/fGR62jrX3uDmx1Uv5"
+ ]
 }

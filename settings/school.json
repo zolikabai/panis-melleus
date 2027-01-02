@@ -14,12 +14,56 @@
  "view": "exterior",
  "places": {
   "board": {
-   "do": "week",
+   "do": "card",
    "text": {
-    "hu": "Nyílt nap · szombat 10.00. A gyerekek mutatják meg az iskolát. Kitalált rend, a tiéddel cserélhető ki.",
-    "ro": "Ziua porților deschise · sâmbătă, ora 10. Copiii prezintă școala. Program inventat; îl poți înlocui cu al tău.",
-    "en": "Open day · Saturday 10:00. The children show the school. An invented plan; replace it with yours."
-   }
+    "hu": "Mi újság a Bartókban? Nézz rá a legutóbbi hírekre!",
+    "ro": "Ce mai e nou la Bartók? Aruncă o privire peste ultimele știri!",
+    "en": "What is new at the Bartók? Have a look at the latest news!"
+   },
+   "links": [
+    {
+     "name": {
+      "hu": "Iskolai hírek",
+      "ro": "Știri",
+      "en": "School news"
+     },
+     "url": {
+      "hu": "https://www.bartok.ro/category/hirek/",
+      "ro": "https://www.bartok.ro/ro/category/stiri/"
+     }
+    },
+    {
+     "name": {
+      "hu": "Az iskola",
+      "ro": "Liceul",
+      "en": "School website"
+     },
+     "url": {
+      "hu": "https://www.bartok.ro/",
+      "ro": "https://www.bartok.ro/ro/despre-noi/prezentare/"
+     }
+    },
+    {
+     "name": {
+      "hu": "Kapcsolat",
+      "ro": "Contact",
+      "en": "Contact"
+     },
+     "url": {
+      "hu": "https://www.bartok.ro/kapcsolat/",
+      "ro": "https://www.bartok.ro/ro/adresa-noastra/"
+     }
+    },
+    {
+     "name": {
+      "hu": "Térkép",
+      "ro": "Hartă",
+      "en": "Map"
+     },
+     "url": "https://maps.app.goo.gl/bdzKQQ5CJynp9xJf6"
+    }
+   ],
+   "lead": true
   },
   "staves": {
    "do": "card",
@@ -27,24 +71,155 @@
     "hu": "Kopogd le a neved ritmusát. Hol lenne benne szünet?",
     "ro": "Bate ritmul numelui tău. Unde ar fi pauza?",
     "en": "Tap the rhythm of your name. Where would the rest be?"
-   }
+   },
+   "links": [
+    {
+     "name": {
+      "hu": "Az iskola",
+      "ro": "Liceul",
+      "en": "School website"
+     },
+     "url": {
+      "hu": "https://www.bartok.ro/",
+      "ro": "https://www.bartok.ro/ro/despre-noi/prezentare/"
+     }
+    },
+    {
+     "name": {
+      "hu": "Iskolai hírek",
+      "ro": "Știri",
+      "en": "School news"
+     },
+     "url": {
+      "hu": "https://www.bartok.ro/category/hirek/",
+      "ro": "https://www.bartok.ro/ro/category/stiri/"
+     }
+    },
+    {
+     "name": {
+      "hu": "Kapcsolat",
+      "ro": "Contact",
+      "en": "Contact"
+     },
+     "url": {
+      "hu": "https://www.bartok.ro/kapcsolat/",
+      "ro": "https://www.bartok.ro/ro/adresa-noastra/"
+     }
+    },
+    {
+     "name": {
+      "hu": "Térkép",
+      "ro": "Hartă",
+      "en": "Map"
+     },
+     "url": "https://maps.app.goo.gl/bdzKQQ5CJynp9xJf6"
+    }
+   ],
+   "lead": true
   },
   "globe": {
    "do": "card",
    "text": {
-    "hu": "Diákkör · melyik országba jutnál, ha követnéd a Marost?",
-    "ro": "Cercul elevilor · în ce țară ai ajunge dacă ai urma Mureșul?",
-    "en": "Pupils’ circle · which country would you reach if you followed the river Mureș?"
-   }
+    "hu": "A Maros után keresd meg a Bégát is. Merre van tőle az iskola?",
+    "ro": "După Mureș, caută și Bega. În ce parte a ei se află școala?",
+    "en": "After the Mureș, find the Bega, too. On which side of it is the school?"
+   },
+   "links": [
+    {
+     "name": {
+      "hu": "Térkép",
+      "ro": "Hartă",
+      "en": "Map"
+     },
+     "url": "https://maps.app.goo.gl/bdzKQQ5CJynp9xJf6"
+    },
+    {
+     "name": {
+      "hu": "Az iskola",
+      "ro": "Liceul",
+      "en": "School website"
+     },
+     "url": {
+      "hu": "https://www.bartok.ro/",
+      "ro": "https://www.bartok.ro/ro/despre-noi/prezentare/"
+     }
+    },
+    {
+     "name": {
+      "hu": "Iskolai hírek",
+      "ro": "Știri",
+      "en": "School news"
+     },
+     "url": {
+      "hu": "https://www.bartok.ro/category/hirek/",
+      "ro": "https://www.bartok.ro/ro/category/stiri/"
+     }
+    },
+    {
+     "name": {
+      "hu": "Kapcsolat",
+      "ro": "Contact",
+      "en": "Contact"
+     },
+     "url": {
+      "hu": "https://www.bartok.ro/kapcsolat/",
+      "ro": "https://www.bartok.ro/ro/adresa-noastra/"
+     }
+    }
+   ],
+   "lead": true
   },
   "path": {
    "do": "card",
    "text": {
-    "hu": "Hogyan jutok ide? Ez a rajz kitalált programot mutat, ezért most csak egy általános térkép nyílik. Itt a te címed nyílhat meg.",
-    "ro": "Cum ajung aici? Desenul acesta arată un program inventat, de aceea se deschide doar o hartă generală. Aici se poate deschide adresa ta.",
-    "en": "How do I get here? This drawing shows an invented programme, so only a general map opens. Your own address can open here."
+    "hu": "A valódi épületet a térkép mutatja meg.\nEz a rajz szabad és független, nem az intézmény oldala.",
+    "ro": "Clădirea adevărată o arată harta.\nDesenul este liber și independent, nu este pagina instituției.",
+    "en": "The map shows the real building.\nThis drawing is free and independent; it is not a page of the institution."
    },
-   "url": "https://www.google.com/maps/"
+   "links": [
+    {
+     "name": {
+      "hu": "Térkép",
+      "ro": "Hartă",
+      "en": "Map"
+     },
+     "url": "https://maps.app.goo.gl/bdzKQQ5CJynp9xJf6"
+    },
+    {
+     "name": {
+      "hu": "Kapcsolat",
+      "ro": "Contact",
+      "en": "Contact"
+     },
+     "url": {
+      "hu": "https://www.bartok.ro/kapcsolat/",
+      "ro": "https://www.bartok.ro/ro/adresa-noastra/"
+     }
+    },
+    {
+     "name": {
+      "hu": "Az iskola",
+      "ro": "Liceul",
+      "en": "School website"
+     },
+     "url": {
+      "hu": "https://www.bartok.ro/",
+      "ro": "https://www.bartok.ro/ro/despre-noi/prezentare/"
+     }
+    },
+    {
+     "name": {
+      "hu": "Iskolai hírek",
+      "ro": "Știri",
+      "en": "School news"
+     },
+     "url": {
+      "hu": "https://www.bartok.ro/category/hirek/",
+      "ro": "https://www.bartok.ro/ro/category/stiri/"
+     }
+    }
+   ],
+   "lead": true
   },
   "office": {
    "do": "card",
@@ -54,88 +229,57 @@
     "en": "School office"
    },
    "text": {
-    "hu": "Minta Péter, kitalált iskolatitkár.\nItt a te kapcsolatfelvételi oldalad nyílhat meg. Ehhez a mintához nem tartozik telefonszám.",
-    "ro": "Petru Exemplu, secretar inventat.\nAici se poate deschide pagina ta de contact. Exemplul nu are număr de telefon.",
-    "en": "Peter Sample, an invented school secretary.\nYour own contact page can open here. No telephone number belongs to this sample."
-   }
+    "hu": "Kérdésed van? Az iskola kapcsolati oldalán megtalálod, hogyan érheted el a titkárságot.",
+    "ro": "Ai o întrebare? Pe pagina de contact a școlii afli cum găsești secretariatul.",
+    "en": "Do you have a question? The contact page of the school tells you how to reach the office."
+   },
+   "links": [
+    {
+     "name": {
+      "hu": "Kapcsolat",
+      "ro": "Contact",
+      "en": "Contact"
+     },
+     "url": {
+      "hu": "https://www.bartok.ro/kapcsolat/",
+      "ro": "https://www.bartok.ro/ro/adresa-noastra/"
+     }
+    },
+    {
+     "name": {
+      "hu": "Az iskola",
+      "ro": "Liceul",
+      "en": "School website"
+     },
+     "url": {
+      "hu": "https://www.bartok.ro/",
+      "ro": "https://www.bartok.ro/ro/despre-noi/prezentare/"
+     }
+    },
+    {
+     "name": {
+      "hu": "Iskolai hírek",
+      "ro": "Știri",
+      "en": "School news"
+     },
+     "url": {
+      "hu": "https://www.bartok.ro/category/hirek/",
+      "ro": "https://www.bartok.ro/ro/category/stiri/"
+     }
+    },
+    {
+     "name": {
+      "hu": "Térkép",
+      "ro": "Hartă",
+      "en": "Map"
+     },
+     "url": "https://maps.app.goo.gl/bdzKQQ5CJynp9xJf6"
+    }
+   ],
+   "lead": true
   }
  },
  "stars": [],
- "week": {
-  "zone": "Europe/Bucharest",
-  "events": [
-   {
-    "day": 2,
-    "at": "15:00",
-    "title": {
-     "hu": "Zene: furulya",
-     "ro": "Muzică: fluier",
-     "en": "Music: recorder"
-    },
-    "place": {
-     "hu": "Zeneterem",
-     "ro": "Sala de muzică",
-     "en": "Music room"
-    },
-    "minutes": 60
-   },
-   {
-    "day": 3,
-    "at": "17:00",
-    "title": {
-     "hu": "Fogadóóra",
-     "ro": "Ora de consultații",
-     "en": "Consulting hour"
-    },
-    "place": {
-     "hu": "Tanári szoba",
-     "ro": "Cancelaria",
-     "en": "Staff room"
-    },
-    "text": {
-     "hu": "Szülőknek, egyenként.",
-     "ro": "Pentru părinți, pe rând.",
-     "en": "For parents, one by one."
-    },
-    "minutes": 120
-   },
-   {
-    "day": 4,
-    "at": "15:00",
-    "title": {
-     "hu": "Zene: kórus",
-     "ro": "Muzică: cor",
-     "en": "Music: choir"
-    },
-    "place": {
-     "hu": "Zeneterem",
-     "ro": "Sala de muzică",
-     "en": "Music room"
-    },
-    "minutes": 60
-   },
-   {
-    "day": 6,
-    "at": "10:00",
-    "title": {
-     "hu": "Nyílt nap",
-     "ro": "Ziua porților deschise",
-     "en": "Open day"
-    },
-    "place": {
-     "hu": "Az egész ház",
-     "ro": "Toată casa",
-     "en": "The whole house"
-    },
-    "text": {
-     "hu": "Leendő elsősöknek és szüleiknek.",
-     "ro": "Pentru viitorii elevi și părinții lor.",
-     "en": "For future pupils and their parents."
-    },
-    "minutes": 180
-   }
-  ]
- },
  "asks": {
   "where": "path",
   "when": "board",

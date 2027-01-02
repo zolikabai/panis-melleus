@@ -27,7 +27,7 @@ const script = s => { if (/<\/?script/i.test(s)) stop('a script would end its ow
   const kit = [];
   for (const n of ['README.md', 'BUILD-YOUR-HOUSE.md', 'SPECIFICATION.md', 'FREE-AREAS.md', 'PROMPT.md', 'check.html']) kit.push([n, raw('blueprint/' + n)]);
   kit.push(['ORIGIN.md', raw('ORIGIN.md')], ...list('LICENSES').map(n => ['LICENSES/' + n, raw('LICENSES/' + n)]), ['checker.js', `/*! Checker of house packages\n\n${MIT('checker')}\n*/\n${checker}`], ['rules.json', pretty(R.rules)]);
-  for (const k in R.schema) kit.push([k + '.schema.json', pretty(R.schema[k])]); kit.push(['setting.schema.json', raw('blueprint/setting.schema.json')], ['scenario.schema.json', raw('blueprint/scenario.schema.json')], ['settings/community.json', raw('settings/community.json')], ['scenarios/community.json', raw('scenarios/community.json')]);
+  for (const k in R.schema) kit.push([k + '.schema.json', pretty(R.schema[k])]); kit.push(['setting.schema.json', raw('blueprint/setting.schema.json')], ['scenario.schema.json', raw('blueprint/scenario.schema.json')], ['settings/gingerbread.json', raw('settings/gingerbread.json')], ['scenarios/gingerbread.json', raw('scenarios/gingerbread.json')]);
   const whole = async id => zip(list('houses/' + id).map(n => [n, raw(`houses/${id}/${n}`)]));
   for (const n of list('blueprint/template')) kit.push(['template/' + n, raw('blueprint/template/' + n)]);
   for (const id of ['domus', 'panis-melleus', 'padocska']) kit.push([`houses/${id}.zip`, await whole(id)], [`settings/${id}.json`, raw(`settings/${id}.json`)]); kit.push(['houses/bartok.zip', await whole('bartok')], ['settings/school.json', raw('settings/school.json')]);

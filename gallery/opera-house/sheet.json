@@ -31,5 +31,13 @@
  "house": "opera",
  "setting": "settings/opera-house.json",
  "scenario": "scenarios/opera-house.json",
- "links": []
+ "links": [
+  "https://www.ort.ro/ro/Spectacole.html",
+  "https://www.ort.ro/en/Spectacole.html",
+  "https://www.ort.ro/ro/Galerie.html",
+  "https://www.ort.ro/en/Galerie.html",
+  "https://www.ort.ro/ro/home",
+  "https://www.ort.ro/en/home",
+  "https://maps.app.goo.gl/8dVwdgxyqCSzqQya9"
+ ]
 }

@@ -1,5 +1,5 @@
 {
- "format": "edificare-setting/v1",
+ "format": "edificare-setting/v2",
  "house": "katedralis",
  "title": {
   "hu": "Ortodox katedrális",
@@ -24,10 +24,51 @@
   "iconostasis": {
    "do": "card",
    "text": {
-    "hu": "Nézd végig az arcokat. Melyiknél időzöl el?",
-    "ro": "Privește chipurile, unul câte unul. La care te oprești?",
-    "en": "Look at the faces, one after another. At which do you linger?"
-   }
+    "hu": "Nézd végig az arcokat. Melyiknél időzöl el?\nA szertartások rendjét a metropólia saját oldala közli.",
+    "ro": "Privește chipurile, unul câte unul. La care te oprești?\nProgramul slujbelor este pe pagina mitropoliei.",
+    "en": "Look at the faces, one after another. At which do you linger?\nThe times of the services are on the metropolitanate’s own page."
+   },
+   "links": [
+    {
+     "name": {
+      "hu": "Szertartások rendje",
+      "ro": "Programul slujbelor",
+      "en": "Service times"
+     },
+     "url": {
+      "ro": "https://mitropolia-banatului.ro/programul-slujbelor/"
+     }
+    },
+    {
+     "name": {
+      "hu": "A katedrálisról",
+      "ro": "Despre catedrală",
+      "en": "About the cathedral"
+     },
+     "url": {
+      "ro": "https://mitropolia-banatului.ro/prezentare-2/"
+     }
+    },
+    {
+     "name": {
+      "hu": "Egyházművészeti gyűjtemény",
+      "ro": "Muzeul catedralei",
+      "en": "Cathedral museum"
+     },
+     "url": {
+      "ro": "https://mitropolia-banatului.ro/colectia-de-arta-bisericeasca-veche/"
+     }
+    },
+    {
+     "name": {
+      "hu": "Térkép",
+      "ro": "Hartă",
+      "en": "Map"
+     },
+     "url": "https://maps.app.goo.gl/fGR62jrX3uDmx1Uv5"
+    }
+   ],
+   "lead": true
   },
   "chandelier": {
    "do": "card",
@@ -35,7 +76,48 @@
     "hu": "Az Operaházban kialszanak a fények, mielőtt elkezdődik az előadás. Itt mi kezdődik a csendben?",
     "ro": "La Operă se sting luminile înainte de spectacol. Aici, ce începe în liniște?",
     "en": "At the opera the lights go out before the performance. What begins here in the silence?"
-   }
+   },
+   "links": [
+    {
+     "name": {
+      "hu": "A katedrálisról",
+      "ro": "Despre catedrală",
+      "en": "About the cathedral"
+     },
+     "url": {
+      "ro": "https://mitropolia-banatului.ro/prezentare-2/"
+     }
+    },
+    {
+     "name": {
+      "hu": "Egyházművészeti gyűjtemény",
+      "ro": "Muzeul catedralei",
+      "en": "Cathedral museum"
+     },
+     "url": {
+      "ro": "https://mitropolia-banatului.ro/colectia-de-arta-bisericeasca-veche/"
+     }
+    },
+    {
+     "name": {
+      "hu": "Szertartások rendje",
+      "ro": "Programul slujbelor",
+      "en": "Service times"
+     },
+     "url": {
+      "ro": "https://mitropolia-banatului.ro/programul-slujbelor/"
+     }
+    },
+    {
+     "name": {
+      "hu": "Térkép",
+      "ro": "Hartă",
+      "en": "Map"
+     },
+     "url": "https://maps.app.goo.gl/fGR62jrX3uDmx1Uv5"
+    }
+   ],
+   "lead": true
   },
   "icon": {
    "do": "card",
@@ -43,8 +125,102 @@
     "hu": "Ha most csak egyetlen szót mondhatnál, mi lenne az?",
     "ro": "Dacă ai putea rosti acum un singur cuvânt, care ar fi acela?",
     "en": "If you could say only one word now, what would it be?"
-   }
+   },
+   "links": [
+    {
+     "name": {
+      "hu": "Egyházművészeti gyűjtemény",
+      "ro": "Muzeul catedralei",
+      "en": "Cathedral museum"
+     },
+     "url": {
+      "ro": "https://mitropolia-banatului.ro/colectia-de-arta-bisericeasca-veche/"
+     }
+    },
+    {
+     "name": {
+      "hu": "A katedrálisról",
+      "ro": "Despre catedrală",
+      "en": "About the cathedral"
+     },
+     "url": {
+      "ro": "https://mitropolia-banatului.ro/prezentare-2/"
+     }
+    },
+    {
+     "name": {
+      "hu": "Szertartások rendje",
+      "ro": "Programul slujbelor",
+      "en": "Service times"
+     },
+     "url": {
+      "ro": "https://mitropolia-banatului.ro/programul-slujbelor/"
+     }
+    },
+    {
+     "name": {
+      "hu": "Térkép",
+      "ro": "Hartă",
+      "en": "Map"
+     },
+     "url": "https://maps.app.goo.gl/fGR62jrX3uDmx1Uv5"
+    }
+   ],
+   "lead": true
+  },
+  "path": {
+   "do": "card",
+   "text": {
+    "hu": "A valódi épületet a térkép mutatja meg.\nEz a rajz szabad és független, nem az intézmény oldala.",
+    "ro": "Clădirea adevărată o arată harta.\nDesenul este liber și independent, nu este pagina instituției.",
+    "en": "The map shows the real building.\nThis drawing is free and independent; it is not a page of the institution."
+   },
+   "links": [
+    {
+     "name": {
+      "hu": "Térkép",
+      "ro": "Hartă",
+      "en": "Map"
+     },
+     "url": "https://maps.app.goo.gl/fGR62jrX3uDmx1Uv5"
+    },
+    {
+     "name": {
+      "hu": "A katedrálisról",
+      "ro": "Despre catedrală",
+      "en": "About the cathedral"
+     },
+     "url": {
+      "ro": "https://mitropolia-banatului.ro/prezentare-2/"
+     }
+    },
+    {
+     "name": {
+      "hu": "Szertartások rendje",
+      "ro": "Programul slujbelor",
+      "en": "Service times"
+     },
+     "url": {
+      "ro": "https://mitropolia-banatului.ro/programul-slujbelor/"
+     }
+    },
+    {
+     "name": {
+      "hu": "Egyházművészeti gyűjtemény",
+      "ro": "Muzeul catedralei",
+      "en": "Cathedral museum"
+     },
+     "url": {
+      "ro": "https://mitropolia-banatului.ro/colectia-de-arta-bisericeasca-veche/"
+     }
+    }
+   ],
+   "lead": true
   }
  },
- "stars": []
+ "stars": [],
+ "asks": {
+  "where": "path",
+  "when": "iconostasis"
+ }
 }

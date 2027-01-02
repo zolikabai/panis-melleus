@@ -1,5 +1,5 @@
 {
- "format": "edificare-setting/v1",
+ "format": "edificare-setting/v2",
  "house": "reformatus",
  "title": {
   "hu": "Belvárosi református templom",
@@ -16,10 +16,37 @@
   "organ": {
    "do": "card",
    "text": {
-    "hu": "Kóruspróba · csütörtök 18.00. Az első alkalomra elég, ha szeretsz énekelni. (Kitalált program.)",
-    "ro": "Repetiție de cor · joi, ora 18. Prima dată ajunge să-ți placă să cânți. (Program inventat.)",
-    "en": "Choir rehearsal · Thursday 18:00. For the first time it is enough if you like to sing. (An invented programme.)"
-   }
+    "hu": "Mi történik mostanában a gyülekezetben?",
+    "ro": "Ce se mai întâmplă în comunitate?",
+    "en": "What is happening in the congregation these days?"
+   },
+   "links": [
+    {
+     "name": {
+      "hu": "Facebook-oldal",
+      "ro": "Pagina de Facebook",
+      "en": "Facebook page"
+     },
+     "url": "https://www.facebook.com/TemesvarBelvarosiReformatusGyulekezet/"
+    },
+    {
+     "name": {
+      "hu": "Facebook-csoport",
+      "ro": "Grupul de Facebook",
+      "en": "Facebook group"
+     },
+     "url": "https://www.facebook.com/groups/724583851029324"
+    },
+    {
+     "name": {
+      "hu": "Térkép",
+      "ro": "Hartă",
+      "en": "Map"
+     },
+     "url": "https://maps.app.goo.gl/UtmESWhUE6EZJH2E8"
+    }
+   ],
+   "lead": true
   },
   "bible": {
    "do": "card",
@@ -27,16 +54,109 @@
     "hu": "A mélységből · 130. zsoltár. Melyik szót vinnéd ma haza?",
     "ro": "Din adâncuri · Psalmul 130. Ce cuvânt ai lua azi cu tine acasă?",
     "en": "Out of the depths · Psalm 130. Which word would you take home today?"
-   }
+   },
+   "links": [
+    {
+     "name": {
+      "hu": "Facebook-csoport",
+      "ro": "Grupul de Facebook",
+      "en": "Facebook group"
+     },
+     "url": "https://www.facebook.com/groups/724583851029324"
+    },
+    {
+     "name": {
+      "hu": "Facebook-oldal",
+      "ro": "Pagina de Facebook",
+      "en": "Facebook page"
+     },
+     "url": "https://www.facebook.com/TemesvarBelvarosiReformatusGyulekezet/"
+    },
+    {
+     "name": {
+      "hu": "Térkép",
+      "ro": "Hartă",
+      "en": "Map"
+     },
+     "url": "https://maps.app.goo.gl/UtmESWhUE6EZJH2E8"
+    }
+   ],
+   "lead": true
   },
   "pulpit": {
    "do": "card",
    "text": {
-    "hu": "Vasárnap 10.00 · istentisztelet. Utána beszélgetés a padsorok között. (Kitalált program.)",
-    "ro": "Duminică, ora 10 · slujbă. Apoi stăm de vorbă printre bănci. (Program inventat.)",
-    "en": "Sunday 10:00 · service. Afterwards we talk among the pews. (An invented programme.)"
-   }
+    "hu": "A gyülekezet a saját oldalán teszi közzé az alkalmak idejét és a híreit.",
+    "ro": "Comunitatea își publică programul și știrile pe pagina proprie.",
+    "en": "The congregation publishes its times and news on its own page."
+   },
+   "links": [
+    {
+     "name": {
+      "hu": "Facebook-oldal",
+      "ro": "Pagina de Facebook",
+      "en": "Facebook page"
+     },
+     "url": "https://www.facebook.com/TemesvarBelvarosiReformatusGyulekezet/"
+    },
+    {
+     "name": {
+      "hu": "Facebook-csoport",
+      "ro": "Grupul de Facebook",
+      "en": "Facebook group"
+     },
+     "url": "https://www.facebook.com/groups/724583851029324"
+    },
+    {
+     "name": {
+      "hu": "Térkép",
+      "ro": "Hartă",
+      "en": "Map"
+     },
+     "url": "https://maps.app.goo.gl/UtmESWhUE6EZJH2E8"
+    }
+   ],
+   "lead": true
+  },
+  "path": {
+   "do": "card",
+   "text": {
+    "hu": "A valódi épületet a térkép mutatja meg.\nEz a rajz szabad és független, nem az intézmény oldala.",
+    "ro": "Clădirea adevărată o arată harta.\nDesenul este liber și independent, nu este pagina instituției.",
+    "en": "The map shows the real building.\nThis drawing is free and independent; it is not a page of the institution."
+   },
+   "links": [
+    {
+     "name": {
+      "hu": "Térkép",
+      "ro": "Hartă",
+      "en": "Map"
+     },
+     "url": "https://maps.app.goo.gl/UtmESWhUE6EZJH2E8"
+    },
+    {
+     "name": {
+      "hu": "Facebook-oldal",
+      "ro": "Pagina de Facebook",
+      "en": "Facebook page"
+     },
+     "url": "https://www.facebook.com/TemesvarBelvarosiReformatusGyulekezet/"
+    },
+    {
+     "name": {
+      "hu": "Facebook-csoport",
+      "ro": "Grupul de Facebook",
+      "en": "Facebook group"
+     },
+     "url": "https://www.facebook.com/groups/724583851029324"
+    }
+   ],
+   "lead": true
   }
  },
- "stars": []
+ "stars": [],
+ "asks": {
+  "where": "path",
+  "when": "pulpit"
+ }
 }

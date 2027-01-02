@@ -8,9 +8,9 @@
   "en": "Reformed church in the city centre"
  },
  "about": {
-  "hu": "Orgona, nyitott Biblia, szószék. Szabad rajz, kitalált programmal.",
-  "ro": "Orgă, Biblie deschisă, amvon. Desen liber, cu program inventat.",
-  "en": "Organ, open Bible, pulpit. A free drawing with an invented programme."
+  "hu": "Orgona, nyitott Biblia, szószék. Szabad, független rajz, út a gyülekezet saját oldalaihoz.",
+  "ro": "Orgă, Biblie deschisă, amvon. Desen liber, independent, cu drum spre paginile comunității.",
+  "en": "Organ, open Bible, pulpit. A free, independent drawing with ways to the congregation’s own pages."
  },
  "creator": "PANIS MELLEUS",
  "origin": {
@@ -31,5 +31,9 @@
  "house": "reformatus",
  "setting": "settings/reformed.json",
  "scenario": "scenarios/reformed.json",
- "links": []
+ "links": [
+  "https://www.facebook.com/TemesvarBelvarosiReformatusGyulekezet/",
+  "https://www.facebook.com/groups/724583851029324",
+  "https://maps.app.goo.gl/UtmESWhUE6EZJH2E8"
+ ]
 }

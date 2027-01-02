@@ -7,6 +7,6 @@
   "engines": { "node": ">=18" },
   "scripts": {
     "build": "node tools/build.js",
-    "check": "node tools/draw/build.js --check && node tools/build.js --check && node test/unit.js && node test/desk.js"
+    "check": "node tools/draw/build.js --check && node tools/build.js --check && node tools/links.js --check && node test/unit.js && node test/desk.js"
   }
 }

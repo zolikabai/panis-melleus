@@ -1,0 +1,435 @@
+{
+ "reformed": {
+  "names": {
+   "hu": "Temesvári Belvárosi Gyülekezet",
+   "ro": "Biserica Reformată Cetate",
+   "en": "City Centre Reformed Congregation"
+  },
+  "links": {
+   "facebook": {
+    "name": {
+     "hu": "Facebook-oldal",
+     "ro": "Pagina de Facebook",
+     "en": "Facebook page"
+    },
+    "url": "https://www.facebook.com/TemesvarBelvarosiReformatusGyulekezet/"
+   },
+   "group": {
+    "name": {
+     "hu": "Facebook-csoport",
+     "ro": "Grupul de Facebook",
+     "en": "Facebook group"
+    },
+    "url": "https://www.facebook.com/groups/724583851029324"
+   },
+   "map": {
+    "name": {
+     "hu": "Térkép",
+     "ro": "Hartă",
+     "en": "Map"
+    },
+    "url": "https://maps.app.goo.gl/UtmESWhUE6EZJH2E8"
+   }
+  },
+  "cards": {
+   "organ": [
+    "facebook",
+    "group",
+    "map"
+   ],
+   "bible": [
+    "group",
+    "facebook",
+    "map"
+   ],
+   "pulpit": [
+    "facebook",
+    "group",
+    "map"
+   ],
+   "path": [
+    "map",
+    "facebook",
+    "group"
+   ]
+  }
+ },
+ "school": {
+  "names": {
+   "hu": "Bartók Béla Elméleti Líceum",
+   "ro": "Liceul Teoretic „Bartók Béla”",
+   "en": "Béla Bartók High School"
+  },
+  "links": {
+   "news": {
+    "name": {
+     "hu": "Iskolai hírek",
+     "ro": "Știri",
+     "en": "School news"
+    },
+    "url": {
+     "hu": "https://www.bartok.ro/category/hirek/",
+     "ro": "https://www.bartok.ro/ro/category/stiri/"
+    }
+   },
+   "school": {
+    "name": {
+     "hu": "Az iskola",
+     "ro": "Liceul",
+     "en": "School website"
+    },
+    "url": {
+     "hu": "https://www.bartok.ro/",
+     "ro": "https://www.bartok.ro/ro/despre-noi/prezentare/"
+    }
+   },
+   "contact": {
+    "name": {
+     "hu": "Kapcsolat",
+     "ro": "Contact",
+     "en": "Contact"
+    },
+    "url": {
+     "hu": "https://www.bartok.ro/kapcsolat/",
+     "ro": "https://www.bartok.ro/ro/adresa-noastra/"
+    }
+   },
+   "map": {
+    "name": {
+     "hu": "Térkép",
+     "ro": "Hartă",
+     "en": "Map"
+    },
+    "url": "https://maps.app.goo.gl/bdzKQQ5CJynp9xJf6"
+   }
+  },
+  "cards": {
+   "board": [
+    "news",
+    "school",
+    "contact",
+    "map"
+   ],
+   "staves": [
+    "school",
+    "news",
+    "contact",
+    "map"
+   ],
+   "globe": [
+    "map",
+    "school",
+    "news",
+    "contact"
+   ],
+   "path": [
+    "map",
+    "contact",
+    "school",
+    "news"
+   ],
+   "office": [
+    "contact",
+    "school",
+    "news",
+    "map"
+   ]
+  }
+ },
+ "community": {
+  "names": {
+   "hu": "Magyar Ház",
+   "ro": "Casa Maghiară",
+   "en": "Hungarian House"
+  },
+  "links": {
+   "history": {
+    "name": {
+     "hu": "A ház története · Wikipédia",
+     "ro": "Istoria clădirii · Wikipedia",
+     "en": "Building history · Wikipedia"
+    },
+    "url": {
+     "en": "https://en.wikipedia.org/wiki/Hungarian_House,_Timi%C8%99oara"
+    }
+   },
+   "facebook": {
+    "name": {
+     "hu": "Facebook-oldal",
+     "ro": "Pagina de Facebook",
+     "en": "Facebook page"
+    },
+    "url": "https://www.facebook.com/temesvarimagyarhaz/"
+   },
+   "map": {
+    "name": {
+     "hu": "Térkép",
+     "ro": "Hartă",
+     "en": "Map"
+    },
+    "url": "https://maps.app.goo.gl/ZRFZRuWp6z6zqUDh8"
+   }
+  },
+  "cards": {
+   "piano": [
+    "history",
+    "facebook",
+    "map"
+   ],
+   "microphone": [
+    "facebook",
+    "history",
+    "map"
+   ],
+   "chair": [
+    "map",
+    "facebook",
+    "history"
+   ],
+   "path": [
+    "map",
+    "facebook",
+    "history"
+   ],
+   "host": [
+    "facebook",
+    "history",
+    "map"
+   ]
+  }
+ },
+ "cinema": {
+  "names": {
+   "hu": "Cinema Victoria",
+   "ro": "Cinema Victoria",
+   "en": "Cinema Victoria"
+  },
+  "links": {
+   "cinema": {
+    "name": {
+     "hu": "A moziról",
+     "ro": "Despre cinematograf",
+     "en": "About the cinema"
+    },
+    "url": {
+     "ro": "https://cinema-timisoara.ro/cinematografe/victoria/"
+    }
+   },
+   "films": {
+    "name": {
+     "hu": "Moziműsor · válaszd a Victoriát",
+     "ro": "Program · alege Victoria",
+     "en": "Cinema listings · choose Victoria"
+    },
+    "url": {
+     "ro": "https://cinema-timisoara.ro/program/"
+    }
+   },
+   "facebook": {
+    "name": {
+     "hu": "Facebook-oldal",
+     "ro": "Pagina de Facebook",
+     "en": "Facebook page"
+    },
+    "url": "https://www.facebook.com/cinemavictoriatimisoara"
+   },
+   "instagram": {
+    "name": {
+     "hu": "Instagram",
+     "ro": "Instagram",
+     "en": "Instagram"
+    },
+    "url": "https://www.instagram.com/cinemavictoriatimisoara/"
+   },
+   "map": {
+    "name": {
+     "hu": "Térkép",
+     "ro": "Hartă",
+     "en": "Map"
+    },
+    "url": "https://maps.app.goo.gl/Sjas4ExS734Nyi5BA"
+   }
+  },
+  "cards": {
+   "screen": [
+    "cinema",
+    "films",
+    "facebook",
+    "map"
+   ],
+   "seats": [
+    "films",
+    "cinema",
+    "facebook",
+    "map"
+   ],
+   "after": [
+    "facebook",
+    "instagram",
+    "cinema",
+    "films"
+   ],
+   "path": [
+    "map",
+    "cinema",
+    "films",
+    "facebook"
+   ]
+  }
+ },
+ "opera-house": {
+  "names": {
+   "hu": "Operaház",
+   "ro": "Opera Națională Română din Timișoara",
+   "en": "Romanian National Opera, Timișoara"
+  },
+  "links": {
+   "shows": {
+    "name": {
+     "hu": "Előadások",
+     "ro": "Spectacole",
+     "en": "Performances"
+    },
+    "url": {
+     "ro": "https://www.ort.ro/ro/Spectacole.html",
+     "en": "https://www.ort.ro/en/Spectacole.html"
+    }
+   },
+   "photos": {
+    "name": {
+     "hu": "Képgaléria",
+     "ro": "Galerie foto",
+     "en": "Photo gallery"
+    },
+    "url": {
+     "ro": "https://www.ort.ro/ro/Galerie.html",
+     "en": "https://www.ort.ro/en/Galerie.html"
+    }
+   },
+   "opera": {
+    "name": {
+     "hu": "Az Opera",
+     "ro": "Opera",
+     "en": "Opera website"
+    },
+    "url": {
+     "ro": "https://www.ort.ro/ro/home",
+     "en": "https://www.ort.ro/en/home"
+    }
+   },
+   "map": {
+    "name": {
+     "hu": "Térkép",
+     "ro": "Hartă",
+     "en": "Map"
+    },
+    "url": "https://maps.app.goo.gl/8dVwdgxyqCSzqQya9"
+   }
+  },
+  "cards": {
+   "stage": [
+    "shows",
+    "photos",
+    "opera",
+    "map"
+   ],
+   "seat": [
+    "shows",
+    "photos",
+    "opera",
+    "map"
+   ],
+   "box": [
+    "photos",
+    "shows",
+    "opera",
+    "map"
+   ],
+   "chandelier": [
+    "opera",
+    "shows",
+    "photos",
+    "map"
+   ],
+   "path": [
+    "map",
+    "opera",
+    "shows",
+    "photos"
+   ]
+  }
+ },
+ "cathedral": {
+  "names": {
+   "hu": "Három Szent Főpap ortodox metropolitai székesegyház",
+   "ro": "Catedrala Mitropolitană „Sfinții Trei Ierarhi”",
+   "en": "“Three Holy Hierarchs” Metropolitan Cathedral"
+  },
+  "links": {
+   "services": {
+    "name": {
+     "hu": "Szertartások rendje",
+     "ro": "Programul slujbelor",
+     "en": "Service times"
+    },
+    "url": {
+     "ro": "https://mitropolia-banatului.ro/programul-slujbelor/"
+    }
+   },
+   "museum": {
+    "name": {
+     "hu": "Egyházművészeti gyűjtemény",
+     "ro": "Muzeul catedralei",
+     "en": "Cathedral museum"
+    },
+    "url": {
+     "ro": "https://mitropolia-banatului.ro/colectia-de-arta-bisericeasca-veche/"
+    }
+   },
+   "cathedral": {
+    "name": {
+     "hu": "A katedrálisról",
+     "ro": "Despre catedrală",
+     "en": "About the cathedral"
+    },
+    "url": {
+     "ro": "https://mitropolia-banatului.ro/prezentare-2/"
+    }
+   },
+   "map": {
+    "name": {
+     "hu": "Térkép",
+     "ro": "Hartă",
+     "en": "Map"
+    },
+    "url": "https://maps.app.goo.gl/fGR62jrX3uDmx1Uv5"
+   }
+  },
+  "cards": {
+   "iconostasis": [
+    "services",
+    "cathedral",
+    "museum",
+    "map"
+   ],
+   "icon": [
+    "museum",
+    "cathedral",
+    "services",
+    "map"
+   ],
+   "chandelier": [
+    "cathedral",
+    "museum",
+    "services",
+    "map"
+   ],
+   "path": [
+    "map",
+    "cathedral",
+    "services",
+    "museum"
+   ]
+  }
+ }
+}

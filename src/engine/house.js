@@ -93,7 +93,7 @@
           el('div', { class: 'steps' }, b('◂ ' + W.stepBack, () => step(-1), { 'data-bar': 'back', disabled: !walk.i }), acts(d) ? b(W.seen, () => d.do === 'link' ? frame.querySelector(`[data-key="${s.place}"]`).click() : open(s.place, d), { 'data-bar': 'see' }) : '', last ? '' : b(W.stepOn + ' ▸', () => step(1), { 'data-bar': 'on', class: 'main' }), last && o.next ? (n => n && el('a', { class: 'main', href: n.href, 'data-bar': 'next' }, n.label))(o.next(walk.w.id)) : '', b(W.stepOut, () => walkOn(null), { 'data-bar': 'out', class: last && !o.next ? 'main' : '' })));
       } else {
         const asks = o.pick || !D.asks ? [] : S.ASKS.filter(k => D.asks[k] && P.places.includes(D.asks[k]) && acts(deed(D.asks[k]))); strip.hidden = !asks.length; strip.setAttribute('role', 'group'); strip.setAttribute('aria-label', W.asks);
-        for (const k of asks) { const key = D.asks[k], d = deed(key); let more = called(key, d); if (d.do === 'week') { const e = K.next(week()); more = e ? `${K.today(week()).date === e.date ? W.isToday : W1(e.date, { weekday: 'long' })} ${hour(e.event.at)} · ${S.told(e.event.title, lang)}` : W.noDay; } strip.append(b([el('b', {}, W[k]), el('span', { dir: 'auto' }, more)], () => d.do === 'link' ? frame.querySelector(`[data-key="${key}"]`).click() : open(key, d), { 'data-bar': 'ask-' + k, 'data-ask': k })); }
+        for (const k of asks) { const key = D.asks[k], d = deed(key); let more = d.lead && S.told((d.links || [{}])[0].name, lang) || called(key, d); if (d.do === 'week') { const e = K.next(week()); more = e ? `${K.today(week()).date === e.date ? W.isToday : W1(e.date, { weekday: 'long' })} ${hour(e.event.at)} · ${S.told(e.event.title, lang)}` : W.noDay; } strip.append(b([el('b', {}, W[k]), el('span', { dir: 'auto' }, more)], () => d.do === 'link' ? frame.querySelector(`[data-key="${key}"]`).click() : open(key, d), { 'data-bar': 'ask-' + k, 'data-ask': k })); }
       }
       if (was) { const e = strip.querySelector(`[data-bar="${was}"]:not([disabled])`) || strip.querySelector('.main,button:not([disabled])'); if (e) e.focus({ preventScroll: true }); }
     }
@@ -135,12 +135,18 @@
     // words on a card; a line with " | " in it is a row of a price list
     function said(t) { const out = []; let text = [], rows = []; const flush = () => { if (text.join('').trim()) out.push(el('p', { class: 'said', dir: 'auto' }, text.join('\n').trim())); if (rows.length) out.push(el('table', { class: 'prices' }, el('tbody', {}, ...rows.map(r => el('tr', {}, el('th', { scope: 'row', dir: 'auto' }, r[0]), el('td', { dir: 'auto' }, r.slice(1).join(' · '))))))); text = []; rows = []; }; for (const l of t.split('\n')) { const r = l.split(/\s+\|\s+/); if (r.length > 1) { if (text.length) flush(); rows.push(r); } else { if (rows.length) flush(); text.push(l); } } flush(); return out; }
     const button = (url, name) => el('a', { class: 'button', href: url, target: '_blank', rel: 'noopener noreferrer' }, (name || fill(W.open, host(url))) + ' ↗'), rewrite = key => o.edit ? el('a', { class: 'rewrite', href: o.edit(key) }, '✎ ' + W.rewrite) : '';
+    // one clear button; the other languages and the other addresses wait in a list. A language is named only where the furnishing names one
+    function leads(d, second) {
+      const all = [...d.url ? [{ url: d.url }] : [], ...d.links || []].flatMap(l => (typeof l.url === 'string' ? [['', l.url]] : S.LANGS.filter(k => l.url[k]).sort((a, b) => (b === lang) - (a === lang)).map(k => [k, l.url[k]])).map(([k, u]) => [S.safe(u), S.told(l.name, lang), k])).filter(([u]) => u), go = ([u, n, k]) => { const a = button(u, [n || fill(W.open, host(u)), k && W.tongue[k]].filter(Boolean).join(' · ')); if (k) a.hreflang = k; return a; };
+      if (!all.length) return []; const first = go(all[0]); first.dataset.lead = ''; if (second) first.classList.add('quiet');
+      return [el('p', { class: 'goes' }, first), all.length > 1 ? el('details', { class: 'more' }, el('summary', {}, fill(W.more, all.length - 1)), el('ul', {}, ...all.slice(1).map(x => { const a = go(x); a.className = 'row'; return el('li', {}, a); }))) : '', el('p', { class: 'soft out' }, W.outside)];
+    }
     function open(key, d) {
       if (d.do === 'quiet') { if (card.open) card.close(); hush(true, true); return; }
       if (d.do === 'week') { weekCard(key, d); return; }
       const t = S.told(d.text, lang), to = d.do === 'card' ? [...d.url ? [{ url: d.url }] : [], ...d.links || []].map(l => [S.safe(l.url, lang), S.told(l.name, lang)]).filter(([u]) => u) : []; let more = to.length ? el('p', { class: 'goes' }, ...to.map(l => button(...l))) : '';
       if (d.do === 'drawing') { const b = el('button', { type: 'button', 'data-drawing': '' }, W.drawing); b.addEventListener('click', () => save(zip(files), P.print.id + '.zip')); more = el('p', {}, b); }
-      const on = o.ways ? o.ways(key) : []; panel(called(key, d), ...said(t), more, on.length ? el('p', { class: 'goes' }, ...on.map(w => el('a', { class: 'button', href: w.href, 'data-way': '' }, w.label + ' →'))) : '', rewrite(key));
+      const on = o.ways ? o.ways(key) : [], ways = on.length ? el('p', { class: 'goes' }, ...on.map(w => el('a', { class: 'button', href: w.href, 'data-way': '' }, w.label + ' →'))) : ''; panel(called(key, d), ...said(t), ...d.do === 'card' && d.lead ? [ways, ...leads(d, on.length)] : [more, ways], rewrite(key));
     }
     // the week: today or all of it, this week or another one
     function weekCard(key, d, whole = false, offset = 0) {
@@ -154,6 +160,8 @@
       const t = S.told(d.text, lang); panel(called(key, d), t && !whole ? el('p', { class: 'said', dir: 'auto' }, t) : '', el('div', { class: 'tabs', role: 'group' }, b(W.today, () => again(false, 0, 'today'), { 'data-week': 'today', 'aria-pressed': String(!whole) }), b(W.week, () => again(true, 0, 'whole'), { 'data-week': 'whole', 'aria-pressed': String(whole) })), ...body, el('p', { class: 'soft zone' }, fill(W.hours, w.zone.replace(/_/g, ' '))), rewrite(key));
     }
     const list = (t, all) => panel(t, rows(all));
+    // the keys go round inside an open card, from the last thing to the first and back
+    on(card, 'keydown', e => { if (e.key !== 'Tab') return; const all = [...card.querySelectorAll('a[href],button:not([disabled]),summary')].filter(x => x.tagName === 'SUMMARY' || !x.closest('details:not([open])')), at = document.activeElement, to = e.shiftKey ? (at === all[0] || at === card) && all[all.length - 1] : at === all[all.length - 1] && all[0]; if (to) { e.preventDefault(); to.focus(); } });
     on(card, 'click', e => { if (e.target !== card) return; const r = card.getBoundingClientRect(); if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) card.close(); });
 
     // ---- hour and season: the sky goes with the look, light has the Sun and dark has the Moon; the season goes by the calendar
@@ -239,7 +247,7 @@
       paintNow(); later(true);
     }
     function hush(yes, move) { const was = hushed; hushed = yes; if (was !== yes && o.turned) o.turned({ hush: yes ? '1' : '' }); stage.toggleAttribute('data-hushed', yes); door(); wake(); if (yes) { say(W.quiet); if (move) { stage.scrollIntoView({ block: 'end' }); back.focus({ preventScroll: true }); } } else { const h = under.querySelector('[data-hush]'); if (move && h) h.focus({ preventScroll: true }); } }
-    on(back, 'click', () => aquarium ? swim(false) : hush(false, true)); on(document, 'fullscreenchange', () => { if (!document.fullscreenElement && aquarium) swim(false); }); on(document, 'keydown', e => { if (e.key === 'Escape' && !card.open) { if (aquarium) swim(false); else if (hushed) hush(false, true); else if (walk) walkOn(null); } });
+    on(back, 'click', () => aquarium ? swim(false) : hush(false, true)); on(document, 'fullscreenchange', () => { if (!document.fullscreenElement && aquarium) swim(false); }); on(document, 'keydown', e => { if (e.key !== 'Escape') return; if (card.open) { e.preventDefault(); card.close(); /* at once and by ourselves, so that the next Escape never meets a card that is still closing */ } else { if (aquarium) swim(false); else if (hushed) hush(false, true); else if (walk) walkOn(null); } });
 
     const watch = new ResizeObserver(() => { cancelAnimationFrame(watch.t); watch.t = requestAnimationFrame(() => paintNow()); }); on(self, 'resize', () => { clearTimeout(measure.t); measure.t = setTimeout(() => paintNow(), 120); });
     function grow(s) { size = s; root.dataset.size = s; paintNow(); if (o.turned) o.turned({ size }); }

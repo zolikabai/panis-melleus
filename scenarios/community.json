@@ -43,9 +43,9 @@
      "place": "microphone",
      "view": "interior",
      "text": {
-      "hu": "Mikor van? Ott a naptár.",
-      "ro": "Când este? Acolo e calendarul.",
-      "en": "When is it? There is the calendar."
+      "hu": "Mikor van? A ház saját oldalán megtudod.",
+      "ro": "Când este? Afli pe pagina casei.",
+      "en": "When is it? The page of the house will tell you."
      }
     },
     {

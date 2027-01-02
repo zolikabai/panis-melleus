@@ -47,13 +47,15 @@
   // an address, or in v2 one for each language
   function target(v, at, second) { if (typeof v === 'string') return address(v, at); if (!second || !plain(v)) throw new Bad('field', at); only(v, LANGS, at); const all = {}; for (const l of LANGS) if (v[l]) { if (typeof v[l] !== 'string') throw new Bad('field', at); all[l] = address(v[l], at); } if (!Object.keys(all).length) throw new Bad('address', at); return all; }
   function place(v, at, second) {
-    if (!plain(v)) throw new Bad('field', at); only(v, ['do', 'name', 'text', 'url', ...second ? ['links'] : []], at); if (!DEEDS.includes(v.do) || v.do === 'week' && !second) throw new Bad('field', at + '.do');
+    if (!plain(v)) throw new Bad('field', at); only(v, ['do', 'name', 'text', 'url', ...second ? ['links', 'lead'] : []], at); if (!DEEDS.includes(v.do) || v.do === 'week' && !second) throw new Bad('field', at + '.do');
     const out = { do: v.do }; for (const k of ['name', 'text']) if (k in v) { const w = words(v[k], MAX[k], `${at}.${k}`); if (w) out[k] = w; }
     if (v.do === 'link' || v.do === 'card' && v.url) out.url = target(v.url ?? '', at + '.url', second);
     if (v.do === 'card' && 'links' in v) {
       if (!Array.isArray(v.links)) throw new Bad('field', at + '.links'); if (v.links.length > MAX.links) throw new Bad('many', at + '.links', MAX.links);
       const l = v.links.map((x, i) => { const a = `${at}.links.${i + 1}`; if (!plain(x)) throw new Bad('field', a); only(x, ['name', 'url'], a); const n = words(x.name ?? '', MAX.name, a + '.name'); return { ...(n ? { name: n } : {}), url: target(x.url ?? '', a + '.url', true) }; }); if (l.length) out.links = l;
     }
+    // one clear button, the first address in the reader's language; every other one waits in a list that opens
+    if ('lead' in v) { if (typeof v.lead !== 'boolean') throw new Bad('field', at + '.lead'); if (v.lead && (out.url || out.links)) out.lead = true; }
     return out;
   }
   // ---- the week: what happens on which day, in the time of the place itself
@@ -81,7 +83,7 @@
     if ('week' in v) { const w = week(v.week); if (w.events.length || w.zone !== ZONE) out.week = w; }
     if ('asks' in v) { if (!plain(v.asks)) throw new Bad('field', 'asks'); only(v.asks, ASKS, 'asks'); const a = {}; for (const k of ASKS) if (v.asks[k]) { if (typeof v.asks[k] !== 'string' || !KEY.test(v.asks[k])) throw new Bad('field', 'asks.' + k); a[k] = v.asks[k]; } if (Object.keys(a).length) out.asks = a; }
     // the older name as long as nothing newer is in it, so that older programs can read it, too
-    if (out.week || out.asks || [...Object.values(out.places), ...out.stars].some(p => p.do === 'week' || p.links || plain(p.url))) out.format = FORMAT2;
+    if (out.week || out.asks || [...Object.values(out.places), ...out.stars].some(p => p.do === 'week' || p.links || p.lead || plain(p.url))) out.format = FORMAT2;
     return out;
   }
   // the order of a walk: which places one after another, with a few words. One house can hold several walks

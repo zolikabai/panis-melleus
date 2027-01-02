@@ -74,7 +74,7 @@ If the person needs a week plan, several links on a card or the three first ques
 ```
 
 `day` 1 is Monday. The place with `"do": "week"` opens the plan. A card may have `"links": [ { "name": "…", "url": "https://…" } ]`, and a line of its text with
-` | ` in it is a row of a price list. A walk looks like `scenarios/community.json`. Invent no real person, telephone number or institution.
+` | ` in it is a row of a price list. A walk looks like `scenarios/gingerbread.json`. Invent no real person, telephone number or institution.
 
 8. Look at the picture yourself if you can: light and dark, 390 and 1400 wide. A package that only passes the check is not finished.
 

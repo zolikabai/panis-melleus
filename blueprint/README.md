@@ -11,7 +11,7 @@ or the network.
 | `free-example/`, `free-example.html` | the smallest whole example: one drawing, three active places; the page shows it live |
 | `FREE-AREAS.md` | its format, `edificare-free-house/v1`: as many places as you like |
 | `template/` | an empty house with twelve rooms, `edificare-house/v3`; `SPECIFICATION.md` describes it, `PROMPT.md` is for an AI |
-| `houses/`, `settings/`, `scenarios/` | the whole samples: PANIS MELLEUS, DOMUS, PADOCSKA, each as a drawing and as its furnishing; `community.json` is a house with a week plan and two walks |
+| `houses/`, `settings/`, `scenarios/` | the whole samples: PANIS MELLEUS, DOMUS, PADOCSKA, each as a drawing and as its furnishing; `gingerbread.json` is a house with a week plan and two walks |
 | `check.html` | checker and preview: open it with a double click, drop a .zip on it |
 | `checker.js`, `rules.json`, `*.schema.json` | the same rules for a command line (`node checker.js my-house.zip`) and for programs |
 | `ORIGIN.md`, `LICENSES/` | origin and licences; paths in it are those of the whole project |
